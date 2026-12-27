@@ -1,0 +1,37 @@
+{
+  "case_id": "case_037",
+  "order": null,
+  "delivery": [],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Harbour Paper Co",
+    "invoice_no": "INV-1078",
+    "order_no": null,
+    "lines": [
+      {
+        "sku": "PAP-A4",
+        "description": "A4 paper, box",
+        "qty": 10,
+        "unit_price_pence": 814,
+        "line_total_pence": 8140
+      },
+      {
+        "sku": "TAP-48",
+        "description": "Packing tape, 48mm",
+        "qty": 6,
+        "unit_price_pence": 1579,
+        "line_total_pence": 9474
+      },
+      {
+        "sku": "CUP-12",
+        "description": "Paper cups, sleeve",
+        "qty": 8,
+        "unit_price_pence": 6307,
+        "line_total_pence": 50456
+      }
+    ],
+    "net_pence": 68070,
+    "vat_pence": 13614,
+    "total_pence": 81684
+  }
+}

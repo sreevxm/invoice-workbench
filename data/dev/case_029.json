@@ -1,0 +1,56 @@
+{
+  "case_id": "case_029",
+  "order": {
+    "order_no": "PO-2029",
+    "supplier": "Mossley Packaging",
+    "lines": [
+      {
+        "sku": "BOX-M",
+        "description": "Medium carton, pack",
+        "qty": 9,
+        "unit_price_pence": 532
+      },
+      {
+        "sku": "GLV-L",
+        "description": "Work gloves, large",
+        "qty": 12,
+        "unit_price_pence": 5811
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "BOX-M",
+      "qty_received": 9
+    },
+    {
+      "sku": "GLV-L",
+      "qty_received": 12
+    }
+  ],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Mossley Packaging",
+    "invoice_no": "INV-1070",
+    "order_no": "PO-2029",
+    "lines": [
+      {
+        "sku": "BOX-M",
+        "description": "Medium carton, pack",
+        "qty": 9,
+        "unit_price_pence": 532,
+        "line_total_pence": 4788
+      },
+      {
+        "sku": "GLV-L",
+        "description": "Work gloves, large",
+        "qty": 12,
+        "unit_price_pence": 5811,
+        "line_total_pence": 69732
+      }
+    ],
+    "net_pence": 74520,
+    "vat_pence": 14904,
+    "total_pence": 89424
+  }
+}

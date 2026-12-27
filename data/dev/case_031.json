@@ -1,0 +1,56 @@
+{
+  "case_id": "case_031",
+  "order": {
+    "order_no": "PO-2031",
+    "supplier": "Brightwell Office",
+    "lines": [
+      {
+        "sku": "TAP-48",
+        "description": "Packing tape, 48mm",
+        "qty": 10,
+        "unit_price_pence": 6379
+      },
+      {
+        "sku": "GLV-L",
+        "description": "Work gloves, large",
+        "qty": 7,
+        "unit_price_pence": 7097
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "TAP-48",
+      "qty_received": 10
+    },
+    {
+      "sku": "GLV-L",
+      "qty_received": 7
+    }
+  ],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Brightwell Office",
+    "invoice_no": "INV-1072",
+    "order_no": "PO-2031",
+    "lines": [
+      {
+        "sku": "TAP-48",
+        "description": "Packing tape, 48mm",
+        "qty": 10,
+        "unit_price_pence": 6379,
+        "line_total_pence": 63790
+      },
+      {
+        "sku": "GLV-L",
+        "description": "Work gloves, large",
+        "qty": 7,
+        "unit_price_pence": 7097,
+        "line_total_pence": 49679
+      }
+    ],
+    "net_pence": 113469,
+    "vat_pence": 22694,
+    "total_pence": 136163
+  }
+}

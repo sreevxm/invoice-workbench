@@ -1,0 +1,73 @@
+{
+  "case_id": "case_003",
+  "order": {
+    "order_no": "PO-2003",
+    "supplier": "Northgate Supplies",
+    "lines": [
+      {
+        "sku": "CUP-12",
+        "description": "Paper cups, sleeve",
+        "qty": 10,
+        "unit_price_pence": 8795
+      },
+      {
+        "sku": "CLN-5L",
+        "description": "Floor cleaner, 5 litre",
+        "qty": 8,
+        "unit_price_pence": 7080
+      },
+      {
+        "sku": "DRL-10",
+        "description": "Drill bit set",
+        "qty": 11,
+        "unit_price_pence": 8604
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "CUP-12",
+      "qty_received": 11
+    },
+    {
+      "sku": "CLN-5L",
+      "qty_received": 8
+    },
+    {
+      "sku": "DRL-10",
+      "qty_received": 11
+    }
+  ],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Northgate Supplies",
+    "invoice_no": "INV-1044",
+    "order_no": "PO-2003",
+    "lines": [
+      {
+        "sku": "CUP-12",
+        "description": "Paper cups, sleeve",
+        "qty": 11,
+        "unit_price_pence": 8795,
+        "line_total_pence": 96745
+      },
+      {
+        "sku": "CLN-5L",
+        "description": "Floor cleaner, 5 litre",
+        "qty": 8,
+        "unit_price_pence": 7080,
+        "line_total_pence": 56640
+      },
+      {
+        "sku": "DRL-10",
+        "description": "Drill bit set",
+        "qty": 11,
+        "unit_price_pence": 8604,
+        "line_total_pence": 94644
+      }
+    ],
+    "net_pence": 248029,
+    "vat_pence": 49606,
+    "total_pence": 297635
+  }
+}

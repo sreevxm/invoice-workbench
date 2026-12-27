@@ -1,0 +1,97 @@
+{
+  "case_id": "case_017",
+  "order": {
+    "order_no": "PO-2017",
+    "supplier": "Mossley Packaging",
+    "lines": [
+      {
+        "sku": "PAP-A4",
+        "description": "A4 paper, box",
+        "qty": 4,
+        "unit_price_pence": 2315
+      },
+      {
+        "sku": "DRL-10",
+        "description": "Drill bit set",
+        "qty": 12,
+        "unit_price_pence": 3783
+      },
+      {
+        "sku": "LMP-02",
+        "description": "Desk lamp",
+        "qty": 12,
+        "unit_price_pence": 2456
+      },
+      {
+        "sku": "BIN-30",
+        "description": "Waste bin, 30 litre",
+        "qty": 6,
+        "unit_price_pence": 3247
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "PAP-A4",
+      "qty_received": 4
+    },
+    {
+      "sku": "DRL-10",
+      "qty_received": 12
+    },
+    {
+      "sku": "LMP-02",
+      "qty_received": 12
+    },
+    {
+      "sku": "BIN-30",
+      "qty_received": 6
+    }
+  ],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Mossley Packaging",
+    "invoice_no": "INV-1058",
+    "order_no": "PO-2017",
+    "lines": [
+      {
+        "sku": "PAP-A4",
+        "description": "A4 paper, box",
+        "qty": 3,
+        "unit_price_pence": 2315,
+        "line_total_pence": 6945
+      },
+      {
+        "sku": "DRL-10",
+        "description": "Drill bit set",
+        "qty": 12,
+        "unit_price_pence": 3783,
+        "line_total_pence": 45396
+      },
+      {
+        "sku": "LMP-02",
+        "description": "Desk lamp",
+        "qty": 12,
+        "unit_price_pence": 2456,
+        "line_total_pence": 29472
+      },
+      {
+        "sku": "BIN-30",
+        "description": "Waste bin, 30 litre",
+        "qty": 6,
+        "unit_price_pence": 3247,
+        "line_total_pence": 19482
+      },
+      {
+        "sku": "PAP-A4",
+        "description": "A4 paper, box",
+        "qty": 1,
+        "unit_price_pence": 2315,
+        "line_total_pence": 2315
+      }
+    ],
+    "net_pence": 103610,
+    "vat_pence": 20722,
+    "total_pence": 124332
+  }
+}

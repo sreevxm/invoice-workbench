@@ -1,0 +1,84 @@
+{
+  "case_id": "case_006",
+  "order": {
+    "order_no": "PO-2006",
+    "supplier": "Mossley Packaging",
+    "lines": [
+      {
+        "sku": "CUP-12",
+        "description": "Paper cups, sleeve",
+        "qty": 11,
+        "unit_price_pence": 6785
+      },
+      {
+        "sku": "BIN-30",
+        "description": "Waste bin, 30 litre",
+        "qty": 10,
+        "unit_price_pence": 3518
+      },
+      {
+        "sku": "FLD-A4",
+        "description": "Folder, A4",
+        "qty": 8,
+        "unit_price_pence": 4607
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "CUP-12",
+      "qty_received": 11
+    },
+    {
+      "sku": "BIN-30",
+      "qty_received": 10
+    },
+    {
+      "sku": "FLD-A4",
+      "qty_received": 8
+    },
+    {
+      "sku": "PAP-A4",
+      "qty_received": 3
+    }
+  ],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Mossley Packaging",
+    "invoice_no": "INV-1047",
+    "order_no": "PO-2006",
+    "lines": [
+      {
+        "sku": "CUP-12",
+        "description": "Paper cups, sleeve",
+        "qty": 11,
+        "unit_price_pence": 6785,
+        "line_total_pence": 74635
+      },
+      {
+        "sku": "BIN-30",
+        "description": "Waste bin, 30 litre",
+        "qty": 10,
+        "unit_price_pence": 3518,
+        "line_total_pence": 35180
+      },
+      {
+        "sku": "FLD-A4",
+        "description": "Folder, A4",
+        "qty": 8,
+        "unit_price_pence": 4607,
+        "line_total_pence": 36856
+      },
+      {
+        "sku": "PAP-A4",
+        "description": "A4 paper, box",
+        "qty": 3,
+        "unit_price_pence": 1500,
+        "line_total_pence": 4500
+      }
+    ],
+    "net_pence": 151171,
+    "vat_pence": 30234,
+    "total_pence": 181405
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "case_id": "case_022",
+  "order": {
+    "order_no": "PO-2022",
+    "supplier": "Brightwell Office",
+    "lines": [
+      {
+        "sku": "CLN-5L",
+        "description": "Floor cleaner, 5 litre",
+        "qty": 6,
+        "unit_price_pence": 1862
+      },
+      {
+        "sku": "BOX-M",
+        "description": "Medium carton, pack",
+        "qty": 8,
+        "unit_price_pence": 1779
+      },
+      {
+        "sku": "CUP-12",
+        "description": "Paper cups, sleeve",
+        "qty": 10,
+        "unit_price_pence": 3006
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "CLN-5L",
+      "qty_received": 6
+    },
+    {
+      "sku": "BOX-M",
+      "qty_received": 8
+    },
+    {
+      "sku": "CUP-12",
+      "qty_received": 10
+    }
+  ],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Brightwell Office",
+    "invoice_no": "INV-1063",
+    "order_no": "PO-2022",
+    "lines": [
+      {
+        "sku": "CLN-5L",
+        "description": "Floor cleaner, 5 litre",
+        "qty": 6,
+        "unit_price_pence": 1862,
+        "line_total_pence": 11172
+      },
+      {
+        "sku": "BOX-M",
+        "description": "Medium carton, pack",
+        "qty": 8,
+        "unit_price_pence": 1779,
+        "line_total_pence": 14232
+      },
+      {
+        "sku": "CUP-12",
+        "description": "Paper cups, sleeve",
+        "qty": 10,
+        "unit_price_pence": 3006,
+        "line_total_pence": 30060
+      }
+    ],
+    "net_pence": 55464,
+    "vat_pence": 11094,
+    "total_pence": 66558
+  }
+}

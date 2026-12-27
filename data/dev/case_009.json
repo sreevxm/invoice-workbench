@@ -1,0 +1,67 @@
+{
+  "case_id": "case_009",
+  "order": {
+    "order_no": "PO-2009",
+    "supplier": "Larkhill Catering",
+    "lines": [
+      {
+        "sku": "DRL-10",
+        "description": "Drill bit set",
+        "qty": 8,
+        "unit_price_pence": 7620
+      },
+      {
+        "sku": "CUP-12",
+        "description": "Paper cups, sleeve",
+        "qty": 6,
+        "unit_price_pence": 7175
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "DRL-10",
+      "qty_received": 8
+    },
+    {
+      "sku": "CUP-12",
+      "qty_received": 6
+    },
+    {
+      "sku": "PAP-A4",
+      "qty_received": 1
+    }
+  ],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Larkhill Catering",
+    "invoice_no": "INV-1050",
+    "order_no": "PO-2009",
+    "lines": [
+      {
+        "sku": "DRL-10",
+        "description": "Drill bit set",
+        "qty": 8,
+        "unit_price_pence": 7620,
+        "line_total_pence": 60960
+      },
+      {
+        "sku": "CUP-12",
+        "description": "Paper cups, sleeve",
+        "qty": 6,
+        "unit_price_pence": 7175,
+        "line_total_pence": 43050
+      },
+      {
+        "sku": "PAP-A4",
+        "description": "A4 paper, box",
+        "qty": 1,
+        "unit_price_pence": 1500,
+        "line_total_pence": 1500
+      }
+    ],
+    "net_pence": 105510,
+    "vat_pence": 21102,
+    "total_pence": 126612
+  }
+}

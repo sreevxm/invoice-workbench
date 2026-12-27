@@ -1,0 +1,73 @@
+{
+  "case_id": "case_015",
+  "order": {
+    "order_no": "PO-2015",
+    "supplier": "Brightwell Office",
+    "lines": [
+      {
+        "sku": "TAP-48",
+        "description": "Packing tape, 48mm",
+        "qty": 11,
+        "unit_price_pence": 5541
+      },
+      {
+        "sku": "BIN-30",
+        "description": "Waste bin, 30 litre",
+        "qty": 5,
+        "unit_price_pence": 8352
+      },
+      {
+        "sku": "BOX-M",
+        "description": "Medium carton, pack",
+        "qty": 11,
+        "unit_price_pence": 2997
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "TAP-48",
+      "qty_received": 11
+    },
+    {
+      "sku": "BIN-30",
+      "qty_received": 5
+    },
+    {
+      "sku": "BOX-M",
+      "qty_received": 11
+    }
+  ],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Brightwell Office",
+    "invoice_no": "INV-1056",
+    "order_no": "PO-2015",
+    "lines": [
+      {
+        "sku": "TAP-48",
+        "description": "Packing tape, 48mm",
+        "qty": 11,
+        "unit_price_pence": 5541,
+        "line_total_pence": 60951
+      },
+      {
+        "sku": "BIN-30",
+        "description": "Waste bin, 30 litre",
+        "qty": 5,
+        "unit_price_pence": 8352,
+        "line_total_pence": 41760
+      },
+      {
+        "sku": "BOX-M",
+        "description": "Medium carton, pack",
+        "qty": 11,
+        "unit_price_pence": 2997,
+        "line_total_pence": 32967
+      }
+    ],
+    "net_pence": 135678,
+    "vat_pence": 27136,
+    "total_pence": 162814
+  }
+}

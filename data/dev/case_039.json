@@ -1,0 +1,90 @@
+{
+  "case_id": "case_039",
+  "order": {
+    "order_no": "PO-2039",
+    "supplier": "Mossley Packaging",
+    "lines": [
+      {
+        "sku": "CHR-01",
+        "description": "Desk chair",
+        "qty": 6,
+        "unit_price_pence": 6576
+      },
+      {
+        "sku": "CUP-12",
+        "description": "Paper cups, sleeve",
+        "qty": 9,
+        "unit_price_pence": 4483
+      },
+      {
+        "sku": "INK-BK",
+        "description": "Black ink cartridge",
+        "qty": 8,
+        "unit_price_pence": 881
+      },
+      {
+        "sku": "CLN-5L",
+        "description": "Floor cleaner, 5 litre",
+        "qty": 7,
+        "unit_price_pence": 2857
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "CHR-01",
+      "qty_received": 4
+    },
+    {
+      "sku": "CUP-12",
+      "qty_received": 9
+    },
+    {
+      "sku": "INK-BK",
+      "qty_received": 8
+    },
+    {
+      "sku": "CLN-5L",
+      "qty_received": 7
+    }
+  ],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Mossley Packaging",
+    "invoice_no": "INV-1080",
+    "order_no": "PO-2039",
+    "lines": [
+      {
+        "sku": "CHR-01",
+        "description": "Desk chair",
+        "qty": 6,
+        "unit_price_pence": 6576,
+        "line_total_pence": 39456
+      },
+      {
+        "sku": "CUP-12",
+        "description": "Paper cups, sleeve",
+        "qty": 9,
+        "unit_price_pence": 4483,
+        "line_total_pence": 40347
+      },
+      {
+        "sku": "INK-BK",
+        "description": "Black ink cartridge",
+        "qty": 8,
+        "unit_price_pence": 881,
+        "line_total_pence": 7048
+      },
+      {
+        "sku": "CLN-5L",
+        "description": "Floor cleaner, 5 litre",
+        "qty": 7,
+        "unit_price_pence": 2857,
+        "line_total_pence": 19999
+      }
+    ],
+    "net_pence": 106850,
+    "vat_pence": 21370,
+    "total_pence": 128220
+  }
+}

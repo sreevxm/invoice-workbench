@@ -1,0 +1,73 @@
+{
+  "case_id": "case_040",
+  "order": {
+    "order_no": "PO-2040",
+    "supplier": "Fenwick Tools",
+    "lines": [
+      {
+        "sku": "CUP-12",
+        "description": "Paper cups, sleeve",
+        "qty": 6,
+        "unit_price_pence": 6567
+      },
+      {
+        "sku": "BOX-M",
+        "description": "Medium carton, pack",
+        "qty": 7,
+        "unit_price_pence": 354
+      },
+      {
+        "sku": "TAP-48",
+        "description": "Packing tape, 48mm",
+        "qty": 11,
+        "unit_price_pence": 7124
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "CUP-12",
+      "qty_received": 6
+    },
+    {
+      "sku": "BOX-M",
+      "qty_received": 7
+    },
+    {
+      "sku": "TAP-48",
+      "qty_received": 11
+    }
+  ],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Fenwick Tools",
+    "invoice_no": "INV-1081",
+    "order_no": "PO-2040",
+    "lines": [
+      {
+        "sku": "CUP-12",
+        "description": "Paper cups, sleeve",
+        "qty": 6,
+        "unit_price_pence": 6567,
+        "line_total_pence": 39402
+      },
+      {
+        "sku": "BOX-M",
+        "description": "Medium carton, pack",
+        "qty": 7,
+        "unit_price_pence": 354,
+        "line_total_pence": 2478
+      },
+      {
+        "sku": "TAP-48",
+        "description": "Packing tape, 48mm",
+        "qty": 11,
+        "unit_price_pence": 7124,
+        "line_total_pence": 78364
+      }
+    ],
+    "net_pence": 120244,
+    "vat_pence": 24049,
+    "total_pence": 144293
+  }
+}

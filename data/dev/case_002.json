@@ -1,0 +1,90 @@
+{
+  "case_id": "case_002",
+  "order": {
+    "order_no": "PO-2002",
+    "supplier": "Mossley Packaging",
+    "lines": [
+      {
+        "sku": "FLD-A4",
+        "description": "Folder, A4",
+        "qty": 9,
+        "unit_price_pence": 6156
+      },
+      {
+        "sku": "CLN-5L",
+        "description": "Floor cleaner, 5 litre",
+        "qty": 11,
+        "unit_price_pence": 7117
+      },
+      {
+        "sku": "BOX-M",
+        "description": "Medium carton, pack",
+        "qty": 5,
+        "unit_price_pence": 6733
+      },
+      {
+        "sku": "PAP-A4",
+        "description": "A4 paper, box",
+        "qty": 12,
+        "unit_price_pence": 8366
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "FLD-A4",
+      "qty_received": 12
+    },
+    {
+      "sku": "CLN-5L",
+      "qty_received": 11
+    },
+    {
+      "sku": "BOX-M",
+      "qty_received": 5
+    },
+    {
+      "sku": "PAP-A4",
+      "qty_received": 12
+    }
+  ],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Mossley Packaging",
+    "invoice_no": "INV-1043",
+    "order_no": "PO-2002",
+    "lines": [
+      {
+        "sku": "FLD-A4",
+        "description": "Folder, A4",
+        "qty": 12,
+        "unit_price_pence": 6156,
+        "line_total_pence": 73872
+      },
+      {
+        "sku": "CLN-5L",
+        "description": "Floor cleaner, 5 litre",
+        "qty": 11,
+        "unit_price_pence": 7117,
+        "line_total_pence": 78287
+      },
+      {
+        "sku": "BOX-M",
+        "description": "Medium carton, pack",
+        "qty": 5,
+        "unit_price_pence": 6733,
+        "line_total_pence": 33665
+      },
+      {
+        "sku": "PAP-A4",
+        "description": "A4 paper, box",
+        "qty": 12,
+        "unit_price_pence": 8366,
+        "line_total_pence": 100392
+      }
+    ],
+    "net_pence": 286216,
+    "vat_pence": 57243,
+    "total_pence": 343459
+  }
+}

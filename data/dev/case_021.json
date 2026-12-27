@@ -1,0 +1,80 @@
+{
+  "case_id": "case_021",
+  "order": {
+    "order_no": "PO-2021",
+    "supplier": "Northgate Supplies",
+    "lines": [
+      {
+        "sku": "CHR-01",
+        "description": "Desk chair",
+        "qty": 12,
+        "unit_price_pence": 3747
+      },
+      {
+        "sku": "TAP-48",
+        "description": "Packing tape, 48mm",
+        "qty": 5,
+        "unit_price_pence": 4795
+      },
+      {
+        "sku": "CUP-12",
+        "description": "Paper cups, sleeve",
+        "qty": 12,
+        "unit_price_pence": 3713
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "CHR-01",
+      "qty_received": 12
+    },
+    {
+      "sku": "TAP-48",
+      "qty_received": 5
+    },
+    {
+      "sku": "CUP-12",
+      "qty_received": 12
+    }
+  ],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Northgate Supplies",
+    "invoice_no": "INV-1062",
+    "order_no": "PO-2021",
+    "lines": [
+      {
+        "sku": "CHR-01",
+        "description": "Desk chair",
+        "qty": 11,
+        "unit_price_pence": 3747,
+        "line_total_pence": 41217
+      },
+      {
+        "sku": "TAP-48",
+        "description": "Packing tape, 48mm",
+        "qty": 5,
+        "unit_price_pence": 4795,
+        "line_total_pence": 23975
+      },
+      {
+        "sku": "CUP-12",
+        "description": "Paper cups, sleeve",
+        "qty": 12,
+        "unit_price_pence": 3713,
+        "line_total_pence": 44556
+      },
+      {
+        "sku": "CHR-01",
+        "description": "Desk chair",
+        "qty": 1,
+        "unit_price_pence": 3747,
+        "line_total_pence": 3747
+      }
+    ],
+    "net_pence": 113495,
+    "vat_pence": 22699,
+    "total_pence": 136194
+  }
+}

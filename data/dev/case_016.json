@@ -1,0 +1,90 @@
+{
+  "case_id": "case_016",
+  "order": {
+    "order_no": "PO-2016",
+    "supplier": "Harbour Paper Co",
+    "lines": [
+      {
+        "sku": "CUP-12",
+        "description": "Paper cups, sleeve",
+        "qty": 11,
+        "unit_price_pence": 4022
+      },
+      {
+        "sku": "LMP-02",
+        "description": "Desk lamp",
+        "qty": 5,
+        "unit_price_pence": 6739
+      },
+      {
+        "sku": "GLV-L",
+        "description": "Work gloves, large",
+        "qty": 4,
+        "unit_price_pence": 3402
+      },
+      {
+        "sku": "TAP-48",
+        "description": "Packing tape, 48mm",
+        "qty": 6,
+        "unit_price_pence": 941
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "CUP-12",
+      "qty_received": 13
+    },
+    {
+      "sku": "LMP-02",
+      "qty_received": 5
+    },
+    {
+      "sku": "GLV-L",
+      "qty_received": 4
+    },
+    {
+      "sku": "TAP-48",
+      "qty_received": 6
+    }
+  ],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Harbour Paper Co",
+    "invoice_no": "INV-1057",
+    "order_no": "PO-2016",
+    "lines": [
+      {
+        "sku": "CUP-12",
+        "description": "Paper cups, sleeve",
+        "qty": 13,
+        "unit_price_pence": 4022,
+        "line_total_pence": 52286
+      },
+      {
+        "sku": "LMP-02",
+        "description": "Desk lamp",
+        "qty": 5,
+        "unit_price_pence": 6739,
+        "line_total_pence": 33695
+      },
+      {
+        "sku": "GLV-L",
+        "description": "Work gloves, large",
+        "qty": 4,
+        "unit_price_pence": 3402,
+        "line_total_pence": 13608
+      },
+      {
+        "sku": "TAP-48",
+        "description": "Packing tape, 48mm",
+        "qty": 6,
+        "unit_price_pence": 941,
+        "line_total_pence": 5646
+      }
+    ],
+    "net_pence": 105235,
+    "vat_pence": 21047,
+    "total_pence": 126282
+  }
+}

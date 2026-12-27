@@ -1,0 +1,73 @@
+{
+  "case_id": "case_010",
+  "order": {
+    "order_no": "PO-2010",
+    "supplier": "Mossley Packaging",
+    "lines": [
+      {
+        "sku": "INK-BK",
+        "description": "Black ink cartridge",
+        "qty": 11,
+        "unit_price_pence": 6264
+      },
+      {
+        "sku": "BIN-30",
+        "description": "Waste bin, 30 litre",
+        "qty": 5,
+        "unit_price_pence": 3388
+      },
+      {
+        "sku": "BOX-M",
+        "description": "Medium carton, pack",
+        "qty": 10,
+        "unit_price_pence": 2597
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "INK-BK",
+      "qty_received": 13
+    },
+    {
+      "sku": "BIN-30",
+      "qty_received": 5
+    },
+    {
+      "sku": "BOX-M",
+      "qty_received": 10
+    }
+  ],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Mossley Packaging",
+    "invoice_no": "INV-1051",
+    "order_no": "PO-2010",
+    "lines": [
+      {
+        "sku": "INK-BK",
+        "description": "Black ink cartridge",
+        "qty": 11,
+        "unit_price_pence": 6264,
+        "line_total_pence": 68904
+      },
+      {
+        "sku": "BIN-30",
+        "description": "Waste bin, 30 litre",
+        "qty": 5,
+        "unit_price_pence": 3388,
+        "line_total_pence": 16940
+      },
+      {
+        "sku": "BOX-M",
+        "description": "Medium carton, pack",
+        "qty": 10,
+        "unit_price_pence": 2597,
+        "line_total_pence": 25970
+      }
+    ],
+    "net_pence": 111814,
+    "vat_pence": 22363,
+    "total_pence": 134177
+  }
+}

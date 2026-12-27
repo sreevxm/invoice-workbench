@@ -1,0 +1,30 @@
+{
+  "case_id": "case_007",
+  "order": null,
+  "delivery": [],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Northgate Supplies",
+    "invoice_no": "INV-1048",
+    "order_no": "PO-2007",
+    "lines": [
+      {
+        "sku": "CHR-01",
+        "description": "Desk chair",
+        "qty": 11,
+        "unit_price_pence": 8767,
+        "line_total_pence": 96437
+      },
+      {
+        "sku": "BIN-30",
+        "description": "Waste bin, 30 litre",
+        "qty": 11,
+        "unit_price_pence": 6097,
+        "line_total_pence": 67067
+      }
+    ],
+    "net_pence": 163504,
+    "vat_pence": 32701,
+    "total_pence": 196205
+  }
+}

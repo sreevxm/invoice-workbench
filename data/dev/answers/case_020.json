@@ -1,0 +1,8 @@
+{
+  "case_id": "case_020",
+  "fault": "bad_sums",
+  "expected_status": "NEEDS_REVIEW",
+  "expected_codes": [
+    "BAD_SUMS"
+  ]
+}

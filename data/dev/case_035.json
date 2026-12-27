@@ -1,0 +1,90 @@
+{
+  "case_id": "case_035",
+  "order": {
+    "order_no": "PO-2035",
+    "supplier": "Fenwick Tools",
+    "lines": [
+      {
+        "sku": "CUP-12",
+        "description": "Paper cups, sleeve",
+        "qty": 7,
+        "unit_price_pence": 7909
+      },
+      {
+        "sku": "TAP-48",
+        "description": "Packing tape, 48mm",
+        "qty": 4,
+        "unit_price_pence": 3834
+      },
+      {
+        "sku": "PAP-A4",
+        "description": "A4 paper, box",
+        "qty": 12,
+        "unit_price_pence": 2671
+      },
+      {
+        "sku": "CLN-5L",
+        "description": "Floor cleaner, 5 litre",
+        "qty": 10,
+        "unit_price_pence": 6097
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "CUP-12",
+      "qty_received": 7
+    },
+    {
+      "sku": "TAP-48",
+      "qty_received": 4
+    },
+    {
+      "sku": "PAP-A4",
+      "qty_received": 12
+    },
+    {
+      "sku": "CLN-5L",
+      "qty_received": 10
+    }
+  ],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Fenwick Tools",
+    "invoice_no": "INV-1076",
+    "order_no": "PO-2035",
+    "lines": [
+      {
+        "sku": "CUP-12",
+        "description": "Paper cups, sleeve",
+        "qty": 7,
+        "unit_price_pence": 7909,
+        "line_total_pence": 55363
+      },
+      {
+        "sku": "TAP-48",
+        "description": "Packing tape, 48mm",
+        "qty": 4,
+        "unit_price_pence": 3834,
+        "line_total_pence": 15336
+      },
+      {
+        "sku": "PAP-A4",
+        "description": "A4 paper, box",
+        "qty": 12,
+        "unit_price_pence": 2671,
+        "line_total_pence": 32052
+      },
+      {
+        "sku": "CLN-5L",
+        "description": "Floor cleaner, 5 litre",
+        "qty": 10,
+        "unit_price_pence": 6097,
+        "line_total_pence": 60970
+      }
+    ],
+    "net_pence": 163721,
+    "vat_pence": 32745,
+    "total_pence": 196466
+  }
+}

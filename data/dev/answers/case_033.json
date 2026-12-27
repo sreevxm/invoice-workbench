@@ -1,0 +1,9 @@
+{
+  "case_id": "case_033",
+  "fault": "duplicate",
+  "expected_status": "NEEDS_REVIEW",
+  "expected_codes": [
+    "DUPLICATE",
+    "ALREADY_BILLED"
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "case_id": "case_014",
+  "order": {
+    "order_no": "PO-2014",
+    "supplier": "Harbour Paper Co",
+    "lines": [
+      {
+        "sku": "PAP-A4",
+        "description": "A4 paper, box",
+        "qty": 5,
+        "unit_price_pence": 1041
+      },
+      {
+        "sku": "INK-BK",
+        "description": "Black ink cartridge",
+        "qty": 9,
+        "unit_price_pence": 5990
+      },
+      {
+        "sku": "GLV-L",
+        "description": "Work gloves, large",
+        "qty": 4,
+        "unit_price_pence": 619
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "PAP-A4",
+      "qty_received": 5
+    },
+    {
+      "sku": "INK-BK",
+      "qty_received": 9
+    },
+    {
+      "sku": "GLV-L",
+      "qty_received": 4
+    }
+  ],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Harbour Paper Co",
+    "invoice_no": "INV-1055",
+    "order_no": "PO-2014",
+    "lines": [
+      {
+        "sku": "PAP-A4",
+        "description": "A4 paper, box",
+        "qty": 5,
+        "unit_price_pence": 1042,
+        "line_total_pence": 5210
+      },
+      {
+        "sku": "INK-BK",
+        "description": "Black ink cartridge",
+        "qty": 9,
+        "unit_price_pence": 5990,
+        "line_total_pence": 53910
+      },
+      {
+        "sku": "GLV-L",
+        "description": "Work gloves, large",
+        "qty": 4,
+        "unit_price_pence": 619,
+        "line_total_pence": 2476
+      }
+    ],
+    "net_pence": 61596,
+    "vat_pence": 12319,
+    "total_pence": 73915
+  }
+}

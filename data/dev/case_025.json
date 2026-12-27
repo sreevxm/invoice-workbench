@@ -1,0 +1,56 @@
+{
+  "case_id": "case_025",
+  "order": {
+    "order_no": "PO-2025",
+    "supplier": "Northgate Supplies",
+    "lines": [
+      {
+        "sku": "PAP-A4",
+        "description": "A4 paper, box",
+        "qty": 5,
+        "unit_price_pence": 1737
+      },
+      {
+        "sku": "BOX-M",
+        "description": "Medium carton, pack",
+        "qty": 12,
+        "unit_price_pence": 5939
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "PAP-A4",
+      "qty_received": 5
+    },
+    {
+      "sku": "BOX-M",
+      "qty_received": 12
+    }
+  ],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Northgate Supplies",
+    "invoice_no": "INV-1066",
+    "order_no": "PO-2025",
+    "lines": [
+      {
+        "sku": "PAP-A4",
+        "description": "A4 paper, box",
+        "qty": 5,
+        "unit_price_pence": 1737,
+        "line_total_pence": 9685
+      },
+      {
+        "sku": "BOX-M",
+        "description": "Medium carton, pack",
+        "qty": 12,
+        "unit_price_pence": 5939,
+        "line_total_pence": 71268
+      }
+    ],
+    "net_pence": 80953,
+    "vat_pence": 16191,
+    "total_pence": 97144
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "case_id": "case_026",
+  "order": {
+    "order_no": "PO-2026",
+    "supplier": "Fenwick Tools",
+    "lines": [
+      {
+        "sku": "CLN-5L",
+        "description": "Floor cleaner, 5 litre",
+        "qty": 4,
+        "unit_price_pence": 6822
+      },
+      {
+        "sku": "BIN-30",
+        "description": "Waste bin, 30 litre",
+        "qty": 9,
+        "unit_price_pence": 3732
+      },
+      {
+        "sku": "FLD-A4",
+        "description": "Folder, A4",
+        "qty": 11,
+        "unit_price_pence": 7181
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "CLN-5L",
+      "qty_received": 4
+    },
+    {
+      "sku": "BIN-30",
+      "qty_received": 9
+    },
+    {
+      "sku": "FLD-A4",
+      "qty_received": 11
+    }
+  ],
+  "earlier_invoices": [
+    {
+      "supplier": "Fenwick Tools",
+      "invoice_no": "INV-1067",
+      "order_no": "PO-2026",
+      "lines": [
+        {
+          "sku": "CLN-5L",
+          "description": "Floor cleaner, 5 litre",
+          "qty": 4,
+          "unit_price_pence": 6822,
+          "line_total_pence": 27288
+        },
+        {
+          "sku": "BIN-30",
+          "description": "Waste bin, 30 litre",
+          "qty": 9,
+          "unit_price_pence": 3732,
+          "line_total_pence": 33588
+        },
+        {
+          "sku": "FLD-A4",
+          "description": "Folder, A4",
+          "qty": 11,
+          "unit_price_pence": 7181,
+          "line_total_pence": 78991
+        }
+      ],
+      "net_pence": 139867,
+      "vat_pence": 27973,
+      "total_pence": 167840
+    }
+  ],
+  "invoice": {
+    "supplier": "Fenwick Tools",
+    "invoice_no": "INV-1067",
+    "order_no": "PO-2026",
+    "lines": [
+      {
+        "sku": "CLN-5L",
+        "description": "Floor cleaner, 5 litre",
+        "qty": 4,
+        "unit_price_pence": 6822,
+        "line_total_pence": 27288
+      },
+      {
+        "sku": "BIN-30",
+        "description": "Waste bin, 30 litre",
+        "qty": 9,
+        "unit_price_pence": 3732,
+        "line_total_pence": 33588
+      },
+      {
+        "sku": "FLD-A4",
+        "description": "Folder, A4",
+        "qty": 11,
+        "unit_price_pence": 7181,
+        "line_total_pence": 78991
+      }
+    ],
+    "net_pence": 139867,
+    "vat_pence": 27973,
+    "total_pence": 167840
+  }
+}

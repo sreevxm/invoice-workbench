@@ -1,0 +1,56 @@
+{
+  "case_id": "case_004",
+  "order": {
+    "order_no": "PO-2004",
+    "supplier": "Brightwell Office",
+    "lines": [
+      {
+        "sku": "CLN-5L",
+        "description": "Floor cleaner, 5 litre",
+        "qty": 6,
+        "unit_price_pence": 1000
+      },
+      {
+        "sku": "LMP-02",
+        "description": "Desk lamp",
+        "qty": 12,
+        "unit_price_pence": 2000
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "CLN-5L",
+      "qty_received": 6
+    },
+    {
+      "sku": "LMP-02",
+      "qty_received": 12
+    }
+  ],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Brightwell Office",
+    "invoice_no": "INV-1045",
+    "order_no": "PO-2004",
+    "lines": [
+      {
+        "sku": "CLN-5L",
+        "description": "Floor cleaner, 5 litre",
+        "qty": 4,
+        "unit_price_pence": 1000,
+        "line_total_pence": 4000
+      },
+      {
+        "sku": "LMP-02",
+        "description": "Desk lamp",
+        "qty": 13,
+        "unit_price_pence": 2000,
+        "line_total_pence": 26000
+      }
+    ],
+    "net_pence": 30000,
+    "vat_pence": 6000,
+    "total_pence": 36000
+  }
+}

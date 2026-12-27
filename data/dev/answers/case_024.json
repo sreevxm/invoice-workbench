@@ -1,0 +1,9 @@
+{
+  "case_id": "case_024",
+  "fault": "same_total_wrong_items",
+  "expected_status": "NEEDS_REVIEW",
+  "expected_codes": [
+    "OVER_ORDERED",
+    "OVER_DELIVERED"
+  ]
+}

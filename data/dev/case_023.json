@@ -1,0 +1,90 @@
+{
+  "case_id": "case_023",
+  "order": {
+    "order_no": "PO-2023",
+    "supplier": "Northgate Supplies",
+    "lines": [
+      {
+        "sku": "PAP-A4",
+        "description": "A4 paper, box",
+        "qty": 12,
+        "unit_price_pence": 5337
+      },
+      {
+        "sku": "TAP-48",
+        "description": "Packing tape, 48mm",
+        "qty": 8,
+        "unit_price_pence": 1247
+      },
+      {
+        "sku": "CHR-01",
+        "description": "Desk chair",
+        "qty": 8,
+        "unit_price_pence": 5354
+      },
+      {
+        "sku": "INK-BK",
+        "description": "Black ink cartridge",
+        "qty": 6,
+        "unit_price_pence": 4473
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "PAP-A4",
+      "qty_received": 9
+    },
+    {
+      "sku": "TAP-48",
+      "qty_received": 8
+    },
+    {
+      "sku": "CHR-01",
+      "qty_received": 8
+    },
+    {
+      "sku": "INK-BK",
+      "qty_received": 6
+    }
+  ],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Northgate Supplies",
+    "invoice_no": "INV-1064",
+    "order_no": "PO-2023",
+    "lines": [
+      {
+        "sku": "PAP-A4",
+        "description": "A4 paper, box",
+        "qty": 12,
+        "unit_price_pence": 5337,
+        "line_total_pence": 64044
+      },
+      {
+        "sku": "TAP-48",
+        "description": "Packing tape, 48mm",
+        "qty": 8,
+        "unit_price_pence": 1247,
+        "line_total_pence": 9976
+      },
+      {
+        "sku": "CHR-01",
+        "description": "Desk chair",
+        "qty": 8,
+        "unit_price_pence": 5354,
+        "line_total_pence": 42832
+      },
+      {
+        "sku": "INK-BK",
+        "description": "Black ink cartridge",
+        "qty": 6,
+        "unit_price_pence": 4473,
+        "line_total_pence": 26838
+      }
+    ],
+    "net_pence": 143690,
+    "vat_pence": 28738,
+    "total_pence": 172428
+  }
+}

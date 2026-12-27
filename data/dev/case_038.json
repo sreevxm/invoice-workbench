@@ -1,0 +1,129 @@
+{
+  "case_id": "case_038",
+  "order": {
+    "order_no": "PO-2038",
+    "supplier": "Brightwell Office",
+    "lines": [
+      {
+        "sku": "BOX-M",
+        "description": "Medium carton, pack",
+        "qty": 12,
+        "unit_price_pence": 3757
+      },
+      {
+        "sku": "CHR-01",
+        "description": "Desk chair",
+        "qty": 8,
+        "unit_price_pence": 931
+      },
+      {
+        "sku": "INK-BK",
+        "description": "Black ink cartridge",
+        "qty": 10,
+        "unit_price_pence": 6435
+      },
+      {
+        "sku": "PAP-A4",
+        "description": "A4 paper, box",
+        "qty": 12,
+        "unit_price_pence": 8663
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "BOX-M",
+      "qty_received": 12
+    },
+    {
+      "sku": "CHR-01",
+      "qty_received": 8
+    },
+    {
+      "sku": "INK-BK",
+      "qty_received": 10
+    },
+    {
+      "sku": "PAP-A4",
+      "qty_received": 12
+    }
+  ],
+  "earlier_invoices": [
+    {
+      "supplier": "Brightwell Office",
+      "invoice_no": "INV-1079",
+      "order_no": "PO-2038",
+      "lines": [
+        {
+          "sku": "BOX-M",
+          "description": "Medium carton, pack",
+          "qty": 12,
+          "unit_price_pence": 3757,
+          "line_total_pence": 45084
+        },
+        {
+          "sku": "CHR-01",
+          "description": "Desk chair",
+          "qty": 8,
+          "unit_price_pence": 931,
+          "line_total_pence": 7448
+        },
+        {
+          "sku": "INK-BK",
+          "description": "Black ink cartridge",
+          "qty": 10,
+          "unit_price_pence": 6435,
+          "line_total_pence": 64350
+        },
+        {
+          "sku": "PAP-A4",
+          "description": "A4 paper, box",
+          "qty": 12,
+          "unit_price_pence": 8663,
+          "line_total_pence": 103956
+        }
+      ],
+      "net_pence": 220838,
+      "vat_pence": 44168,
+      "total_pence": 265006
+    }
+  ],
+  "invoice": {
+    "supplier": "Brightwell Office",
+    "invoice_no": "INV-1079",
+    "order_no": "PO-2038",
+    "lines": [
+      {
+        "sku": "BOX-M",
+        "description": "Medium carton, pack",
+        "qty": 12,
+        "unit_price_pence": 3757,
+        "line_total_pence": 45084
+      },
+      {
+        "sku": "CHR-01",
+        "description": "Desk chair",
+        "qty": 8,
+        "unit_price_pence": 931,
+        "line_total_pence": 7448
+      },
+      {
+        "sku": "INK-BK",
+        "description": "Black ink cartridge",
+        "qty": 10,
+        "unit_price_pence": 6435,
+        "line_total_pence": 64350
+      },
+      {
+        "sku": "PAP-A4",
+        "description": "A4 paper, box",
+        "qty": 12,
+        "unit_price_pence": 8663,
+        "line_total_pence": 103956
+      }
+    ],
+    "net_pence": 220838,
+    "vat_pence": 44168,
+    "total_pence": 265006
+  }
+}

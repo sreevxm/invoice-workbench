@@ -1,0 +1,73 @@
+{
+  "case_id": "case_018",
+  "order": {
+    "order_no": "PO-2018",
+    "supplier": "Larkhill Catering",
+    "lines": [
+      {
+        "sku": "GLV-L",
+        "description": "Work gloves, large",
+        "qty": 5,
+        "unit_price_pence": 6478
+      },
+      {
+        "sku": "CUP-12",
+        "description": "Paper cups, sleeve",
+        "qty": 8,
+        "unit_price_pence": 3267
+      },
+      {
+        "sku": "FLD-A4",
+        "description": "Folder, A4",
+        "qty": 9,
+        "unit_price_pence": 3062
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "GLV-L",
+      "qty_received": 5
+    },
+    {
+      "sku": "CUP-12",
+      "qty_received": 8
+    },
+    {
+      "sku": "FLD-A4",
+      "qty_received": 9
+    }
+  ],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Larkhill Catering",
+    "invoice_no": "INV-1059",
+    "order_no": "PO-2018",
+    "lines": [
+      {
+        "sku": "GLV-L",
+        "description": "Work gloves, large",
+        "qty": 4,
+        "unit_price_pence": 6478,
+        "line_total_pence": 25912
+      },
+      {
+        "sku": "CUP-12",
+        "description": "Paper cups, sleeve",
+        "qty": 8,
+        "unit_price_pence": 3267,
+        "line_total_pence": 26136
+      },
+      {
+        "sku": "FLD-A4",
+        "description": "Folder, A4",
+        "qty": 9,
+        "unit_price_pence": 3062,
+        "line_total_pence": 27558
+      }
+    ],
+    "net_pence": 79606,
+    "vat_pence": 15921,
+    "total_pence": 95527
+  }
+}

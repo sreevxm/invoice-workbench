@@ -1,0 +1,30 @@
+{
+  "case_id": "case_032",
+  "order": null,
+  "delivery": [],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Mossley Packaging",
+    "invoice_no": "INV-1073",
+    "order_no": "PO-2032",
+    "lines": [
+      {
+        "sku": "CHR-01",
+        "description": "Desk chair",
+        "qty": 12,
+        "unit_price_pence": 665,
+        "line_total_pence": 7980
+      },
+      {
+        "sku": "FLD-A4",
+        "description": "Folder, A4",
+        "qty": 12,
+        "unit_price_pence": 6702,
+        "line_total_pence": 80424
+      }
+    ],
+    "net_pence": 88404,
+    "vat_pence": 17681,
+    "total_pence": 106085
+  }
+}

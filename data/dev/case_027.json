@@ -1,0 +1,56 @@
+{
+  "case_id": "case_027",
+  "order": {
+    "order_no": "PO-2027",
+    "supplier": "Mossley Packaging",
+    "lines": [
+      {
+        "sku": "BIN-30",
+        "description": "Waste bin, 30 litre",
+        "qty": 12,
+        "unit_price_pence": 4321
+      },
+      {
+        "sku": "TAP-48",
+        "description": "Packing tape, 48mm",
+        "qty": 10,
+        "unit_price_pence": 4982
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "BIN-30",
+      "qty_received": 12
+    },
+    {
+      "sku": "TAP-48",
+      "qty_received": 10
+    }
+  ],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Mossley Packaging",
+    "invoice_no": "INV-1068",
+    "order_no": "PO-2027",
+    "lines": [
+      {
+        "sku": "BIN-30",
+        "description": "Waste bin, 30 litre",
+        "qty": 11,
+        "unit_price_pence": 4321,
+        "line_total_pence": 47531
+      },
+      {
+        "sku": "TAP-48",
+        "description": "Packing tape, 48mm",
+        "qty": 10,
+        "unit_price_pence": 4982,
+        "line_total_pence": 49820
+      }
+    ],
+    "net_pence": 97351,
+    "vat_pence": 19470,
+    "total_pence": 116821
+  }
+}

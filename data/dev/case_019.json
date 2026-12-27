@@ -1,0 +1,73 @@
+{
+  "case_id": "case_019",
+  "order": {
+    "order_no": "PO-2019",
+    "supplier": "Fenwick Tools",
+    "lines": [
+      {
+        "sku": "DRL-10",
+        "description": "Drill bit set",
+        "qty": 11,
+        "unit_price_pence": 3099
+      },
+      {
+        "sku": "GLV-L",
+        "description": "Work gloves, large",
+        "qty": 9,
+        "unit_price_pence": 8708
+      },
+      {
+        "sku": "BOX-M",
+        "description": "Medium carton, pack",
+        "qty": 11,
+        "unit_price_pence": 7484
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "DRL-10",
+      "qty_received": 13
+    },
+    {
+      "sku": "GLV-L",
+      "qty_received": 9
+    },
+    {
+      "sku": "BOX-M",
+      "qty_received": 11
+    }
+  ],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Fenwick Tools",
+    "invoice_no": "INV-1060",
+    "order_no": "PO-2019",
+    "lines": [
+      {
+        "sku": "DRL-10",
+        "description": "Drill bit set",
+        "qty": 11,
+        "unit_price_pence": 3099,
+        "line_total_pence": 34089
+      },
+      {
+        "sku": "GLV-L",
+        "description": "Work gloves, large",
+        "qty": 9,
+        "unit_price_pence": 8708,
+        "line_total_pence": 78372
+      },
+      {
+        "sku": "BOX-M",
+        "description": "Medium carton, pack",
+        "qty": 11,
+        "unit_price_pence": 7484,
+        "line_total_pence": 82324
+      }
+    ],
+    "net_pence": 194785,
+    "vat_pence": 38957,
+    "total_pence": 233742
+  }
+}

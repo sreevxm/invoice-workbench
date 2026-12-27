@@ -1,0 +1,56 @@
+{
+  "case_id": "case_011",
+  "order": {
+    "order_no": "PO-2011",
+    "supplier": "Larkhill Catering",
+    "lines": [
+      {
+        "sku": "INK-BK",
+        "description": "Black ink cartridge",
+        "qty": 11,
+        "unit_price_pence": 1560
+      },
+      {
+        "sku": "PAP-A4",
+        "description": "A4 paper, box",
+        "qty": 7,
+        "unit_price_pence": 4260
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "INK-BK",
+      "qty_received": 11
+    },
+    {
+      "sku": "PAP-A4",
+      "qty_received": 7
+    }
+  ],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Larkhill Catering",
+    "invoice_no": "INV-1052",
+    "order_no": "PO-2011",
+    "lines": [
+      {
+        "sku": "INK-BK",
+        "description": "Black ink cartridge",
+        "qty": 11,
+        "unit_price_pence": 1560,
+        "line_total_pence": 17160
+      },
+      {
+        "sku": "PAP-A4",
+        "description": "A4 paper, box",
+        "qty": 7,
+        "unit_price_pence": 4260,
+        "line_total_pence": 29820
+      }
+    ],
+    "net_pence": 46980,
+    "vat_pence": 9396,
+    "total_pence": 56376
+  }
+}

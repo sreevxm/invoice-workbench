@@ -1,0 +1,84 @@
+{
+  "case_id": "case_034",
+  "order": {
+    "order_no": "PO-2034",
+    "supplier": "Larkhill Catering",
+    "lines": [
+      {
+        "sku": "TAP-48",
+        "description": "Packing tape, 48mm",
+        "qty": 5,
+        "unit_price_pence": 3137
+      },
+      {
+        "sku": "CHR-01",
+        "description": "Desk chair",
+        "qty": 12,
+        "unit_price_pence": 822
+      },
+      {
+        "sku": "CLN-5L",
+        "description": "Floor cleaner, 5 litre",
+        "qty": 12,
+        "unit_price_pence": 4545
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "TAP-48",
+      "qty_received": 5
+    },
+    {
+      "sku": "CHR-01",
+      "qty_received": 12
+    },
+    {
+      "sku": "CLN-5L",
+      "qty_received": 12
+    },
+    {
+      "sku": "PAP-A4",
+      "qty_received": 2
+    }
+  ],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Larkhill Catering",
+    "invoice_no": "INV-1075",
+    "order_no": "PO-2034",
+    "lines": [
+      {
+        "sku": "TAP-48",
+        "description": "Packing tape, 48mm",
+        "qty": 5,
+        "unit_price_pence": 3137,
+        "line_total_pence": 15685
+      },
+      {
+        "sku": "CHR-01",
+        "description": "Desk chair",
+        "qty": 12,
+        "unit_price_pence": 822,
+        "line_total_pence": 9864
+      },
+      {
+        "sku": "CLN-5L",
+        "description": "Floor cleaner, 5 litre",
+        "qty": 12,
+        "unit_price_pence": 4545,
+        "line_total_pence": 54540
+      },
+      {
+        "sku": "PAP-A4",
+        "description": "A4 paper, box",
+        "qty": 2,
+        "unit_price_pence": 1500,
+        "line_total_pence": 3000
+      }
+    ],
+    "net_pence": 83089,
+    "vat_pence": 16618,
+    "total_pence": 99707
+  }
+}

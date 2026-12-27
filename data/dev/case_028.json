@@ -1,0 +1,56 @@
+{
+  "case_id": "case_028",
+  "order": {
+    "order_no": "PO-2028",
+    "supplier": "Fenwick Tools",
+    "lines": [
+      {
+        "sku": "FLD-A4",
+        "description": "Folder, A4",
+        "qty": 4,
+        "unit_price_pence": 4810
+      },
+      {
+        "sku": "GLV-L",
+        "description": "Work gloves, large",
+        "qty": 9,
+        "unit_price_pence": 4944
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "FLD-A4",
+      "qty_received": 4
+    },
+    {
+      "sku": "GLV-L",
+      "qty_received": 9
+    }
+  ],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Fenwick Tools",
+    "invoice_no": "INV-1069",
+    "order_no": "PO-2028",
+    "lines": [
+      {
+        "sku": "FLD-A4",
+        "description": "Folder, A4",
+        "qty": 4,
+        "unit_price_pence": 4810,
+        "line_total_pence": 19240
+      },
+      {
+        "sku": "GLV-L",
+        "description": "Work gloves, large",
+        "qty": 9,
+        "unit_price_pence": 4944,
+        "line_total_pence": 44496
+      }
+    ],
+    "net_pence": 63736,
+    "vat_pence": 12747,
+    "total_pence": 76483
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "case_id": "case_033",
+  "order": {
+    "order_no": "PO-2033",
+    "supplier": "Fenwick Tools",
+    "lines": [
+      {
+        "sku": "LMP-02",
+        "description": "Desk lamp",
+        "qty": 4,
+        "unit_price_pence": 4735
+      },
+      {
+        "sku": "PAP-A4",
+        "description": "A4 paper, box",
+        "qty": 12,
+        "unit_price_pence": 8045
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "LMP-02",
+      "qty_received": 4
+    },
+    {
+      "sku": "PAP-A4",
+      "qty_received": 12
+    }
+  ],
+  "earlier_invoices": [
+    {
+      "supplier": "Fenwick Tools",
+      "invoice_no": "INV-1074",
+      "order_no": "PO-2033",
+      "lines": [
+        {
+          "sku": "LMP-02",
+          "description": "Desk lamp",
+          "qty": 4,
+          "unit_price_pence": 4735,
+          "line_total_pence": 18940
+        },
+        {
+          "sku": "PAP-A4",
+          "description": "A4 paper, box",
+          "qty": 12,
+          "unit_price_pence": 8045,
+          "line_total_pence": 96540
+        }
+      ],
+      "net_pence": 115480,
+      "vat_pence": 23096,
+      "total_pence": 138576
+    }
+  ],
+  "invoice": {
+    "supplier": "Fenwick Tools",
+    "invoice_no": "INV-1074",
+    "order_no": "PO-2033",
+    "lines": [
+      {
+        "sku": "LMP-02",
+        "description": "Desk lamp",
+        "qty": 4,
+        "unit_price_pence": 4735,
+        "line_total_pence": 18940
+      },
+      {
+        "sku": "PAP-A4",
+        "description": "A4 paper, box",
+        "qty": 12,
+        "unit_price_pence": 8045,
+        "line_total_pence": 96540
+      }
+    ],
+    "net_pence": 115480,
+    "vat_pence": 23096,
+    "total_pence": 138576
+  }
+}

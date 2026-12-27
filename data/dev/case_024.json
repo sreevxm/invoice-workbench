@@ -1,0 +1,56 @@
+{
+  "case_id": "case_024",
+  "order": {
+    "order_no": "PO-2024",
+    "supplier": "Fenwick Tools",
+    "lines": [
+      {
+        "sku": "PAP-A4",
+        "description": "A4 paper, box",
+        "qty": 8,
+        "unit_price_pence": 6991
+      },
+      {
+        "sku": "GLV-L",
+        "description": "Work gloves, large",
+        "qty": 4,
+        "unit_price_pence": 13982
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "PAP-A4",
+      "qty_received": 8
+    },
+    {
+      "sku": "GLV-L",
+      "qty_received": 4
+    }
+  ],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Fenwick Tools",
+    "invoice_no": "INV-1065",
+    "order_no": "PO-2024",
+    "lines": [
+      {
+        "sku": "PAP-A4",
+        "description": "A4 paper, box",
+        "qty": 6,
+        "unit_price_pence": 6991,
+        "line_total_pence": 41946
+      },
+      {
+        "sku": "GLV-L",
+        "description": "Work gloves, large",
+        "qty": 5,
+        "unit_price_pence": 13982,
+        "line_total_pence": 69910
+      }
+    ],
+    "net_pence": 111856,
+    "vat_pence": 22371,
+    "total_pence": 134227
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "case_id": "case_030",
+  "order": {
+    "order_no": "PO-2030",
+    "supplier": "Harbour Paper Co",
+    "lines": [
+      {
+        "sku": "PAP-A4",
+        "description": "A4 paper, box",
+        "qty": 5,
+        "unit_price_pence": 811
+      },
+      {
+        "sku": "INK-BK",
+        "description": "Black ink cartridge",
+        "qty": 6,
+        "unit_price_pence": 8762
+      },
+      {
+        "sku": "CHR-01",
+        "description": "Desk chair",
+        "qty": 9,
+        "unit_price_pence": 5151
+      },
+      {
+        "sku": "BIN-30",
+        "description": "Waste bin, 30 litre",
+        "qty": 4,
+        "unit_price_pence": 7159
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "PAP-A4",
+      "qty_received": 4
+    },
+    {
+      "sku": "INK-BK",
+      "qty_received": 6
+    },
+    {
+      "sku": "CHR-01",
+      "qty_received": 9
+    },
+    {
+      "sku": "BIN-30",
+      "qty_received": 4
+    }
+  ],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Harbour Paper Co",
+    "invoice_no": "INV-1071",
+    "order_no": "PO-2030",
+    "lines": [
+      {
+        "sku": "PAP-A4",
+        "description": "A4 paper, box",
+        "qty": 5,
+        "unit_price_pence": 811,
+        "line_total_pence": 4055
+      },
+      {
+        "sku": "INK-BK",
+        "description": "Black ink cartridge",
+        "qty": 6,
+        "unit_price_pence": 8762,
+        "line_total_pence": 52572
+      },
+      {
+        "sku": "CHR-01",
+        "description": "Desk chair",
+        "qty": 9,
+        "unit_price_pence": 5151,
+        "line_total_pence": 46359
+      },
+      {
+        "sku": "BIN-30",
+        "description": "Waste bin, 30 litre",
+        "qty": 4,
+        "unit_price_pence": 7159,
+        "line_total_pence": 28636
+      }
+    ],
+    "net_pence": 131622,
+    "vat_pence": 26324,
+    "total_pence": 157946
+  }
+}

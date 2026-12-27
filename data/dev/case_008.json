@@ -1,0 +1,73 @@
+{
+  "case_id": "case_008",
+  "order": {
+    "order_no": "PO-2008",
+    "supplier": "Harbour Paper Co",
+    "lines": [
+      {
+        "sku": "FLD-A4",
+        "description": "Folder, A4",
+        "qty": 12,
+        "unit_price_pence": 8345
+      },
+      {
+        "sku": "DRL-10",
+        "description": "Drill bit set",
+        "qty": 10,
+        "unit_price_pence": 750
+      },
+      {
+        "sku": "BIN-30",
+        "description": "Waste bin, 30 litre",
+        "qty": 8,
+        "unit_price_pence": 5388
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "FLD-A4",
+      "qty_received": 12
+    },
+    {
+      "sku": "DRL-10",
+      "qty_received": 10
+    },
+    {
+      "sku": "BIN-30",
+      "qty_received": 8
+    }
+  ],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Harbour Paper Co",
+    "invoice_no": "INV-1049",
+    "order_no": "PO-2008",
+    "lines": [
+      {
+        "sku": "FLD-A4",
+        "description": "Folder, A4",
+        "qty": 12,
+        "unit_price_pence": 8345,
+        "line_total_pence": 100140
+      },
+      {
+        "sku": "DRL-10",
+        "description": "Drill bit set",
+        "qty": 10,
+        "unit_price_pence": 750,
+        "line_total_pence": 7500
+      },
+      {
+        "sku": "BIN-30",
+        "description": "Waste bin, 30 litre",
+        "qty": 8,
+        "unit_price_pence": 5388,
+        "line_total_pence": 43104
+      }
+    ],
+    "net_pence": 150744,
+    "vat_pence": 30149,
+    "total_pence": 180893
+  }
+}

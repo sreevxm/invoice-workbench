@@ -1,0 +1,90 @@
+{
+  "case_id": "case_005",
+  "order": {
+    "order_no": "PO-2005",
+    "supplier": "Mossley Packaging",
+    "lines": [
+      {
+        "sku": "GLV-L",
+        "description": "Work gloves, large",
+        "qty": 7,
+        "unit_price_pence": 2199
+      },
+      {
+        "sku": "DRL-10",
+        "description": "Drill bit set",
+        "qty": 11,
+        "unit_price_pence": 7890
+      },
+      {
+        "sku": "CHR-01",
+        "description": "Desk chair",
+        "qty": 12,
+        "unit_price_pence": 4312
+      },
+      {
+        "sku": "BIN-30",
+        "description": "Waste bin, 30 litre",
+        "qty": 12,
+        "unit_price_pence": 6787
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "GLV-L",
+      "qty_received": 7
+    },
+    {
+      "sku": "DRL-10",
+      "qty_received": 11
+    },
+    {
+      "sku": "CHR-01",
+      "qty_received": 12
+    },
+    {
+      "sku": "BIN-30",
+      "qty_received": 12
+    }
+  ],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Mossley Packaging",
+    "invoice_no": "INV-1046",
+    "order_no": "PO-2005",
+    "lines": [
+      {
+        "sku": "GLV-L",
+        "description": "Work gloves, large",
+        "qty": 7,
+        "unit_price_pence": 2199,
+        "line_total_pence": 15393
+      },
+      {
+        "sku": "DRL-10",
+        "description": "Drill bit set",
+        "qty": 11,
+        "unit_price_pence": 7890,
+        "line_total_pence": 86790
+      },
+      {
+        "sku": "CHR-01",
+        "description": "Desk chair",
+        "qty": 12,
+        "unit_price_pence": 4312,
+        "line_total_pence": 51744
+      },
+      {
+        "sku": "BIN-30",
+        "description": "Waste bin, 30 litre",
+        "qty": 12,
+        "unit_price_pence": 6787,
+        "line_total_pence": 81444
+      }
+    ],
+    "net_pence": 235371,
+    "vat_pence": 47074,
+    "total_pence": 283345
+  }
+}
