@@ -6,6 +6,9 @@ problem highlighted.
 
 **AI reads. Code decides. A person handles doubt.**
 
+[Case study](https://sreevxm.github.io/invoice-workbench/) ·
+[57-second demo video](https://sreevxm.github.io/invoice-workbench/demo.mp4)
+
 **Status:** Phase 4 of 4 (testing and case study). The AI reader
 works on the 42 practice PDFs. The sealed test has run once.
 
@@ -121,6 +124,12 @@ the freeze. This is paid, and asks first.
 
 Then open `case-study/index.html`. Edit `template.html`, not `index.html`. Every
 result comes from `evals/results.json`, or says "Not measured yet".
+
+To update the live page, commit first, then run:
+
+```bash
+git subtree push --prefix case-study origin gh-pages
+```
 
 ## Run the tests
 

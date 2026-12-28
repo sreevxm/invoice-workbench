@@ -14,8 +14,8 @@ HERE = Path(__file__).parent
 RESULTS = HERE.parent / "evals" / "results.json"
 
 # Fill these in once they exist. Until then the page says so, instead of linking nowhere.
-VIDEO_URL = None
-CODE_URL = None
+VIDEO_URL = "demo.mp4"
+CODE_URL = "https://github.com/sreevxm/invoice-workbench"
 
 NOT_YET = "Not measured yet"
 METHODS = [("totals_only", "Totals only", "Approve if the totals match"),
