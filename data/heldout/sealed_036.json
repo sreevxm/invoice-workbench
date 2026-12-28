@@ -1,0 +1,73 @@
+{
+  "case_id": "sealed_036",
+  "order": {
+    "order_no": "PO-5036",
+    "supplier": "Fenwick Tools",
+    "lines": [
+      {
+        "sku": "INK-BK",
+        "description": "Black ink cartridge",
+        "qty": 5,
+        "unit_price_pence": 7561
+      },
+      {
+        "sku": "LMP-02",
+        "description": "Desk lamp",
+        "qty": 12,
+        "unit_price_pence": 8136
+      },
+      {
+        "sku": "GLV-L",
+        "description": "Work gloves, large",
+        "qty": 10,
+        "unit_price_pence": 6945
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "INK-BK",
+      "qty_received": 5
+    },
+    {
+      "sku": "LMP-02",
+      "qty_received": 12
+    },
+    {
+      "sku": "GLV-L",
+      "qty_received": 10
+    }
+  ],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Fenwick Tools",
+    "invoice_no": "INV-7036",
+    "order_no": "PO-5036",
+    "lines": [
+      {
+        "sku": "INK-BK",
+        "description": "Black ink cartridge",
+        "qty": 5,
+        "unit_price_pence": 7561,
+        "line_total_pence": 37805
+      },
+      {
+        "sku": "LMP-02",
+        "description": "Desk lamp",
+        "qty": 12,
+        "unit_price_pence": 8136,
+        "line_total_pence": 97632
+      },
+      {
+        "sku": "GLV-L",
+        "description": "Work gloves, large",
+        "qty": 10,
+        "unit_price_pence": 6945,
+        "line_total_pence": 69450
+      }
+    ],
+    "net_pence": 204887,
+    "vat_pence": 40977,
+    "total_pence": 245864
+  }
+}

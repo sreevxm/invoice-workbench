@@ -10,7 +10,7 @@ from collections import Counter
 import pytest
 
 import config
-from evals import measure, methods, sealed
+from evals import measure, methods, read_pdfs, sealed
 from src import pdfs, reader, verify
 from src.generate import build_cases, make_case, same_total_wrong_items
 from src.models import Reading
@@ -239,3 +239,19 @@ def test_the_freeze_is_checked_with_git(tmp_path, monkeypatch):
     (tmp_path / "src/extra.py").write_text("a new file\n")
     with pytest.raises(SystemExit, match="src/extra.py"):
         sealed.frozen_commit()
+
+
+def test_healthy_practice_covers_every_healthy_kind(fake):
+    items = read_pdfs.load("healthy")
+    assert all(item.answer.fault is None for item in items)
+    kinds = set()
+    for item in items:
+        invoice, order = item.case.invoice, {x.sku: x.qty for x in item.case.order.lines}
+        billed = Counter()
+        for line in invoice.lines:
+            billed[line.sku] += line.qty
+        kinds.add((len(invoice.lines) > len(order), invoice.vat_pence != verify.vat_on(invoice.net_pence),
+                   {x.sku: x.qty_received for x in item.case.delivery} != order, dict(billed) != order))
+    assert len(kinds) == 5
+    sealed.main(["healthy"])
+    assert len(fake) == 5 and not sealed.RESULTS.exists()

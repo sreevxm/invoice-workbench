@@ -1,0 +1,73 @@
+{
+  "case_id": "sealed_035",
+  "order": {
+    "order_no": "PO-5035",
+    "supplier": "Brightwell Office",
+    "lines": [
+      {
+        "sku": "PAP-A4",
+        "description": "A4 paper, box",
+        "qty": 8,
+        "unit_price_pence": 4050
+      },
+      {
+        "sku": "FLD-A4",
+        "description": "Folder, A4",
+        "qty": 8,
+        "unit_price_pence": 893
+      },
+      {
+        "sku": "LMP-02",
+        "description": "Desk lamp",
+        "qty": 12,
+        "unit_price_pence": 1904
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "PAP-A4",
+      "qty_received": 8
+    },
+    {
+      "sku": "FLD-A4",
+      "qty_received": 8
+    },
+    {
+      "sku": "LMP-02",
+      "qty_received": 12
+    }
+  ],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Brightwell Office",
+    "invoice_no": "INV-7035",
+    "order_no": "PO-5035",
+    "lines": [
+      {
+        "sku": "PAP-A4",
+        "description": "A4 paper, box",
+        "qty": 8,
+        "unit_price_pence": 4050,
+        "line_total_pence": 32400
+      },
+      {
+        "sku": "FLD-A4",
+        "description": "Folder, A4",
+        "qty": 8,
+        "unit_price_pence": 893,
+        "line_total_pence": 7144
+      },
+      {
+        "sku": "LMP-02",
+        "description": "Desk lamp",
+        "qty": 12,
+        "unit_price_pence": 1904,
+        "line_total_pence": 22848
+      }
+    ],
+    "net_pence": 62392,
+    "vat_pence": 12478,
+    "total_pence": 74870
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "supplier": "Mossley Packaging",
+  "invoice_no": "INV-1068",
+  "order_no": "PO-2027",
+  "lines": [
+    {
+      "sku": "BIN-30",
+      "description": "Waste bin, 30 litre",
+      "qty": "11",
+      "unit_price": "£43.21",
+      "line_total": "£475.31"
+    },
+    {
+      "sku": "TAP-48",
+      "description": "Packing tape, 48mm",
+      "qty": "10",
+      "unit_price": "£49.82",
+      "line_total": "£498.20"
+    }
+  ],
+  "net": "£973.51",
+  "vat": "£194.70",
+  "total": "£1,168.21"
+}

@@ -1,0 +1,97 @@
+{
+  "case_id": "sealed_039",
+  "order": {
+    "order_no": "PO-5039",
+    "supplier": "Mossley Packaging",
+    "lines": [
+      {
+        "sku": "CUP-12",
+        "description": "Paper cups, sleeve",
+        "qty": 4,
+        "unit_price_pence": 8356
+      },
+      {
+        "sku": "INK-BK",
+        "description": "Black ink cartridge",
+        "qty": 5,
+        "unit_price_pence": 2214
+      },
+      {
+        "sku": "PAP-A4",
+        "description": "A4 paper, box",
+        "qty": 10,
+        "unit_price_pence": 551
+      },
+      {
+        "sku": "TAP-48",
+        "description": "Packing tape, 48mm",
+        "qty": 7,
+        "unit_price_pence": 6453
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "CUP-12",
+      "qty_received": 4
+    },
+    {
+      "sku": "INK-BK",
+      "qty_received": 5
+    },
+    {
+      "sku": "PAP-A4",
+      "qty_received": 10
+    },
+    {
+      "sku": "TAP-48",
+      "qty_received": 7
+    }
+  ],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Mossley Packaging",
+    "invoice_no": "INV-7039",
+    "order_no": "PO-5039",
+    "lines": [
+      {
+        "sku": "CUP-12",
+        "description": "Paper cups, sleeve",
+        "qty": 3,
+        "unit_price_pence": 8356,
+        "line_total_pence": 25068
+      },
+      {
+        "sku": "INK-BK",
+        "description": "Black ink cartridge",
+        "qty": 5,
+        "unit_price_pence": 2214,
+        "line_total_pence": 11070
+      },
+      {
+        "sku": "PAP-A4",
+        "description": "A4 paper, box",
+        "qty": 10,
+        "unit_price_pence": 551,
+        "line_total_pence": 5510
+      },
+      {
+        "sku": "TAP-48",
+        "description": "Packing tape, 48mm",
+        "qty": 7,
+        "unit_price_pence": 6453,
+        "line_total_pence": 45171
+      },
+      {
+        "sku": "CUP-12",
+        "description": "Paper cups, sleeve",
+        "qty": 1,
+        "unit_price_pence": 8356,
+        "line_total_pence": 8356
+      }
+    ],
+    "net_pence": 95175,
+    "vat_pence": 19035,
+    "total_pence": 114210
+  }
+}

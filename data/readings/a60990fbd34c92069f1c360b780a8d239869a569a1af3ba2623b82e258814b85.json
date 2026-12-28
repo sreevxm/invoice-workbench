@@ -1,0 +1,24 @@
+{
+  "supplier": "Fenwick Tools",
+  "invoice_no": "INV-3002",
+  "order_no": "PO-3002",
+  "lines": [
+    {
+      "sku": "GLV-L",
+      "description": "Work gloves, large",
+      "qty": "6",
+      "unit_price": "£12.00",
+      "line_total": "£72.00"
+    },
+    {
+      "sku": "DRL-10",
+      "description": "Drill bit set",
+      "qty": "6",
+      "unit_price": "£24.00",
+      "line_total": "£144.00"
+    }
+  ],
+  "net": "£216.00",
+  "vat": "£43.20",
+  "total": "£259.20"
+}

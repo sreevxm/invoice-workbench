@@ -1,0 +1,73 @@
+{
+  "case_id": "sealed_029",
+  "order": {
+    "order_no": "PO-5029",
+    "supplier": "Harbour Paper Co",
+    "lines": [
+      {
+        "sku": "CHR-01",
+        "description": "Desk chair",
+        "qty": 7,
+        "unit_price_pence": 1310
+      },
+      {
+        "sku": "CUP-12",
+        "description": "Paper cups, sleeve",
+        "qty": 7,
+        "unit_price_pence": 435
+      },
+      {
+        "sku": "CLN-5L",
+        "description": "Floor cleaner, 5 litre",
+        "qty": 4,
+        "unit_price_pence": 8840
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "CHR-01",
+      "qty_received": 7
+    },
+    {
+      "sku": "CUP-12",
+      "qty_received": 7
+    },
+    {
+      "sku": "CLN-5L",
+      "qty_received": 4
+    }
+  ],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Harbour Paper Co",
+    "invoice_no": "INV-7029",
+    "order_no": "PO-5029",
+    "lines": [
+      {
+        "sku": "CHR-01",
+        "description": "Desk chair",
+        "qty": 7,
+        "unit_price_pence": 1310,
+        "line_total_pence": 9170
+      },
+      {
+        "sku": "CUP-12",
+        "description": "Paper cups, sleeve",
+        "qty": 7,
+        "unit_price_pence": 435,
+        "line_total_pence": 3045
+      },
+      {
+        "sku": "CLN-5L",
+        "description": "Floor cleaner, 5 litre",
+        "qty": 4,
+        "unit_price_pence": 8840,
+        "line_total_pence": 35360
+      }
+    ],
+    "net_pence": 47575,
+    "vat_pence": 9515,
+    "total_pence": 57090
+  }
+}

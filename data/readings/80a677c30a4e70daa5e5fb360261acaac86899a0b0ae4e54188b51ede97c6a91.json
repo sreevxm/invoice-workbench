@@ -1,0 +1,31 @@
+{
+  "supplier": "Fenwick Tools",
+  "invoice_no": "INV-1081",
+  "order_no": "PO-2040",
+  "lines": [
+    {
+      "sku": "CUP-12",
+      "description": "Paper cups, sleeve",
+      "qty": "6",
+      "unit_price": "65.67",
+      "line_total": "394.02"
+    },
+    {
+      "sku": "BOX-M",
+      "description": "Medium carton, pack",
+      "qty": "7",
+      "unit_price": "3.54",
+      "line_total": "24.78"
+    },
+    {
+      "sku": "TAP-48",
+      "description": "Packing tape, 48mm",
+      "qty": "11",
+      "unit_price": "71.24",
+      "line_total": "783.64"
+    }
+  ],
+  "net": "1,202.44",
+  "vat": "240.49",
+  "total": "1,442.93"
+}

@@ -1,0 +1,73 @@
+{
+  "case_id": "sealed_026",
+  "order": {
+    "order_no": "PO-5026",
+    "supplier": "Brightwell Office",
+    "lines": [
+      {
+        "sku": "CUP-12",
+        "description": "Paper cups, sleeve",
+        "qty": 12,
+        "unit_price_pence": 8021
+      },
+      {
+        "sku": "DRL-10",
+        "description": "Drill bit set",
+        "qty": 8,
+        "unit_price_pence": 7084
+      },
+      {
+        "sku": "CHR-01",
+        "description": "Desk chair",
+        "qty": 4,
+        "unit_price_pence": 445
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "CUP-12",
+      "qty_received": 13
+    },
+    {
+      "sku": "DRL-10",
+      "qty_received": 8
+    },
+    {
+      "sku": "CHR-01",
+      "qty_received": 4
+    }
+  ],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Brightwell Office",
+    "invoice_no": "INV-7026",
+    "order_no": "PO-5026",
+    "lines": [
+      {
+        "sku": "CUP-12",
+        "description": "Paper cups, sleeve",
+        "qty": 13,
+        "unit_price_pence": 8021,
+        "line_total_pence": 104273
+      },
+      {
+        "sku": "DRL-10",
+        "description": "Drill bit set",
+        "qty": 8,
+        "unit_price_pence": 7084,
+        "line_total_pence": 56672
+      },
+      {
+        "sku": "CHR-01",
+        "description": "Desk chair",
+        "qty": 4,
+        "unit_price_pence": 445,
+        "line_total_pence": 1780
+      }
+    ],
+    "net_pence": 162725,
+    "vat_pence": 32545,
+    "total_pence": 195270
+  }
+}

@@ -21,6 +21,9 @@ from src.models import Answer, Case, Reading, ReadingLine
 
 RECORD = config.ROOT / "evals" / "practice_calls.json"  # time and cost of each paid call
 SMALL = ["trick", "case_001", "case_002", "case_003", "case_004"]
+# One of each healthy kind: exact, extra goods not billed, one item on two lines,
+# billed for less than ordered, and VAT 1p out.
+HEALTHY = ["case_008", "case_010", "case_017", "case_018", "case_022"]
 DEMO_ANSWERS = {
     "healthy": Answer(case_id="healthy", fault=None, expected_status="APPROVED", expected_codes=[]),
     "trick": Answer(case_id="trick", fault="same_total_wrong_items", expected_status="NEEDS_REVIEW",
@@ -45,8 +48,8 @@ class Item:
 
 
 def load(stage: str) -> list[Item]:
-    names = SMALL if stage == "small" else sorted(
-        {p.stem for p in config.DEV_DIR.glob("case_*.json")} - set(SMALL)) + ["healthy"]
+    rest = sorted({p.stem for p in config.DEV_DIR.glob("case_*.json")} - set(SMALL)) + ["healthy"]
+    names = {"small": SMALL, "healthy": HEALTHY, "rest": rest}[stage]
     items = []
     for name in names:
         demo = name in DEMO_ANSWERS

@@ -1,0 +1,38 @@
+{
+  "supplier": "Northgate Supplies",
+  "invoice_no": "INV-1062",
+  "order_no": "PO-2021",
+  "lines": [
+    {
+      "sku": "CHR-01",
+      "description": "Desk chair",
+      "qty": "11",
+      "unit_price": "£37.47",
+      "line_total": "£412.17"
+    },
+    {
+      "sku": "TAP-48",
+      "description": "Packing tape, 48mm",
+      "qty": "5",
+      "unit_price": "£47.95",
+      "line_total": "£239.75"
+    },
+    {
+      "sku": "CUP-12",
+      "description": "Paper cups, sleeve",
+      "qty": "12",
+      "unit_price": "£37.13",
+      "line_total": "£445.56"
+    },
+    {
+      "sku": "CHR-01",
+      "description": "Desk chair",
+      "qty": "1",
+      "unit_price": "£37.47",
+      "line_total": "£37.47"
+    }
+  ],
+  "net": "£1,134.95",
+  "vat": "£226.99",
+  "total": "£1,361.94"
+}

@@ -1,0 +1,24 @@
+{
+  "supplier": "Brightwell Office",
+  "invoice_no": "INV-1045",
+  "order_no": "PO-2004",
+  "lines": [
+    {
+      "sku": "CLN-5L",
+      "description": "Floor cleaner, 5 litre",
+      "qty": "4",
+      "unit_price": "10.00",
+      "line_total": "40.00"
+    },
+    {
+      "sku": "LMP-02",
+      "description": "Desk lamp",
+      "qty": "13",
+      "unit_price": "20.00",
+      "line_total": "260.00"
+    }
+  ],
+  "net": "300.00",
+  "vat": "60.00",
+  "total": "360.00"
+}

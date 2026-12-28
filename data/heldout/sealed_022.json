@@ -1,0 +1,44 @@
+{
+  "case_id": "sealed_022",
+  "order": null,
+  "delivery": [],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Harbour Paper Co",
+    "invoice_no": "INV-7022",
+    "order_no": null,
+    "lines": [
+      {
+        "sku": "TAP-48",
+        "description": "Packing tape, 48mm",
+        "qty": 7,
+        "unit_price_pence": 3029,
+        "line_total_pence": 21203
+      },
+      {
+        "sku": "PAP-A4",
+        "description": "A4 paper, box",
+        "qty": 6,
+        "unit_price_pence": 4353,
+        "line_total_pence": 26118
+      },
+      {
+        "sku": "CHR-01",
+        "description": "Desk chair",
+        "qty": 6,
+        "unit_price_pence": 1526,
+        "line_total_pence": 9156
+      },
+      {
+        "sku": "FLD-A4",
+        "description": "Folder, A4",
+        "qty": 5,
+        "unit_price_pence": 5115,
+        "line_total_pence": 25575
+      }
+    ],
+    "net_pence": 82052,
+    "vat_pence": 16410,
+    "total_pence": 98462
+  }
+}

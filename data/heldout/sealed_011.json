@@ -1,0 +1,90 @@
+{
+  "case_id": "sealed_011",
+  "order": {
+    "order_no": "PO-5011",
+    "supplier": "Mossley Packaging",
+    "lines": [
+      {
+        "sku": "DRL-10",
+        "description": "Drill bit set",
+        "qty": 10,
+        "unit_price_pence": 4657
+      },
+      {
+        "sku": "FLD-A4",
+        "description": "Folder, A4",
+        "qty": 7,
+        "unit_price_pence": 3505
+      },
+      {
+        "sku": "CUP-12",
+        "description": "Paper cups, sleeve",
+        "qty": 10,
+        "unit_price_pence": 964
+      },
+      {
+        "sku": "CLN-5L",
+        "description": "Floor cleaner, 5 litre",
+        "qty": 4,
+        "unit_price_pence": 1002
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "DRL-10",
+      "qty_received": 8
+    },
+    {
+      "sku": "FLD-A4",
+      "qty_received": 7
+    },
+    {
+      "sku": "CUP-12",
+      "qty_received": 10
+    },
+    {
+      "sku": "CLN-5L",
+      "qty_received": 4
+    }
+  ],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Mossley Packaging",
+    "invoice_no": "INV-7011",
+    "order_no": "PO-5011",
+    "lines": [
+      {
+        "sku": "DRL-10",
+        "description": "Drill bit set",
+        "qty": 10,
+        "unit_price_pence": 4657,
+        "line_total_pence": 46570
+      },
+      {
+        "sku": "FLD-A4",
+        "description": "Folder, A4",
+        "qty": 7,
+        "unit_price_pence": 3505,
+        "line_total_pence": 24535
+      },
+      {
+        "sku": "CUP-12",
+        "description": "Paper cups, sleeve",
+        "qty": 10,
+        "unit_price_pence": 964,
+        "line_total_pence": 9640
+      },
+      {
+        "sku": "CLN-5L",
+        "description": "Floor cleaner, 5 litre",
+        "qty": 4,
+        "unit_price_pence": 1002,
+        "line_total_pence": 4008
+      }
+    ],
+    "net_pence": 84753,
+    "vat_pence": 16951,
+    "total_pence": 101704
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "supplier": "Brightwell Office",
+  "invoice_no": "INV-1054",
+  "order_no": "PO-2013",
+  "lines": [
+    {
+      "sku": "CUP-12",
+      "description": "Paper cups, sleeve",
+      "qty": "6",
+      "unit_price": "£23.17",
+      "line_total": "£139.02"
+    },
+    {
+      "sku": "BOX-M",
+      "description": "Medium carton, pack",
+      "qty": "8",
+      "unit_price": "£85.18",
+      "line_total": "£681.44"
+    },
+    {
+      "sku": "INK-BK",
+      "description": "Black ink cartridge",
+      "qty": "10",
+      "unit_price": "£65.96",
+      "line_total": "£659.60"
+    },
+    {
+      "sku": "GLV-L",
+      "description": "Work gloves, large",
+      "qty": "6",
+      "unit_price": "£87.20",
+      "line_total": "£523.20"
+    }
+  ],
+  "net": "£2,003.26",
+  "vat": "£400.65",
+  "total": "£2,403.91"
+}

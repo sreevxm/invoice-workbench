@@ -1,0 +1,24 @@
+{
+  "supplier": "Northgate Supplies",
+  "invoice_no": "INV-1048",
+  "order_no": "PO-2007",
+  "lines": [
+    {
+      "sku": "CHR-01",
+      "description": "Desk chair",
+      "qty": "11",
+      "unit_price": "£87.67",
+      "line_total": "£964.37"
+    },
+    {
+      "sku": "BIN-30",
+      "description": "Waste bin, 30 litre",
+      "qty": "11",
+      "unit_price": "£60.97",
+      "line_total": "£670.67"
+    }
+  ],
+  "net": "£1,635.04",
+  "vat": "£327.01",
+  "total": "£1,962.05"
+}

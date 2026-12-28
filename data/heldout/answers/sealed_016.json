@@ -1,0 +1,9 @@
+{
+  "case_id": "sealed_016",
+  "fault": "duplicate",
+  "expected_status": "NEEDS_REVIEW",
+  "expected_codes": [
+    "DUPLICATE",
+    "ALREADY_BILLED"
+  ]
+}

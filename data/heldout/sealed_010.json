@@ -1,0 +1,90 @@
+{
+  "case_id": "sealed_010",
+  "order": {
+    "order_no": "PO-5010",
+    "supplier": "Northgate Supplies",
+    "lines": [
+      {
+        "sku": "TAP-48",
+        "description": "Packing tape, 48mm",
+        "qty": 11,
+        "unit_price_pence": 7160
+      },
+      {
+        "sku": "INK-BK",
+        "description": "Black ink cartridge",
+        "qty": 10,
+        "unit_price_pence": 6730
+      },
+      {
+        "sku": "FLD-A4",
+        "description": "Folder, A4",
+        "qty": 7,
+        "unit_price_pence": 4385
+      },
+      {
+        "sku": "CHR-01",
+        "description": "Desk chair",
+        "qty": 8,
+        "unit_price_pence": 1700
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "TAP-48",
+      "qty_received": 11
+    },
+    {
+      "sku": "INK-BK",
+      "qty_received": 10
+    },
+    {
+      "sku": "FLD-A4",
+      "qty_received": 7
+    },
+    {
+      "sku": "CHR-01",
+      "qty_received": 8
+    }
+  ],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Northgate Supplies",
+    "invoice_no": "INV-7010",
+    "order_no": "PO-5010",
+    "lines": [
+      {
+        "sku": "TAP-48",
+        "description": "Packing tape, 48mm",
+        "qty": 11,
+        "unit_price_pence": 7160,
+        "line_total_pence": 78760
+      },
+      {
+        "sku": "INK-BK",
+        "description": "Black ink cartridge",
+        "qty": 10,
+        "unit_price_pence": 6730,
+        "line_total_pence": 67300
+      },
+      {
+        "sku": "FLD-A4",
+        "description": "Folder, A4",
+        "qty": 7,
+        "unit_price_pence": 4385,
+        "line_total_pence": 30695
+      },
+      {
+        "sku": "CHR-01",
+        "description": "Desk chair",
+        "qty": 8,
+        "unit_price_pence": 1700,
+        "line_total_pence": 13600
+      }
+    ],
+    "net_pence": 190355,
+    "vat_pence": 38071,
+    "total_pence": 228426
+  }
+}

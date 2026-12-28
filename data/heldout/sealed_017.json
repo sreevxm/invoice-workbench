@@ -1,0 +1,56 @@
+{
+  "case_id": "sealed_017",
+  "order": {
+    "order_no": "PO-5017",
+    "supplier": "Mossley Packaging",
+    "lines": [
+      {
+        "sku": "GLV-L",
+        "description": "Work gloves, large",
+        "qty": 11,
+        "unit_price_pence": 3289
+      },
+      {
+        "sku": "FLD-A4",
+        "description": "Folder, A4",
+        "qty": 10,
+        "unit_price_pence": 1150
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "GLV-L",
+      "qty_received": 8
+    },
+    {
+      "sku": "FLD-A4",
+      "qty_received": 10
+    }
+  ],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Mossley Packaging",
+    "invoice_no": "INV-7017",
+    "order_no": "PO-5017",
+    "lines": [
+      {
+        "sku": "GLV-L",
+        "description": "Work gloves, large",
+        "qty": 11,
+        "unit_price_pence": 3289,
+        "line_total_pence": 36179
+      },
+      {
+        "sku": "FLD-A4",
+        "description": "Folder, A4",
+        "qty": 10,
+        "unit_price_pence": 1150,
+        "line_total_pence": 11500
+      }
+    ],
+    "net_pence": 47679,
+    "vat_pence": 9536,
+    "total_pence": 57215
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "case_id": "sealed_012",
+  "order": {
+    "order_no": "PO-5012",
+    "supplier": "Fenwick Tools",
+    "lines": [
+      {
+        "sku": "CUP-12",
+        "description": "Paper cups, sleeve",
+        "qty": 9,
+        "unit_price_pence": 3643
+      },
+      {
+        "sku": "LMP-02",
+        "description": "Desk lamp",
+        "qty": 9,
+        "unit_price_pence": 8061
+      },
+      {
+        "sku": "CHR-01",
+        "description": "Desk chair",
+        "qty": 7,
+        "unit_price_pence": 2176
+      },
+      {
+        "sku": "FLD-A4",
+        "description": "Folder, A4",
+        "qty": 6,
+        "unit_price_pence": 8803
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "CUP-12",
+      "qty_received": 9
+    },
+    {
+      "sku": "LMP-02",
+      "qty_received": 9
+    },
+    {
+      "sku": "CHR-01",
+      "qty_received": 7
+    },
+    {
+      "sku": "FLD-A4",
+      "qty_received": 6
+    }
+  ],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Fenwick Tools",
+    "invoice_no": "INV-7012",
+    "order_no": "PO-5012",
+    "lines": [
+      {
+        "sku": "CUP-12",
+        "description": "Paper cups, sleeve",
+        "qty": 8,
+        "unit_price_pence": 3643,
+        "line_total_pence": 29144
+      },
+      {
+        "sku": "LMP-02",
+        "description": "Desk lamp",
+        "qty": 9,
+        "unit_price_pence": 8061,
+        "line_total_pence": 72549
+      },
+      {
+        "sku": "CHR-01",
+        "description": "Desk chair",
+        "qty": 7,
+        "unit_price_pence": 2176,
+        "line_total_pence": 15232
+      },
+      {
+        "sku": "FLD-A4",
+        "description": "Folder, A4",
+        "qty": 6,
+        "unit_price_pence": 8803,
+        "line_total_pence": 52818
+      },
+      {
+        "sku": "CUP-12",
+        "description": "Paper cups, sleeve",
+        "qty": 1,
+        "unit_price_pence": 3643,
+        "line_total_pence": 3643
+      }
+    ],
+    "net_pence": 173386,
+    "vat_pence": 34677,
+    "total_pence": 208063
+  }
+}

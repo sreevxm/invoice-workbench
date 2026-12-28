@@ -1,0 +1,38 @@
+{
+  "supplier": "Northgate Supplies",
+  "invoice_no": "INV-1053",
+  "order_no": "PO-2012",
+  "lines": [
+    {
+      "sku": "PAP-A4",
+      "description": "A4 paper, box",
+      "qty": "6",
+      "unit_price": "5.34",
+      "line_total": "32.04"
+    },
+    {
+      "sku": "CUP-12",
+      "description": "Paper cups, sleeve",
+      "qty": "9",
+      "unit_price": "82.60",
+      "line_total": "743.40"
+    },
+    {
+      "sku": "BOX-M",
+      "description": "Medium carton, pack",
+      "qty": "6",
+      "unit_price": "38.52",
+      "line_total": "231.12"
+    },
+    {
+      "sku": "TAP-48",
+      "description": "Packing tape, 48mm",
+      "qty": "11",
+      "unit_price": "23.49",
+      "line_total": "258.39"
+    }
+  ],
+  "net": "1,264.95",
+  "vat": "252.99",
+  "total": "1,517.94"
+}

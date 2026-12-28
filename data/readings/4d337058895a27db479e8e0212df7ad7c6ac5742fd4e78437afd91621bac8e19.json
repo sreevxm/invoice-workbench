@@ -1,0 +1,38 @@
+{
+  "supplier": "Larkhill Catering",
+  "invoice_no": "INV-1075",
+  "order_no": "PO-2034",
+  "lines": [
+    {
+      "sku": "TAP-48",
+      "description": "Packing tape, 48mm",
+      "qty": "5",
+      "unit_price": "£31.37",
+      "line_total": "£156.85"
+    },
+    {
+      "sku": "CHR-01",
+      "description": "Desk chair",
+      "qty": "12",
+      "unit_price": "£8.22",
+      "line_total": "£98.64"
+    },
+    {
+      "sku": "CLN-5L",
+      "description": "Floor cleaner, 5 litre",
+      "qty": "12",
+      "unit_price": "£45.45",
+      "line_total": "£545.40"
+    },
+    {
+      "sku": "PAP-A4",
+      "description": "A4 paper, box",
+      "qty": "2",
+      "unit_price": "£15.00",
+      "line_total": "£30.00"
+    }
+  ],
+  "net": "£830.89",
+  "vat": "£166.18",
+  "total": "£997.07"
+}

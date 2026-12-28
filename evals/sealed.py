@@ -1,6 +1,7 @@
 """The sealed test: run once, after the rules and prompts are frozen.
 
-    python -m evals.sealed practice    try the AI-only prompt on 5 practice PDFs (paid)
+    python -m evals.sealed practice    try the AI-only prompt on 5 faulty practice PDFs (paid)
+    python -m evals.sealed healthy     the same, on 5 healthy ones (paid)
     python -m evals.sealed make        make the 40 sealed invoices, just before the freeze
     python -m evals.sealed run         run all three methods on them, once (paid)
     python -m evals.sealed friend      run this tool on the friend's invoices, once (paid)
@@ -26,7 +27,7 @@ from src import generate, pdfs, reader
 from src.models import Answer, Case, Reading
 
 EVALS = config.ROOT / "evals"
-CALLS = {stage: EVALS / f"{stage}_calls.json" for stage in ("sealed", "friend", "practice_ai_only")}
+CALLS = {stage: EVALS / f"{stage}_calls.json" for stage in ("sealed", "friend", "practice_ai_only", "healthy_ai_only")}
 RESULTS = EVALS / "results.json"
 # app.py is not here: how the screen looks cannot change a result.
 FROZEN_PATHS = ["config.py", "requirements.txt", "src", "evals/measure.py", "evals/methods.py",
@@ -220,9 +221,9 @@ def show(summary: dict) -> None:
             print(f"  Right reason:    {m['right_reason']} of {m['faulty']}")
 
 
-def practice() -> None:
+def practice(stage: str, name: str) -> None:
     """For improving the AI-only prompt before the freeze, so the comparison is fair."""
-    items, path = read_pdfs.load("small"), CALLS["practice_ai_only"]
+    items, path = read_pdfs.load(stage), CALLS[name]
     stamp = fingerprint(items, ["ai_only"], "practice")
     calls = load_calls(path, stamp, start_again=True)
     if run_calls(items, ["ai_only"], path, stamp, calls):
@@ -266,7 +267,8 @@ def run(stage: str) -> None:
 
 
 def main(args: list[str]) -> None:
-    commands = {"practice": practice, "make": make, "run": lambda: run("sealed"),
+    commands = {"practice": lambda: practice("small", "practice_ai_only"),
+                "healthy": lambda: practice("healthy", "healthy_ai_only"), "make": make, "run": lambda: run("sealed"),
                 "friend": lambda: run("friend")}
     if len(args) != 1 or args[0] not in commands:
         raise SystemExit(__doc__)

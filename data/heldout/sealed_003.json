@@ -1,0 +1,56 @@
+{
+  "case_id": "sealed_003",
+  "order": {
+    "order_no": "PO-5003",
+    "supplier": "Mossley Packaging",
+    "lines": [
+      {
+        "sku": "CHR-01",
+        "description": "Desk chair",
+        "qty": 11,
+        "unit_price_pence": 2552
+      },
+      {
+        "sku": "TAP-48",
+        "description": "Packing tape, 48mm",
+        "qty": 5,
+        "unit_price_pence": 3179
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "CHR-01",
+      "qty_received": 11
+    },
+    {
+      "sku": "TAP-48",
+      "qty_received": 5
+    }
+  ],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Mossley Packaging",
+    "invoice_no": "INV-7003",
+    "order_no": "PO-5003",
+    "lines": [
+      {
+        "sku": "CHR-01",
+        "description": "Desk chair",
+        "qty": 11,
+        "unit_price_pence": 2552,
+        "line_total_pence": 28072
+      },
+      {
+        "sku": "TAP-48",
+        "description": "Packing tape, 48mm",
+        "qty": 5,
+        "unit_price_pence": 3179,
+        "line_total_pence": 15895
+      }
+    ],
+    "net_pence": 43967,
+    "vat_pence": 8793,
+    "total_pence": 52760
+  }
+}

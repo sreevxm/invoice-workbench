@@ -1,0 +1,31 @@
+{
+  "supplier": "Harbour Paper Co",
+  "invoice_no": "INV-1049",
+  "order_no": "PO-2008",
+  "lines": [
+    {
+      "sku": "FLD-A4",
+      "description": "Folder, A4",
+      "qty": "12",
+      "unit_price": "83.45",
+      "line_total": "1,001.40"
+    },
+    {
+      "sku": "DRL-10",
+      "description": "Drill bit set",
+      "qty": "10",
+      "unit_price": "7.50",
+      "line_total": "75.00"
+    },
+    {
+      "sku": "BIN-30",
+      "description": "Waste bin, 30 litre",
+      "qty": "8",
+      "unit_price": "53.88",
+      "line_total": "431.04"
+    }
+  ],
+  "net": "1,507.44",
+  "vat": "301.49",
+  "total": "1,808.93"
+}

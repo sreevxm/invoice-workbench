@@ -1,0 +1,90 @@
+{
+  "case_id": "sealed_002",
+  "order": {
+    "order_no": "PO-5002",
+    "supplier": "Harbour Paper Co",
+    "lines": [
+      {
+        "sku": "CUP-12",
+        "description": "Paper cups, sleeve",
+        "qty": 11,
+        "unit_price_pence": 6093
+      },
+      {
+        "sku": "TAP-48",
+        "description": "Packing tape, 48mm",
+        "qty": 10,
+        "unit_price_pence": 4833
+      },
+      {
+        "sku": "PAP-A4",
+        "description": "A4 paper, box",
+        "qty": 4,
+        "unit_price_pence": 2627
+      },
+      {
+        "sku": "CLN-5L",
+        "description": "Floor cleaner, 5 litre",
+        "qty": 10,
+        "unit_price_pence": 3855
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "CUP-12",
+      "qty_received": 11
+    },
+    {
+      "sku": "TAP-48",
+      "qty_received": 10
+    },
+    {
+      "sku": "PAP-A4",
+      "qty_received": 4
+    },
+    {
+      "sku": "CLN-5L",
+      "qty_received": 10
+    }
+  ],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Harbour Paper Co",
+    "invoice_no": "INV-7002",
+    "order_no": "PO-5002",
+    "lines": [
+      {
+        "sku": "CUP-12",
+        "description": "Paper cups, sleeve",
+        "qty": 11,
+        "unit_price_pence": 6093,
+        "line_total_pence": 67023
+      },
+      {
+        "sku": "TAP-48",
+        "description": "Packing tape, 48mm",
+        "qty": 10,
+        "unit_price_pence": 4833,
+        "line_total_pence": 48330
+      },
+      {
+        "sku": "PAP-A4",
+        "description": "A4 paper, box",
+        "qty": 4,
+        "unit_price_pence": 2627,
+        "line_total_pence": 10508
+      },
+      {
+        "sku": "CLN-5L",
+        "description": "Floor cleaner, 5 litre",
+        "qty": 10,
+        "unit_price_pence": 3855,
+        "line_total_pence": 38550
+      }
+    ],
+    "net_pence": 164411,
+    "vat_pence": 32882,
+    "total_pence": 197293
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "case_id": "sealed_008",
+  "order": {
+    "order_no": "PO-5008",
+    "supplier": "Northgate Supplies",
+    "lines": [
+      {
+        "sku": "INK-BK",
+        "description": "Black ink cartridge",
+        "qty": 12,
+        "unit_price_pence": 6214
+      },
+      {
+        "sku": "GLV-L",
+        "description": "Work gloves, large",
+        "qty": 5,
+        "unit_price_pence": 7714
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "INK-BK",
+      "qty_received": 12
+    },
+    {
+      "sku": "GLV-L",
+      "qty_received": 5
+    }
+  ],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Northgate Supplies",
+    "invoice_no": "INV-7008",
+    "order_no": "PO-5008",
+    "lines": [
+      {
+        "sku": "INK-BK",
+        "description": "Black ink cartridge",
+        "qty": 12,
+        "unit_price_pence": 6214,
+        "line_total_pence": 75568
+      },
+      {
+        "sku": "GLV-L",
+        "description": "Work gloves, large",
+        "qty": 5,
+        "unit_price_pence": 7714,
+        "line_total_pence": 38570
+      }
+    ],
+    "net_pence": 114138,
+    "vat_pence": 22828,
+    "total_pence": 136966
+  }
+}

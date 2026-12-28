@@ -1,0 +1,38 @@
+{
+  "supplier": "Harbour Paper Co",
+  "invoice_no": "INV-1071",
+  "order_no": "PO-2030",
+  "lines": [
+    {
+      "sku": "PAP-A4",
+      "description": "A4 paper, box",
+      "qty": "5",
+      "unit_price": "£8.11",
+      "line_total": "£40.55"
+    },
+    {
+      "sku": "INK-BK",
+      "description": "Black ink cartridge",
+      "qty": "6",
+      "unit_price": "£87.62",
+      "line_total": "£525.72"
+    },
+    {
+      "sku": "CHR-01",
+      "description": "Desk chair",
+      "qty": "9",
+      "unit_price": "£51.51",
+      "line_total": "£463.59"
+    },
+    {
+      "sku": "BIN-30",
+      "description": "Waste bin, 30 litre",
+      "qty": "4",
+      "unit_price": "£71.59",
+      "line_total": "£286.36"
+    }
+  ],
+  "net": "£1,316.22",
+  "vat": "£263.24",
+  "total": "£1,579.46"
+}

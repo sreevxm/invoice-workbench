@@ -1,0 +1,56 @@
+{
+  "case_id": "sealed_028",
+  "order": {
+    "order_no": "PO-5028",
+    "supplier": "Brightwell Office",
+    "lines": [
+      {
+        "sku": "CHR-01",
+        "description": "Desk chair",
+        "qty": 10,
+        "unit_price_pence": 4092
+      },
+      {
+        "sku": "GLV-L",
+        "description": "Work gloves, large",
+        "qty": 9,
+        "unit_price_pence": 8184
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "CHR-01",
+      "qty_received": 10
+    },
+    {
+      "sku": "GLV-L",
+      "qty_received": 9
+    }
+  ],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Brightwell Office",
+    "invoice_no": "INV-7028",
+    "order_no": "PO-5028",
+    "lines": [
+      {
+        "sku": "CHR-01",
+        "description": "Desk chair",
+        "qty": 8,
+        "unit_price_pence": 4092,
+        "line_total_pence": 32736
+      },
+      {
+        "sku": "GLV-L",
+        "description": "Work gloves, large",
+        "qty": 10,
+        "unit_price_pence": 8184,
+        "line_total_pence": 81840
+      }
+    ],
+    "net_pence": 114576,
+    "vat_pence": 22915,
+    "total_pence": 137491
+  }
+}

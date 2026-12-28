@@ -1,0 +1,38 @@
+{
+  "supplier": "Northgate Supplies",
+  "invoice_no": "INV-1064",
+  "order_no": "PO-2023",
+  "lines": [
+    {
+      "sku": "PAP-A4",
+      "description": "A4 paper, box",
+      "qty": "12",
+      "unit_price": "£53.37",
+      "line_total": "£640.44"
+    },
+    {
+      "sku": "TAP-48",
+      "description": "Packing tape, 48mm",
+      "qty": "8",
+      "unit_price": "£12.47",
+      "line_total": "£99.76"
+    },
+    {
+      "sku": "CHR-01",
+      "description": "Desk chair",
+      "qty": "8",
+      "unit_price": "£53.54",
+      "line_total": "£428.32"
+    },
+    {
+      "sku": "INK-BK",
+      "description": "Black ink cartridge",
+      "qty": "6",
+      "unit_price": "£44.73",
+      "line_total": "£268.38"
+    }
+  ],
+  "net": "£1,436.90",
+  "vat": "£287.38",
+  "total": "£1,724.28"
+}

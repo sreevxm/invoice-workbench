@@ -1,0 +1,24 @@
+{
+  "supplier": "Larkhill Catering",
+  "invoice_no": "INV-1052",
+  "order_no": "PO-2011",
+  "lines": [
+    {
+      "sku": "INK-BK",
+      "description": "Black ink cartridge",
+      "qty": "11",
+      "unit_price": "£15.60",
+      "line_total": "£171.60"
+    },
+    {
+      "sku": "PAP-A4",
+      "description": "A4 paper, box",
+      "qty": "7",
+      "unit_price": "£42.60",
+      "line_total": "£298.20"
+    }
+  ],
+  "net": "£469.80",
+  "vat": "£93.96",
+  "total": "£563.76"
+}

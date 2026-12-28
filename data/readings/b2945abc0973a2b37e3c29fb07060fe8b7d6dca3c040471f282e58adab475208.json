@@ -1,0 +1,31 @@
+{
+  "supplier": "Harbour Paper Co",
+  "invoice_no": "INV-1055",
+  "order_no": "PO-2014",
+  "lines": [
+    {
+      "sku": "PAP-A4",
+      "description": "A4 paper, box",
+      "qty": "5",
+      "unit_price": "£10.42",
+      "line_total": "£52.10"
+    },
+    {
+      "sku": "INK-BK",
+      "description": "Black ink cartridge",
+      "qty": "9",
+      "unit_price": "£59.90",
+      "line_total": "£539.10"
+    },
+    {
+      "sku": "GLV-L",
+      "description": "Work gloves, large",
+      "qty": "4",
+      "unit_price": "£6.19",
+      "line_total": "£24.76"
+    }
+  ],
+  "net": "£615.96",
+  "vat": "£123.19",
+  "total": "£739.15"
+}

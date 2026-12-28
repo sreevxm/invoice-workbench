@@ -1,0 +1,56 @@
+{
+  "case_id": "sealed_032",
+  "order": {
+    "order_no": "PO-5032",
+    "supplier": "Harbour Paper Co",
+    "lines": [
+      {
+        "sku": "CUP-12",
+        "description": "Paper cups, sleeve",
+        "qty": 11,
+        "unit_price_pence": 1155
+      },
+      {
+        "sku": "BIN-30",
+        "description": "Waste bin, 30 litre",
+        "qty": 11,
+        "unit_price_pence": 2025
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "CUP-12",
+      "qty_received": 14
+    },
+    {
+      "sku": "BIN-30",
+      "qty_received": 11
+    }
+  ],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Harbour Paper Co",
+    "invoice_no": "INV-7032",
+    "order_no": "PO-5032",
+    "lines": [
+      {
+        "sku": "CUP-12",
+        "description": "Paper cups, sleeve",
+        "qty": 14,
+        "unit_price_pence": 1155,
+        "line_total_pence": 16170
+      },
+      {
+        "sku": "BIN-30",
+        "description": "Waste bin, 30 litre",
+        "qty": 11,
+        "unit_price_pence": 2025,
+        "line_total_pence": 22275
+      }
+    ],
+    "net_pence": 38445,
+    "vat_pence": 7689,
+    "total_pence": 46134
+  }
+}

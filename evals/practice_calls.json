@@ -1,0 +1,380 @@
+{
+  "a60990fbd34c92069f1c360b780a8d239869a569a1af3ba2623b82e258814b85": {
+    "case_id": "trick",
+    "model": "claude-opus-5-6",
+    "seconds": 1.9,
+    "tokens_in": 1569,
+    "tokens_out": 175,
+    "dollars": 0.00978,
+    "problem": null
+  },
+  "23e13f62d60007c723d0160e4a04d1744d6cc0f9916132e752c0b96ba0d7b64f": {
+    "case_id": "case_001",
+    "model": "claude-opus-5-6",
+    "seconds": 1.7,
+    "tokens_in": 1515,
+    "tokens_out": 160,
+    "dollars": 0.00926,
+    "problem": null
+  },
+  "d2a828245ea9b73edfdf276b586e070f6c8151d6317b46c16b9446758083245b": {
+    "case_id": "case_002",
+    "model": "claude-opus-5-6",
+    "seconds": 2.4,
+    "tokens_in": 1593,
+    "tokens_out": 293,
+    "dollars": 0.01223,
+    "problem": null
+  },
+  "a54f0497d47060ea84f3f0eab13045b816c001ae053c646e5d5213c5b8619274": {
+    "case_id": "case_003",
+    "model": "claude-opus-5-6",
+    "seconds": 2.1,
+    "tokens_in": 1585,
+    "tokens_out": 240,
+    "dollars": 0.01114,
+    "problem": null
+  },
+  "6bd1c0f89f8ed2b1b99c4e64d943af94b95c7787d2d2f73b56196cbcef0aee54": {
+    "case_id": "case_004",
+    "model": "claude-opus-5-6",
+    "seconds": 1.7,
+    "tokens_in": 1559,
+    "tokens_out": 174,
+    "dollars": 0.00972,
+    "problem": null
+  },
+  "26dc47f4d7e9d761c1a276fc0a8c5aad3efed77d8c098d7e94a8d37b3b2b4102": {
+    "case_id": "case_005",
+    "model": "claude-opus-5-6",
+    "seconds": 2.5,
+    "tokens_in": 1589,
+    "tokens_out": 283,
+    "dollars": 0.01202,
+    "problem": null
+  },
+  "4936b653126dc2b59c155decd25e8c3f07f64e95d1d5e71b970b477c7b7132a5": {
+    "case_id": "case_006",
+    "model": "claude-opus-5-6",
+    "seconds": 2.5,
+    "tokens_in": 1592,
+    "tokens_out": 290,
+    "dollars": 0.01217,
+    "problem": null
+  },
+  "c7c0786fdd78e707fb53e561a16fe3d094ec6b02a26b24474e6b9b53e5c40ad3": {
+    "case_id": "case_007",
+    "model": "claude-opus-5-6",
+    "seconds": 2.7,
+    "tokens_in": 1547,
+    "tokens_out": 182,
+    "dollars": 0.00983,
+    "problem": null
+  },
+  "3c4f83401b90d3d9f6c02171eef6d22ea6a0da03792c7a2cdcbab17e83024e03": {
+    "case_id": "case_008",
+    "model": "claude-opus-5-6",
+    "seconds": 2.2,
+    "tokens_in": 1601,
+    "tokens_out": 228,
+    "dollars": 0.01096,
+    "problem": null
+  },
+  "5ce6b3fce786c3833de0b545943aa0c97a7461f876f010935cd3d91ae34753a2": {
+    "case_id": "case_009",
+    "model": "claude-opus-5-6",
+    "seconds": 4.4,
+    "tokens_in": 1566,
+    "tokens_out": 234,
+    "dollars": 0.01094,
+    "problem": null
+  },
+  "cfc5a1ee00fa43dbaa19b4c5c8d0a43697b71fb3b77a8d820ade573ef2c48c6f": {
+    "case_id": "case_010",
+    "model": "claude-opus-5-6",
+    "seconds": 2.0,
+    "tokens_in": 1562,
+    "tokens_out": 237,
+    "dollars": 0.01099,
+    "problem": null
+  },
+  "f808eb5fafc22c6b2483d093b50fb6b65304fd030a8e91b19c3f99a14aa05f9b": {
+    "case_id": "case_011",
+    "model": "claude-opus-5-6",
+    "seconds": 1.7,
+    "tokens_in": 1543,
+    "tokens_out": 178,
+    "dollars": 0.00973,
+    "problem": null
+  },
+  "82500a30eb0b950b5fb74008a758060ba4ef64c9b6a998f203ef7793ddc54ef6": {
+    "case_id": "case_012",
+    "model": "claude-opus-5-6",
+    "seconds": 2.2,
+    "tokens_in": 1638,
+    "tokens_out": 279,
+    "dollars": 0.01213,
+    "problem": null
+  },
+  "6b5587a59d685435b8c4474a0ecebb5940fc5e42a14480c4807d471ab7296444": {
+    "case_id": "case_013",
+    "model": "claude-opus-5-6",
+    "seconds": 3.0,
+    "tokens_in": 1590,
+    "tokens_out": 286,
+    "dollars": 0.01208,
+    "problem": null
+  },
+  "b2945abc0973a2b37e3c29fb07060fe8b7d6dca3c040471f282e58adab475208": {
+    "case_id": "case_014",
+    "model": "claude-opus-5-6",
+    "seconds": 2.1,
+    "tokens_in": 1555,
+    "tokens_out": 230,
+    "dollars": 0.01082,
+    "problem": null
+  },
+  "6495f6fa25856300200b7c630c0af5194c0bd4cb2359a51e4589af0ad2826f25": {
+    "case_id": "case_015",
+    "model": "claude-opus-5-6",
+    "seconds": 5.9,
+    "tokens_in": 1583,
+    "tokens_out": 238,
+    "dollars": 0.01109,
+    "problem": null
+  },
+  "cfc42de9833fb61d2dc2297d773f0a09ea301fcacffaa5f6fda226c6790e250a": {
+    "case_id": "case_016",
+    "model": "claude-opus-5-6",
+    "seconds": 2.3,
+    "tokens_in": 1636,
+    "tokens_out": 277,
+    "dollars": 0.01208,
+    "problem": null
+  },
+  "b3b3d8f7c3cbc65b2e7b990ccfefcf9371816d4c345d8390b9abd3160a640dd3": {
+    "case_id": "case_017",
+    "model": "claude-opus-5-6",
+    "seconds": 2.6,
+    "tokens_in": 1619,
+    "tokens_out": 337,
+    "dollars": 0.01322,
+    "problem": null
+  },
+  "60c7e7724813165954eac908af919e0bb6fe9ec82d9589fafabe4b6d39f6ad17": {
+    "case_id": "case_018",
+    "model": "claude-opus-5-6",
+    "seconds": 1.9,
+    "tokens_in": 1557,
+    "tokens_out": 230,
+    "dollars": 0.01083,
+    "problem": null
+  },
+  "b756084cbe8648a789c899abcff1e050ecf61ccc7c7b0f5ac9bfee65fd46dac8": {
+    "case_id": "case_019",
+    "model": "claude-opus-5-6",
+    "seconds": 2.1,
+    "tokens_in": 1576,
+    "tokens_out": 231,
+    "dollars": 0.01092,
+    "problem": null
+  },
+  "77f0848c373c9e906ab61e9b13231049bc7dc9560810f1e2155fe265e8dff197": {
+    "case_id": "case_020",
+    "model": "claude-opus-5-6",
+    "seconds": 3.3,
+    "tokens_in": 1634,
+    "tokens_out": 275,
+    "dollars": 0.01204,
+    "problem": null
+  },
+  "e91722569c9b9feb3aeacf7e60fdf4faff020b2e8f44aaa66d204d239edec865": {
+    "case_id": "case_021",
+    "model": "claude-opus-5-6",
+    "seconds": 2.4,
+    "tokens_in": 1591,
+    "tokens_out": 284,
+    "dollars": 0.01204,
+    "problem": null
+  },
+  "b5786c652fea5e05897d98205885d30026e73d27ef6f1e4778869bcae0660176": {
+    "case_id": "case_022",
+    "model": "claude-opus-5-6",
+    "seconds": 2.2,
+    "tokens_in": 1562,
+    "tokens_out": 237,
+    "dollars": 0.01099,
+    "problem": null
+  },
+  "8202206c8842603bfa6c149a3dc5255d4be39e31bd9bff88ee93569d1dafe6cc": {
+    "case_id": "case_023",
+    "model": "claude-opus-5-6",
+    "seconds": 2.4,
+    "tokens_in": 1610,
+    "tokens_out": 285,
+    "dollars": 0.01214,
+    "problem": null
+  },
+  "64ba1071015e7b4bf524d50ff62239d562ab97e7256047f847cf2ec0a99a2b4c": {
+    "case_id": "case_024",
+    "model": "claude-opus-5-6",
+    "seconds": 2.5,
+    "tokens_in": 1559,
+    "tokens_out": 174,
+    "dollars": 0.00972,
+    "problem": null
+  },
+  "3a557c4fb55509266c1bb721fdb6ba037b4883f7a9dbfa70ba60d9365c04d623": {
+    "case_id": "case_025",
+    "model": "claude-opus-5-6",
+    "seconds": 1.7,
+    "tokens_in": 1534,
+    "tokens_out": 178,
+    "dollars": 0.0097,
+    "problem": null
+  },
+  "311ee97961ed8e5c4612daf712e22a3b2bb8996cbe495eb54c5c4fa641c3c784": {
+    "case_id": "case_026",
+    "model": "claude-opus-5-6",
+    "seconds": 2.2,
+    "tokens_in": 1569,
+    "tokens_out": 242,
+    "dollars": 0.01112,
+    "problem": null
+  },
+  "9369c6508b1bba1b8aa9b9a7477b0c886bda3840453fc69835c22c1b0886cce9": {
+    "case_id": "case_027",
+    "model": "claude-opus-5-6",
+    "seconds": 1.9,
+    "tokens_in": 1550,
+    "tokens_out": 185,
+    "dollars": 0.0099,
+    "problem": null
+  },
+  "3e45ab4f783e913d19dd1f8bc9ff7ca0e76f7064976a396525ac199b988ff8ae": {
+    "case_id": "case_028",
+    "model": "claude-opus-5-6",
+    "seconds": 1.6,
+    "tokens_in": 1555,
+    "tokens_out": 169,
+    "dollars": 0.0096,
+    "problem": null
+  },
+  "bfa13f642961a1e932973573a53217c3bafcd6caa876f40adebdb4d852acd697": {
+    "case_id": "case_029",
+    "model": "claude-opus-5-6",
+    "seconds": 2.4,
+    "tokens_in": 1532,
+    "tokens_out": 268,
+    "dollars": 0.01149,
+    "problem": null
+  },
+  "755c80f787dd1aa2b9c32292ee4d478ba9e2e66e3ce2d768af9d03b3d0b85db9": {
+    "case_id": "case_030",
+    "model": "claude-opus-5-6",
+    "seconds": 2.4,
+    "tokens_in": 1587,
+    "tokens_out": 287,
+    "dollars": 0.01209,
+    "problem": null
+  },
+  "4c80025a59e4137a6190d8b258e896c7b7115238f4034fb1c2b6ffbc1527a1da": {
+    "case_id": "case_031",
+    "model": "claude-opus-5-6",
+    "seconds": 2.1,
+    "tokens_in": 1547,
+    "tokens_out": 182,
+    "dollars": 0.00983,
+    "problem": null
+  },
+  "b0bbf3052a3903f908edcde65a05fa39f712a20736da3732b1ac23257f686408": {
+    "case_id": "case_032",
+    "model": "claude-opus-5-6",
+    "seconds": 1.8,
+    "tokens_in": 1555,
+    "tokens_out": 169,
+    "dollars": 0.0096,
+    "problem": null
+  },
+  "71472debbb724bae5662835e3bc2abc922d9fad4ca63c97be5d9d73de0c215fd": {
+    "case_id": "case_033",
+    "model": "claude-opus-5-6",
+    "seconds": 1.8,
+    "tokens_in": 1537,
+    "tokens_out": 180,
+    "dollars": 0.00975,
+    "problem": null
+  },
+  "4d337058895a27db479e8e0212df7ad7c6ac5742fd4e78437afd91621bac8e19": {
+    "case_id": "case_034",
+    "model": "claude-opus-5-6",
+    "seconds": 4.2,
+    "tokens_in": 1587,
+    "tokens_out": 287,
+    "dollars": 0.01209,
+    "problem": null
+  },
+  "85df9c4be82f7446b90af129e1be1bd5c2c827e9226ea7c030b6772d5fd82baf": {
+    "case_id": "case_035",
+    "model": "claude-opus-5-6",
+    "seconds": 2.6,
+    "tokens_in": 1621,
+    "tokens_out": 296,
+    "dollars": 0.0124,
+    "problem": null
+  },
+  "2f109035388f36ef53f60f18a4f9363f82637375f595067a14f6a1c0047f3858": {
+    "case_id": "case_036",
+    "model": "claude-opus-5-6",
+    "seconds": 2.8,
+    "tokens_in": 1638,
+    "tokens_out": 279,
+    "dollars": 0.01213,
+    "problem": null
+  },
+  "fbfaf4686a0f8881868496df3eb7bd4db4f208d9da0eb914ac6a24170839d581": {
+    "case_id": "case_037",
+    "model": "claude-opus-5-6",
+    "seconds": 2.1,
+    "tokens_in": 1557,
+    "tokens_out": 231,
+    "dollars": 0.01085,
+    "problem": null
+  },
+  "19d7fa1b1b89320c2a573c307b2e40ac48c21402527e5e7c231a2653a6bf8ffd": {
+    "case_id": "case_038",
+    "model": "claude-opus-5-6",
+    "seconds": 4.5,
+    "tokens_in": 1583,
+    "tokens_out": 284,
+    "dollars": 0.01201,
+    "problem": null
+  },
+  "01615c0d0b458fad37350669761faa5ec522ab483a0122d16e68b4b0dea1a506": {
+    "case_id": "case_039",
+    "model": "claude-opus-5-6",
+    "seconds": 2.4,
+    "tokens_in": 1616,
+    "tokens_out": 291,
+    "dollars": 0.01228,
+    "problem": null
+  },
+  "80a677c30a4e70daa5e5fb360261acaac86899a0b0ae4e54188b51ede97c6a91": {
+    "case_id": "case_040",
+    "model": "claude-opus-5-6",
+    "seconds": 2.0,
+    "tokens_in": 1601,
+    "tokens_out": 229,
+    "dollars": 0.01098,
+    "problem": null
+  },
+  "e40b3bea8bd23ba7ddf20978efc55157796d0bff04fe5824e88a47a1dc8ac422": {
+    "case_id": "healthy",
+    "model": "claude-opus-5-6",
+    "seconds": 1.9,
+    "tokens_in": 1532,
+    "tokens_out": 178,
+    "dollars": 0.00969,
+    "problem": null
+  }
+}

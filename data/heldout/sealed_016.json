@@ -1,0 +1,105 @@
+{
+  "case_id": "sealed_016",
+  "order": {
+    "order_no": "PO-5016",
+    "supplier": "Brightwell Office",
+    "lines": [
+      {
+        "sku": "INK-BK",
+        "description": "Black ink cartridge",
+        "qty": 9,
+        "unit_price_pence": 5344
+      },
+      {
+        "sku": "BIN-30",
+        "description": "Waste bin, 30 litre",
+        "qty": 12,
+        "unit_price_pence": 570
+      },
+      {
+        "sku": "TAP-48",
+        "description": "Packing tape, 48mm",
+        "qty": 5,
+        "unit_price_pence": 6569
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "INK-BK",
+      "qty_received": 9
+    },
+    {
+      "sku": "BIN-30",
+      "qty_received": 12
+    },
+    {
+      "sku": "TAP-48",
+      "qty_received": 5
+    }
+  ],
+  "earlier_invoices": [
+    {
+      "supplier": "Brightwell Office",
+      "invoice_no": "INV-7016",
+      "order_no": "PO-5016",
+      "lines": [
+        {
+          "sku": "INK-BK",
+          "description": "Black ink cartridge",
+          "qty": 9,
+          "unit_price_pence": 5344,
+          "line_total_pence": 48096
+        },
+        {
+          "sku": "BIN-30",
+          "description": "Waste bin, 30 litre",
+          "qty": 12,
+          "unit_price_pence": 570,
+          "line_total_pence": 6840
+        },
+        {
+          "sku": "TAP-48",
+          "description": "Packing tape, 48mm",
+          "qty": 5,
+          "unit_price_pence": 6569,
+          "line_total_pence": 32845
+        }
+      ],
+      "net_pence": 87781,
+      "vat_pence": 17556,
+      "total_pence": 105337
+    }
+  ],
+  "invoice": {
+    "supplier": "Brightwell Office",
+    "invoice_no": "INV-7016",
+    "order_no": "PO-5016",
+    "lines": [
+      {
+        "sku": "INK-BK",
+        "description": "Black ink cartridge",
+        "qty": 9,
+        "unit_price_pence": 5344,
+        "line_total_pence": 48096
+      },
+      {
+        "sku": "BIN-30",
+        "description": "Waste bin, 30 litre",
+        "qty": 12,
+        "unit_price_pence": 570,
+        "line_total_pence": 6840
+      },
+      {
+        "sku": "TAP-48",
+        "description": "Packing tape, 48mm",
+        "qty": 5,
+        "unit_price_pence": 6569,
+        "line_total_pence": 32845
+      }
+    ],
+    "net_pence": 87781,
+    "vat_pence": 17556,
+    "total_pence": 105337
+  }
+}

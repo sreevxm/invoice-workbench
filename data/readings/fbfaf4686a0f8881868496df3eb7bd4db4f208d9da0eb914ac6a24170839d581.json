@@ -1,0 +1,31 @@
+{
+  "supplier": "Harbour Paper Co",
+  "invoice_no": "INV-1078",
+  "order_no": null,
+  "lines": [
+    {
+      "sku": "PAP-A4",
+      "description": "A4 paper, box",
+      "qty": "10",
+      "unit_price": "£8.14",
+      "line_total": "£81.40"
+    },
+    {
+      "sku": "TAP-48",
+      "description": "Packing tape, 48mm",
+      "qty": "6",
+      "unit_price": "£15.79",
+      "line_total": "£94.74"
+    },
+    {
+      "sku": "CUP-12",
+      "description": "Paper cups, sleeve",
+      "qty": "8",
+      "unit_price": "£63.07",
+      "line_total": "£504.56"
+    }
+  ],
+  "net": "£680.70",
+  "vat": "£136.14",
+  "total": "£816.84"
+}

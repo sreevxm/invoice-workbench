@@ -1,0 +1,24 @@
+{
+  "supplier": "Northgate Supplies",
+  "invoice_no": "INV-1042",
+  "order_no": "PO-2001",
+  "lines": [
+    {
+      "sku": "A",
+      "description": "Item A",
+      "qty": "4",
+      "unit_price": "£40.00",
+      "line_total": "£160.00"
+    },
+    {
+      "sku": "B",
+      "description": "Item B",
+      "qty": "4",
+      "unit_price": "£80.00",
+      "line_total": "£320.00"
+    }
+  ],
+  "net": "£480.00",
+  "vat": "£96.00",
+  "total": "£576.00"
+}

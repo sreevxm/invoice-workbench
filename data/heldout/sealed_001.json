@@ -1,0 +1,30 @@
+{
+  "case_id": "sealed_001",
+  "order": null,
+  "delivery": [],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Harbour Paper Co",
+    "invoice_no": "INV-7001",
+    "order_no": "PO-5001",
+    "lines": [
+      {
+        "sku": "PAP-A4",
+        "description": "A4 paper, box",
+        "qty": 8,
+        "unit_price_pence": 8407,
+        "line_total_pence": 67256
+      },
+      {
+        "sku": "CHR-01",
+        "description": "Desk chair",
+        "qty": 10,
+        "unit_price_pence": 6803,
+        "line_total_pence": 68030
+      }
+    ],
+    "net_pence": 135286,
+    "vat_pence": 27057,
+    "total_pence": 162343
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "supplier": "Larkhill Catering",
+  "invoice_no": "INV-1050",
+  "order_no": "PO-2009",
+  "lines": [
+    {
+      "sku": "DRL-10",
+      "description": "Drill bit set",
+      "qty": "8",
+      "unit_price": "£76.20",
+      "line_total": "£609.60"
+    },
+    {
+      "sku": "CUP-12",
+      "description": "Paper cups, sleeve",
+      "qty": "6",
+      "unit_price": "£71.75",
+      "line_total": "£430.50"
+    },
+    {
+      "sku": "PAP-A4",
+      "description": "A4 paper, box",
+      "qty": "1",
+      "unit_price": "£15.00",
+      "line_total": "£15.00"
+    }
+  ],
+  "net": "£1,055.10",
+  "vat": "£211.02",
+  "total": "£1,266.12"
+}

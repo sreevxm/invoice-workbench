@@ -1,0 +1,24 @@
+{
+  "supplier": "Brightwell Office",
+  "invoice_no": "INV-1072",
+  "order_no": "PO-2031",
+  "lines": [
+    {
+      "sku": "TAP-48",
+      "description": "Packing tape, 48mm",
+      "qty": "10",
+      "unit_price": "£63.79",
+      "line_total": "£637.90"
+    },
+    {
+      "sku": "GLV-L",
+      "description": "Work gloves, large",
+      "qty": "7",
+      "unit_price": "£70.97",
+      "line_total": "£496.79"
+    }
+  ],
+  "net": "£1,134.69",
+  "vat": "£226.94",
+  "total": "£1,361.63"
+}

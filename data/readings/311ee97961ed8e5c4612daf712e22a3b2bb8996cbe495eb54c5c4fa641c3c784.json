@@ -1,0 +1,31 @@
+{
+  "supplier": "Fenwick Tools",
+  "invoice_no": "INV-1067",
+  "order_no": "PO-2026",
+  "lines": [
+    {
+      "sku": "CLN-5L",
+      "description": "Floor cleaner, 5 litre",
+      "qty": "4",
+      "unit_price": "£68.22",
+      "line_total": "£272.88"
+    },
+    {
+      "sku": "BIN-30",
+      "description": "Waste bin, 30 litre",
+      "qty": "9",
+      "unit_price": "£37.32",
+      "line_total": "£335.88"
+    },
+    {
+      "sku": "FLD-A4",
+      "description": "Folder, A4",
+      "qty": "11",
+      "unit_price": "£71.81",
+      "line_total": "£789.91"
+    }
+  ],
+  "net": "£1,398.67",
+  "vat": "£279.73",
+  "total": "£1,678.40"
+}

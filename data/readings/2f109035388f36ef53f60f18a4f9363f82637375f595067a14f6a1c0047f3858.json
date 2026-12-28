@@ -1,0 +1,38 @@
+{
+  "supplier": "Harbour Paper Co",
+  "invoice_no": "INV-1077",
+  "order_no": "PO-2036",
+  "lines": [
+    {
+      "sku": "BOX-M",
+      "description": "Medium carton, pack",
+      "qty": "9",
+      "unit_price": "77.24",
+      "line_total": "695.16"
+    },
+    {
+      "sku": "TAP-48",
+      "description": "Packing tape, 48mm",
+      "qty": "11",
+      "unit_price": "79.67",
+      "line_total": "876.37"
+    },
+    {
+      "sku": "LMP-02",
+      "description": "Desk lamp",
+      "qty": "8",
+      "unit_price": "32.78",
+      "line_total": "262.24"
+    },
+    {
+      "sku": "BIN-30",
+      "description": "Waste bin, 30 litre",
+      "qty": "6",
+      "unit_price": "69.26",
+      "line_total": "415.56"
+    }
+  ],
+  "net": "2,249.33",
+  "vat": "449.87",
+  "total": "2,699.20"
+}

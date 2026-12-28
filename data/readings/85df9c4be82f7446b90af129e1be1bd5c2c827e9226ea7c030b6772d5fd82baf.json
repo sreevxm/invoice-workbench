@@ -1,0 +1,38 @@
+{
+  "supplier": "Fenwick Tools",
+  "invoice_no": "INV-1076",
+  "order_no": "PO-2035",
+  "lines": [
+    {
+      "sku": "CUP-12",
+      "description": "Paper cups, sleeve",
+      "qty": "7",
+      "unit_price": "£79.09",
+      "line_total": "£553.63"
+    },
+    {
+      "sku": "TAP-48",
+      "description": "Packing tape, 48mm",
+      "qty": "4",
+      "unit_price": "£38.34",
+      "line_total": "£153.36"
+    },
+    {
+      "sku": "PAP-A4",
+      "description": "A4 paper, box",
+      "qty": "12",
+      "unit_price": "£26.71",
+      "line_total": "£320.52"
+    },
+    {
+      "sku": "CLN-5L",
+      "description": "Floor cleaner, 5 litre",
+      "qty": "10",
+      "unit_price": "£60.97",
+      "line_total": "£609.70"
+    }
+  ],
+  "net": "£1,637.21",
+  "vat": "£327.45",
+  "total": "£1,964.66"
+}

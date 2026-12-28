@@ -1,0 +1,60 @@
+{
+  "fingerprint": "d61fe680deed6de501d0df451b53d9ebfe501efda31535fb7819bec93c7f9c61",
+  "calls": {
+    "ai_only/case_008": {
+      "reply": {
+        "reason": "Supplier and order PO-2008 match, with no earlier invoices. All three items are billed at the ordered prices and quantities, and all were fully delivered. Line totals (1,001.40, 75.00, 431.04) are correct and sum to 1,507.44; VAT at 20% is 301.49 and the total of 1,808.93 adds up.",
+        "decision": "APPROVE"
+      },
+      "problem": null,
+      "seconds": 2.6,
+      "tokens_in": 985,
+      "tokens_out": 134,
+      "dollars": 0.00662
+    },
+    "ai_only/case_010": {
+      "reply": {
+        "reason": "The order PO-2010 exists and the supplier, Mossley Packaging, matches. There are no earlier invoices for this order. All three items are on the order at the ordered prices, and the billed quantities (11 INK-BK, 5 BIN-30, 10 BOX-M) equal those ordered and do not exceed those delivered. Line totals are correct (\u00a3689.04, \u00a3169.40, \u00a3259.70) and sum to \u00a31,118.14. VAT at 20% is \u00a3223.63 and the final total of \u00a31,341.77 is correct. The 2 extra INK-BK received were not billed, which is fine.",
+        "decision": "APPROVE"
+      },
+      "problem": null,
+      "seconds": 2.8,
+      "tokens_in": 947,
+      "tokens_out": 213,
+      "dollars": 0.00805
+    },
+    "ai_only/case_017": {
+      "reply": {
+        "reason": "The supplier matches PO-2017 and there are no earlier invoices. All items are on the order at the ordered prices. PAP-A4 is billed on two lines (3 + 1 = 4), which matches the 4 ordered and received; DRL-10 (12), LMP-02 (12) and BIN-30 (6) also match the order and delivery. Line totals are correct and sum to \u00a31,036.10 net, VAT at 20% is \u00a3207.22, and the total is \u00a31,243.32.",
+        "decision": "APPROVE"
+      },
+      "problem": null,
+      "seconds": 3.5,
+      "tokens_in": 1040,
+      "tokens_out": 309,
+      "dollars": 0.01034
+    },
+    "ai_only/case_018": {
+      "reply": {
+        "reason": "PO-2018 exists and the supplier, Larkhill Catering, matches, with no earlier invoices. All items are on the order at the ordered prices. Quantities are within those ordered and delivered: GLV-L 4 of 5, CUP-12 8 of 8, FLD-A4 9 of 9. Line totals are correct (\u00a3259.12, \u00a3261.36, \u00a3275.58) and sum to \u00a3796.06. VAT at 20% is \u00a3159.21 and the total is \u00a3955.27, both correct.",
+        "decision": "APPROVE"
+      },
+      "problem": null,
+      "seconds": 2.6,
+      "tokens_in": 940,
+      "tokens_out": 180,
+      "dollars": 0.00736
+    },
+    "ai_only/case_022": {
+      "reply": {
+        "reason": "The order PO-2022 exists, the supplier Brightwell Office matches, and there are no earlier invoices. All three items are on the order at the ordered prices, with quantities equal to those ordered and delivered (6, 8, 10). Line totals are correct: 6 x 18.62 = 111.72, 8 x 17.79 = 142.32, 10 x 30.06 = 300.60, summing to 554.64. VAT at 20% is 110.928, billed as 110.94, which is within the 1p rounding allowance of 110.93. The total 554.64 + 110.94 = 665.58 is correct.",
+        "decision": "APPROVE"
+      },
+      "problem": null,
+      "seconds": 2.8,
+      "tokens_in": 952,
+      "tokens_out": 220,
+      "dollars": 0.00821
+    }
+  }
+}

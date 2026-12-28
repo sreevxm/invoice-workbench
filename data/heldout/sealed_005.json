@@ -1,0 +1,67 @@
+{
+  "case_id": "sealed_005",
+  "order": {
+    "order_no": "PO-5005",
+    "supplier": "Northgate Supplies",
+    "lines": [
+      {
+        "sku": "LMP-02",
+        "description": "Desk lamp",
+        "qty": 4,
+        "unit_price_pence": 7943
+      },
+      {
+        "sku": "GLV-L",
+        "description": "Work gloves, large",
+        "qty": 7,
+        "unit_price_pence": 2672
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "LMP-02",
+      "qty_received": 4
+    },
+    {
+      "sku": "GLV-L",
+      "qty_received": 7
+    },
+    {
+      "sku": "PAP-A4",
+      "qty_received": 3
+    }
+  ],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Northgate Supplies",
+    "invoice_no": "INV-7005",
+    "order_no": "PO-5005",
+    "lines": [
+      {
+        "sku": "LMP-02",
+        "description": "Desk lamp",
+        "qty": 4,
+        "unit_price_pence": 7943,
+        "line_total_pence": 31772
+      },
+      {
+        "sku": "GLV-L",
+        "description": "Work gloves, large",
+        "qty": 7,
+        "unit_price_pence": 2672,
+        "line_total_pence": 18704
+      },
+      {
+        "sku": "PAP-A4",
+        "description": "A4 paper, box",
+        "qty": 3,
+        "unit_price_pence": 1500,
+        "line_total_pence": 4500
+      }
+    ],
+    "net_pence": 54976,
+    "vat_pence": 10995,
+    "total_pence": 65971
+  }
+}

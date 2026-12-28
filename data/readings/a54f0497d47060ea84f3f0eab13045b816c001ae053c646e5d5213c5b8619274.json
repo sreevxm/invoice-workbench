@@ -1,0 +1,31 @@
+{
+  "supplier": "Northgate Supplies",
+  "invoice_no": "INV-1044",
+  "order_no": "PO-2003",
+  "lines": [
+    {
+      "sku": "CUP-12",
+      "description": "Paper cups, sleeve",
+      "qty": "11",
+      "unit_price": "£87.95",
+      "line_total": "£967.45"
+    },
+    {
+      "sku": "CLN-5L",
+      "description": "Floor cleaner, 5 litre",
+      "qty": "8",
+      "unit_price": "£70.80",
+      "line_total": "£566.40"
+    },
+    {
+      "sku": "DRL-10",
+      "description": "Drill bit set",
+      "qty": "11",
+      "unit_price": "£86.04",
+      "line_total": "£946.44"
+    }
+  ],
+  "net": "£2,480.29",
+  "vat": "£496.06",
+  "total": "£2,976.35"
+}

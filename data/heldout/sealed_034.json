@@ -1,0 +1,56 @@
+{
+  "case_id": "sealed_034",
+  "order": {
+    "order_no": "PO-5034",
+    "supplier": "Brightwell Office",
+    "lines": [
+      {
+        "sku": "BIN-30",
+        "description": "Waste bin, 30 litre",
+        "qty": 8,
+        "unit_price_pence": 8941
+      },
+      {
+        "sku": "CUP-12",
+        "description": "Paper cups, sleeve",
+        "qty": 4,
+        "unit_price_pence": 7133
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "BIN-30",
+      "qty_received": 10
+    },
+    {
+      "sku": "CUP-12",
+      "qty_received": 4
+    }
+  ],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Brightwell Office",
+    "invoice_no": "INV-7034",
+    "order_no": "PO-5034",
+    "lines": [
+      {
+        "sku": "BIN-30",
+        "description": "Waste bin, 30 litre",
+        "qty": 8,
+        "unit_price_pence": 8941,
+        "line_total_pence": 71528
+      },
+      {
+        "sku": "CUP-12",
+        "description": "Paper cups, sleeve",
+        "qty": 4,
+        "unit_price_pence": 7133,
+        "line_total_pence": 28532
+      }
+    ],
+    "net_pence": 100060,
+    "vat_pence": 20012,
+    "total_pence": 120072
+  }
+}

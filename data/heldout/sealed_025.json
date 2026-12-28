@@ -1,0 +1,56 @@
+{
+  "case_id": "sealed_025",
+  "order": {
+    "order_no": "PO-5025",
+    "supplier": "Harbour Paper Co",
+    "lines": [
+      {
+        "sku": "BOX-M",
+        "description": "Medium carton, pack",
+        "qty": 4,
+        "unit_price_pence": 6499
+      },
+      {
+        "sku": "CLN-5L",
+        "description": "Floor cleaner, 5 litre",
+        "qty": 5,
+        "unit_price_pence": 1750
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "BOX-M",
+      "qty_received": 4
+    },
+    {
+      "sku": "CLN-5L",
+      "qty_received": 5
+    }
+  ],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Harbour Paper Co",
+    "invoice_no": "INV-7025",
+    "order_no": "PO-5025",
+    "lines": [
+      {
+        "sku": "BOX-M",
+        "description": "Medium carton, pack",
+        "qty": 3,
+        "unit_price_pence": 6499,
+        "line_total_pence": 19497
+      },
+      {
+        "sku": "CLN-5L",
+        "description": "Floor cleaner, 5 litre",
+        "qty": 5,
+        "unit_price_pence": 1750,
+        "line_total_pence": 8750
+      }
+    ],
+    "net_pence": 28247,
+    "vat_pence": 5649,
+    "total_pence": 33896
+  }
+}

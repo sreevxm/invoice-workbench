@@ -1,0 +1,31 @@
+{
+  "supplier": "Brightwell Office",
+  "invoice_no": "INV-1056",
+  "order_no": "PO-2015",
+  "lines": [
+    {
+      "sku": "TAP-48",
+      "description": "Packing tape, 48mm",
+      "qty": "11",
+      "unit_price": "£55.41",
+      "line_total": "£609.51"
+    },
+    {
+      "sku": "BIN-30",
+      "description": "Waste bin, 30 litre",
+      "qty": "5",
+      "unit_price": "£83.52",
+      "line_total": "£417.60"
+    },
+    {
+      "sku": "BOX-M",
+      "description": "Medium carton, pack",
+      "qty": "11",
+      "unit_price": "£29.97",
+      "line_total": "£329.67"
+    }
+  ],
+  "net": "£1,356.78",
+  "vat": "£271.36",
+  "total": "£1,628.14"
+}

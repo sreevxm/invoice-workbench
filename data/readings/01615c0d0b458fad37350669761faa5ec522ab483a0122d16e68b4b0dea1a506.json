@@ -1,0 +1,38 @@
+{
+  "supplier": "Mossley Packaging",
+  "invoice_no": "INV-1080",
+  "order_no": "PO-2039",
+  "lines": [
+    {
+      "sku": "CHR-01",
+      "description": "Desk chair",
+      "qty": "6",
+      "unit_price": "£65.76",
+      "line_total": "£394.56"
+    },
+    {
+      "sku": "CUP-12",
+      "description": "Paper cups, sleeve",
+      "qty": "9",
+      "unit_price": "£44.83",
+      "line_total": "£403.47"
+    },
+    {
+      "sku": "INK-BK",
+      "description": "Black ink cartridge",
+      "qty": "8",
+      "unit_price": "£8.81",
+      "line_total": "£70.48"
+    },
+    {
+      "sku": "CLN-5L",
+      "description": "Floor cleaner, 5 litre",
+      "qty": "7",
+      "unit_price": "£28.57",
+      "line_total": "£199.99"
+    }
+  ],
+  "net": "£1,068.50",
+  "vat": "£213.70",
+  "total": "£1,282.20"
+}

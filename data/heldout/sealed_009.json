@@ -1,0 +1,73 @@
+{
+  "case_id": "sealed_009",
+  "order": {
+    "order_no": "PO-5009",
+    "supplier": "Harbour Paper Co",
+    "lines": [
+      {
+        "sku": "LMP-02",
+        "description": "Desk lamp",
+        "qty": 11,
+        "unit_price_pence": 8262
+      },
+      {
+        "sku": "CLN-5L",
+        "description": "Floor cleaner, 5 litre",
+        "qty": 7,
+        "unit_price_pence": 3579
+      },
+      {
+        "sku": "CHR-01",
+        "description": "Desk chair",
+        "qty": 6,
+        "unit_price_pence": 5928
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "LMP-02",
+      "qty_received": 11
+    },
+    {
+      "sku": "CLN-5L",
+      "qty_received": 7
+    },
+    {
+      "sku": "CHR-01",
+      "qty_received": 6
+    }
+  ],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Harbour Paper Co",
+    "invoice_no": "INV-7009",
+    "order_no": "PO-5009",
+    "lines": [
+      {
+        "sku": "LMP-02",
+        "description": "Desk lamp",
+        "qty": 10,
+        "unit_price_pence": 8262,
+        "line_total_pence": 82620
+      },
+      {
+        "sku": "CLN-5L",
+        "description": "Floor cleaner, 5 litre",
+        "qty": 7,
+        "unit_price_pence": 3579,
+        "line_total_pence": 25053
+      },
+      {
+        "sku": "CHR-01",
+        "description": "Desk chair",
+        "qty": 6,
+        "unit_price_pence": 5928,
+        "line_total_pence": 35568
+      }
+    ],
+    "net_pence": 143241,
+    "vat_pence": 28648,
+    "total_pence": 171889
+  }
+}

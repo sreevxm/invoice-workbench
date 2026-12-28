@@ -1,0 +1,67 @@
+{
+  "case_id": "sealed_024",
+  "order": {
+    "order_no": "PO-5024",
+    "supplier": "Larkhill Catering",
+    "lines": [
+      {
+        "sku": "GLV-L",
+        "description": "Work gloves, large",
+        "qty": 7,
+        "unit_price_pence": 2672
+      },
+      {
+        "sku": "LMP-02",
+        "description": "Desk lamp",
+        "qty": 10,
+        "unit_price_pence": 2939
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "GLV-L",
+      "qty_received": 7
+    },
+    {
+      "sku": "LMP-02",
+      "qty_received": 10
+    },
+    {
+      "sku": "PAP-A4",
+      "qty_received": 1
+    }
+  ],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Larkhill Catering",
+    "invoice_no": "INV-7024",
+    "order_no": "PO-5024",
+    "lines": [
+      {
+        "sku": "GLV-L",
+        "description": "Work gloves, large",
+        "qty": 7,
+        "unit_price_pence": 2672,
+        "line_total_pence": 18704
+      },
+      {
+        "sku": "LMP-02",
+        "description": "Desk lamp",
+        "qty": 10,
+        "unit_price_pence": 2939,
+        "line_total_pence": 29390
+      },
+      {
+        "sku": "PAP-A4",
+        "description": "A4 paper, box",
+        "qty": 1,
+        "unit_price_pence": 1500,
+        "line_total_pence": 1500
+      }
+    ],
+    "net_pence": 49594,
+    "vat_pence": 9919,
+    "total_pence": 59513
+  }
+}

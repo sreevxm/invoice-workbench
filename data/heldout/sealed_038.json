@@ -1,0 +1,30 @@
+{
+  "case_id": "sealed_038",
+  "order": null,
+  "delivery": [],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Mossley Packaging",
+    "invoice_no": "INV-7038",
+    "order_no": "PO-5038",
+    "lines": [
+      {
+        "sku": "TAP-48",
+        "description": "Packing tape, 48mm",
+        "qty": 6,
+        "unit_price_pence": 951,
+        "line_total_pence": 5706
+      },
+      {
+        "sku": "FLD-A4",
+        "description": "Folder, A4",
+        "qty": 7,
+        "unit_price_pence": 7798,
+        "line_total_pence": 54586
+      }
+    ],
+    "net_pence": 60292,
+    "vat_pence": 12058,
+    "total_pence": 72350
+  }
+}

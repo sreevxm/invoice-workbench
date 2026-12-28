@@ -1,0 +1,90 @@
+{
+  "case_id": "sealed_006",
+  "order": {
+    "order_no": "PO-5006",
+    "supplier": "Brightwell Office",
+    "lines": [
+      {
+        "sku": "BIN-30",
+        "description": "Waste bin, 30 litre",
+        "qty": 6,
+        "unit_price_pence": 2179
+      },
+      {
+        "sku": "CLN-5L",
+        "description": "Floor cleaner, 5 litre",
+        "qty": 4,
+        "unit_price_pence": 6275
+      },
+      {
+        "sku": "PAP-A4",
+        "description": "A4 paper, box",
+        "qty": 10,
+        "unit_price_pence": 4223
+      },
+      {
+        "sku": "BOX-M",
+        "description": "Medium carton, pack",
+        "qty": 11,
+        "unit_price_pence": 8212
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "BIN-30",
+      "qty_received": 6
+    },
+    {
+      "sku": "CLN-5L",
+      "qty_received": 4
+    },
+    {
+      "sku": "PAP-A4",
+      "qty_received": 10
+    },
+    {
+      "sku": "BOX-M",
+      "qty_received": 11
+    }
+  ],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Brightwell Office",
+    "invoice_no": "INV-7006",
+    "order_no": "PO-5006",
+    "lines": [
+      {
+        "sku": "BIN-30",
+        "description": "Waste bin, 30 litre",
+        "qty": 6,
+        "unit_price_pence": 2429,
+        "line_total_pence": 14574
+      },
+      {
+        "sku": "CLN-5L",
+        "description": "Floor cleaner, 5 litre",
+        "qty": 4,
+        "unit_price_pence": 6275,
+        "line_total_pence": 25100
+      },
+      {
+        "sku": "PAP-A4",
+        "description": "A4 paper, box",
+        "qty": 10,
+        "unit_price_pence": 4223,
+        "line_total_pence": 42230
+      },
+      {
+        "sku": "BOX-M",
+        "description": "Medium carton, pack",
+        "qty": 11,
+        "unit_price_pence": 8212,
+        "line_total_pence": 90332
+      }
+    ],
+    "net_pence": 172236,
+    "vat_pence": 34447,
+    "total_pence": 206683
+  }
+}

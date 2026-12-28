@@ -1,0 +1,31 @@
+{
+  "supplier": "Brightwell Office",
+  "invoice_no": "INV-1063",
+  "order_no": "PO-2022",
+  "lines": [
+    {
+      "sku": "CLN-5L",
+      "description": "Floor cleaner, 5 litre",
+      "qty": "6",
+      "unit_price": "£18.62",
+      "line_total": "£111.72"
+    },
+    {
+      "sku": "BOX-M",
+      "description": "Medium carton, pack",
+      "qty": "8",
+      "unit_price": "£17.79",
+      "line_total": "£142.32"
+    },
+    {
+      "sku": "CUP-12",
+      "description": "Paper cups, sleeve",
+      "qty": "10",
+      "unit_price": "£30.06",
+      "line_total": "£300.60"
+    }
+  ],
+  "net": "£554.64",
+  "vat": "£110.94",
+  "total": "£665.58"
+}

@@ -1,0 +1,73 @@
+{
+  "case_id": "sealed_040",
+  "order": {
+    "order_no": "PO-5040",
+    "supplier": "Fenwick Tools",
+    "lines": [
+      {
+        "sku": "GLV-L",
+        "description": "Work gloves, large",
+        "qty": 12,
+        "unit_price_pence": 8299
+      },
+      {
+        "sku": "CLN-5L",
+        "description": "Floor cleaner, 5 litre",
+        "qty": 5,
+        "unit_price_pence": 7921
+      },
+      {
+        "sku": "BIN-30",
+        "description": "Waste bin, 30 litre",
+        "qty": 4,
+        "unit_price_pence": 1319
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "GLV-L",
+      "qty_received": 12
+    },
+    {
+      "sku": "CLN-5L",
+      "qty_received": 5
+    },
+    {
+      "sku": "BIN-30",
+      "qty_received": 4
+    }
+  ],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Fenwick Tools",
+    "invoice_no": "INV-7040",
+    "order_no": "PO-5040",
+    "lines": [
+      {
+        "sku": "GLV-L",
+        "description": "Work gloves, large",
+        "qty": 12,
+        "unit_price_pence": 8300,
+        "line_total_pence": 99600
+      },
+      {
+        "sku": "CLN-5L",
+        "description": "Floor cleaner, 5 litre",
+        "qty": 5,
+        "unit_price_pence": 7921,
+        "line_total_pence": 39605
+      },
+      {
+        "sku": "BIN-30",
+        "description": "Waste bin, 30 litre",
+        "qty": 4,
+        "unit_price_pence": 1319,
+        "line_total_pence": 5276
+      }
+    ],
+    "net_pence": 144481,
+    "vat_pence": 28896,
+    "total_pence": 173377
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "supplier": "Northgate Supplies",
+  "invoice_no": "INV-1066",
+  "order_no": "PO-2025",
+  "lines": [
+    {
+      "sku": "PAP-A4",
+      "description": "A4 paper, box",
+      "qty": "5",
+      "unit_price": "£17.37",
+      "line_total": "£96.85"
+    },
+    {
+      "sku": "BOX-M",
+      "description": "Medium carton, pack",
+      "qty": "12",
+      "unit_price": "£59.39",
+      "line_total": "£712.68"
+    }
+  ],
+  "net": "£809.53",
+  "vat": "£161.91",
+  "total": "£971.44"
+}

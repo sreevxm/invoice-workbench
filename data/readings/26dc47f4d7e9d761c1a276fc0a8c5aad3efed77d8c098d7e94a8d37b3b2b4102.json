@@ -1,0 +1,38 @@
+{
+  "supplier": "Mossley Packaging",
+  "invoice_no": "INV-1046",
+  "order_no": "PO-2005",
+  "lines": [
+    {
+      "sku": "GLV-L",
+      "description": "Work gloves, large",
+      "qty": "7",
+      "unit_price": "£21.99",
+      "line_total": "£153.93"
+    },
+    {
+      "sku": "DRL-10",
+      "description": "Drill bit set",
+      "qty": "11",
+      "unit_price": "£78.90",
+      "line_total": "£867.90"
+    },
+    {
+      "sku": "CHR-01",
+      "description": "Desk chair",
+      "qty": "12",
+      "unit_price": "£43.12",
+      "line_total": "£517.44"
+    },
+    {
+      "sku": "BIN-30",
+      "description": "Waste bin, 30 litre",
+      "qty": "12",
+      "unit_price": "£67.87",
+      "line_total": "£814.44"
+    }
+  ],
+  "net": "£2,353.71",
+  "vat": "£470.74",
+  "total": "£2,833.45"
+}

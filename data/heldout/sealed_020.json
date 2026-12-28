@@ -1,0 +1,101 @@
+{
+  "case_id": "sealed_020",
+  "order": {
+    "order_no": "PO-5020",
+    "supplier": "Harbour Paper Co",
+    "lines": [
+      {
+        "sku": "INK-BK",
+        "description": "Black ink cartridge",
+        "qty": 12,
+        "unit_price_pence": 7907
+      },
+      {
+        "sku": "DRL-10",
+        "description": "Drill bit set",
+        "qty": 11,
+        "unit_price_pence": 547
+      },
+      {
+        "sku": "LMP-02",
+        "description": "Desk lamp",
+        "qty": 12,
+        "unit_price_pence": 6247
+      },
+      {
+        "sku": "BIN-30",
+        "description": "Waste bin, 30 litre",
+        "qty": 8,
+        "unit_price_pence": 973
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "INK-BK",
+      "qty_received": 12
+    },
+    {
+      "sku": "DRL-10",
+      "qty_received": 11
+    },
+    {
+      "sku": "LMP-02",
+      "qty_received": 12
+    },
+    {
+      "sku": "BIN-30",
+      "qty_received": 8
+    },
+    {
+      "sku": "PAP-A4",
+      "qty_received": 2
+    }
+  ],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Harbour Paper Co",
+    "invoice_no": "INV-7020",
+    "order_no": "PO-5020",
+    "lines": [
+      {
+        "sku": "INK-BK",
+        "description": "Black ink cartridge",
+        "qty": 12,
+        "unit_price_pence": 7907,
+        "line_total_pence": 94884
+      },
+      {
+        "sku": "DRL-10",
+        "description": "Drill bit set",
+        "qty": 11,
+        "unit_price_pence": 547,
+        "line_total_pence": 6017
+      },
+      {
+        "sku": "LMP-02",
+        "description": "Desk lamp",
+        "qty": 12,
+        "unit_price_pence": 6247,
+        "line_total_pence": 74964
+      },
+      {
+        "sku": "BIN-30",
+        "description": "Waste bin, 30 litre",
+        "qty": 8,
+        "unit_price_pence": 973,
+        "line_total_pence": 7784
+      },
+      {
+        "sku": "PAP-A4",
+        "description": "A4 paper, box",
+        "qty": 2,
+        "unit_price_pence": 1500,
+        "line_total_pence": 3000
+      }
+    ],
+    "net_pence": 186649,
+    "vat_pence": 37330,
+    "total_pence": 223979
+  }
+}

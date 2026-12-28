@@ -1,0 +1,56 @@
+{
+  "case_id": "sealed_027",
+  "order": {
+    "order_no": "PO-5027",
+    "supplier": "Fenwick Tools",
+    "lines": [
+      {
+        "sku": "LMP-02",
+        "description": "Desk lamp",
+        "qty": 4,
+        "unit_price_pence": 6079
+      },
+      {
+        "sku": "BOX-M",
+        "description": "Medium carton, pack",
+        "qty": 7,
+        "unit_price_pence": 12158
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "LMP-02",
+      "qty_received": 4
+    },
+    {
+      "sku": "BOX-M",
+      "qty_received": 7
+    }
+  ],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Fenwick Tools",
+    "invoice_no": "INV-7027",
+    "order_no": "PO-5027",
+    "lines": [
+      {
+        "sku": "LMP-02",
+        "description": "Desk lamp",
+        "qty": 2,
+        "unit_price_pence": 6079,
+        "line_total_pence": 12158
+      },
+      {
+        "sku": "BOX-M",
+        "description": "Medium carton, pack",
+        "qty": 8,
+        "unit_price_pence": 12158,
+        "line_total_pence": 97264
+      }
+    ],
+    "net_pence": 109422,
+    "vat_pence": 21884,
+    "total_pence": 131306
+  }
+}

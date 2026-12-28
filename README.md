@@ -6,8 +6,8 @@ problem highlighted.
 
 **AI reads. Code decides. A person handles doubt.**
 
-**Status:** Phase 4 of 4 (testing and case study). The AI reader has not
-been tried on a real API call yet. Results: Not measured yet.
+**Status:** Phase 4 of 4 (testing and case study). The AI reader
+works on the 42 practice PDFs. Sealed test results: Not measured yet.
 
 ## Set up
 
@@ -73,7 +73,8 @@ prompts are frozen. It compares three methods: totals only, AI only, and this
 tool. The order matters:
 
 1. `.venv/bin/python -m evals.sealed practice` tries the AI-only prompt on 5
-   practice PDFs. This is paid, and asks first.
+   faulty practice PDFs, and `healthy` instead of `practice` tries 5 healthy
+   ones. Both are paid, and ask first.
 2. `.venv/bin/python -m evals.sealed make` makes the sealed invoices.
 3. Commit everything, then freeze it with `git tag frozen`.
 4. `.venv/bin/python -m evals.sealed run` runs the test. This is paid, and asks first.

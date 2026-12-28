@@ -1,0 +1,24 @@
+{
+  "supplier": "Fenwick Tools",
+  "invoice_no": "INV-1065",
+  "order_no": "PO-2024",
+  "lines": [
+    {
+      "sku": "PAP-A4",
+      "description": "A4 paper, box",
+      "qty": "6",
+      "unit_price": "69.91",
+      "line_total": "419.46"
+    },
+    {
+      "sku": "GLV-L",
+      "description": "Work gloves, large",
+      "qty": "5",
+      "unit_price": "139.82",
+      "line_total": "699.10"
+    }
+  ],
+  "net": "1,118.56",
+  "vat": "223.71",
+  "total": "1,342.27"
+}

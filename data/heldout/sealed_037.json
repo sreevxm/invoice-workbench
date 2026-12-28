@@ -1,0 +1,56 @@
+{
+  "case_id": "sealed_037",
+  "order": {
+    "order_no": "PO-5037",
+    "supplier": "Northgate Supplies",
+    "lines": [
+      {
+        "sku": "BOX-M",
+        "description": "Medium carton, pack",
+        "qty": 10,
+        "unit_price_pence": 3502
+      },
+      {
+        "sku": "LMP-02",
+        "description": "Desk lamp",
+        "qty": 4,
+        "unit_price_pence": 6383
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "BOX-M",
+      "qty_received": 12
+    },
+    {
+      "sku": "LMP-02",
+      "qty_received": 4
+    }
+  ],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Northgate Supplies",
+    "invoice_no": "INV-7037",
+    "order_no": "PO-5037",
+    "lines": [
+      {
+        "sku": "BOX-M",
+        "description": "Medium carton, pack",
+        "qty": 10,
+        "unit_price_pence": 3502,
+        "line_total_pence": 35020
+      },
+      {
+        "sku": "LMP-02",
+        "description": "Desk lamp",
+        "qty": 4,
+        "unit_price_pence": 6383,
+        "line_total_pence": 25532
+      }
+    ],
+    "net_pence": 60552,
+    "vat_pence": 12110,
+    "total_pence": 72662
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "case_id": "sealed_018",
+  "order": {
+    "order_no": "PO-5018",
+    "supplier": "Harbour Paper Co",
+    "lines": [
+      {
+        "sku": "INK-BK",
+        "description": "Black ink cartridge",
+        "qty": 4,
+        "unit_price_pence": 6148
+      },
+      {
+        "sku": "PAP-A4",
+        "description": "A4 paper, box",
+        "qty": 9,
+        "unit_price_pence": 2781
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "INK-BK",
+      "qty_received": 4
+    },
+    {
+      "sku": "PAP-A4",
+      "qty_received": 9
+    }
+  ],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Harbour Paper Co",
+    "invoice_no": "INV-7018",
+    "order_no": "PO-5018",
+    "lines": [
+      {
+        "sku": "INK-BK",
+        "description": "Black ink cartridge",
+        "qty": 4,
+        "unit_price_pence": 6148,
+        "line_total_pence": 24592
+      },
+      {
+        "sku": "PAP-A4",
+        "description": "A4 paper, box",
+        "qty": 9,
+        "unit_price_pence": 2781,
+        "line_total_pence": 25029
+      }
+    ],
+    "net_pence": 49621,
+    "vat_pence": 9924,
+    "total_pence": 60445
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "case_id": "sealed_014",
+  "order": {
+    "order_no": "PO-5014",
+    "supplier": "Larkhill Catering",
+    "lines": [
+      {
+        "sku": "BIN-30",
+        "description": "Waste bin, 30 litre",
+        "qty": 11,
+        "unit_price_pence": 2244
+      },
+      {
+        "sku": "FLD-A4",
+        "description": "Folder, A4",
+        "qty": 5,
+        "unit_price_pence": 4284
+      },
+      {
+        "sku": "CUP-12",
+        "description": "Paper cups, sleeve",
+        "qty": 8,
+        "unit_price_pence": 5318
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "BIN-30",
+      "qty_received": 10
+    },
+    {
+      "sku": "FLD-A4",
+      "qty_received": 5
+    },
+    {
+      "sku": "CUP-12",
+      "qty_received": 8
+    }
+  ],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Larkhill Catering",
+    "invoice_no": "INV-7014",
+    "order_no": "PO-5014",
+    "lines": [
+      {
+        "sku": "BIN-30",
+        "description": "Waste bin, 30 litre",
+        "qty": 11,
+        "unit_price_pence": 2244,
+        "line_total_pence": 24684
+      },
+      {
+        "sku": "FLD-A4",
+        "description": "Folder, A4",
+        "qty": 5,
+        "unit_price_pence": 4284,
+        "line_total_pence": 21420
+      },
+      {
+        "sku": "CUP-12",
+        "description": "Paper cups, sleeve",
+        "qty": 8,
+        "unit_price_pence": 5318,
+        "line_total_pence": 42544
+      }
+    ],
+    "net_pence": 88648,
+    "vat_pence": 17730,
+    "total_pence": 106378
+  }
+}

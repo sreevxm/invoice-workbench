@@ -1,0 +1,38 @@
+{
+  "supplier": "Northgate Supplies",
+  "invoice_no": "INV-1061",
+  "order_no": "PO-2020",
+  "lines": [
+    {
+      "sku": "CUP-12",
+      "description": "Paper cups, sleeve",
+      "qty": "7",
+      "unit_price": "2.80",
+      "line_total": "19.60"
+    },
+    {
+      "sku": "BOX-M",
+      "description": "Medium carton, pack",
+      "qty": "5",
+      "unit_price": "76.40",
+      "line_total": "382.00"
+    },
+    {
+      "sku": "INK-BK",
+      "description": "Black ink cartridge",
+      "qty": "9",
+      "unit_price": "68.84",
+      "line_total": "619.56"
+    },
+    {
+      "sku": "LMP-02",
+      "description": "Desk lamp",
+      "qty": "12",
+      "unit_price": "31.89",
+      "line_total": "382.68"
+    }
+  ],
+  "net": "1,403.84",
+  "vat": "285.77",
+  "total": "1,689.61"
+}

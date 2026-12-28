@@ -1,0 +1,56 @@
+{
+  "case_id": "sealed_015",
+  "order": {
+    "order_no": "PO-5015",
+    "supplier": "Northgate Supplies",
+    "lines": [
+      {
+        "sku": "CLN-5L",
+        "description": "Floor cleaner, 5 litre",
+        "qty": 8,
+        "unit_price_pence": 4642
+      },
+      {
+        "sku": "LMP-02",
+        "description": "Desk lamp",
+        "qty": 12,
+        "unit_price_pence": 3927
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "CLN-5L",
+      "qty_received": 8
+    },
+    {
+      "sku": "LMP-02",
+      "qty_received": 12
+    }
+  ],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Northgate Supplies",
+    "invoice_no": "INV-7015",
+    "order_no": "PO-5015",
+    "lines": [
+      {
+        "sku": "CLN-5L",
+        "description": "Floor cleaner, 5 litre",
+        "qty": 8,
+        "unit_price_pence": 4642,
+        "line_total_pence": 37136
+      },
+      {
+        "sku": "LMP-02",
+        "description": "Desk lamp",
+        "qty": 12,
+        "unit_price_pence": 3927,
+        "line_total_pence": 47124
+      }
+    ],
+    "net_pence": 84260,
+    "vat_pence": 16852,
+    "total_pence": 101112
+  }
+}

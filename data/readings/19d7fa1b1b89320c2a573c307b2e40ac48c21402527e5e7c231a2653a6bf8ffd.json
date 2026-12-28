@@ -1,0 +1,38 @@
+{
+  "supplier": "Brightwell Office",
+  "invoice_no": "INV-1079",
+  "order_no": "PO-2038",
+  "lines": [
+    {
+      "sku": "BOX-M",
+      "description": "Medium carton, pack",
+      "qty": "12",
+      "unit_price": "£37.57",
+      "line_total": "£450.84"
+    },
+    {
+      "sku": "CHR-01",
+      "description": "Desk chair",
+      "qty": "8",
+      "unit_price": "£9.31",
+      "line_total": "£74.48"
+    },
+    {
+      "sku": "INK-BK",
+      "description": "Black ink cartridge",
+      "qty": "10",
+      "unit_price": "£64.35",
+      "line_total": "£643.50"
+    },
+    {
+      "sku": "PAP-A4",
+      "description": "A4 paper, box",
+      "qty": "12",
+      "unit_price": "£86.63",
+      "line_total": "£1,039.56"
+    }
+  ],
+  "net": "£2,208.38",
+  "vat": "£441.68",
+  "total": "£2,650.06"
+}

@@ -1,0 +1,24 @@
+{
+  "supplier": "Fenwick Tools",
+  "invoice_no": "INV-1069",
+  "order_no": "PO-2028",
+  "lines": [
+    {
+      "sku": "FLD-A4",
+      "description": "Folder, A4",
+      "qty": "4",
+      "unit_price": "48.10",
+      "line_total": "192.40"
+    },
+    {
+      "sku": "GLV-L",
+      "description": "Work gloves, large",
+      "qty": "9",
+      "unit_price": "49.44",
+      "line_total": "444.96"
+    }
+  ],
+  "net": "637.36",
+  "vat": "127.47",
+  "total": "764.83"
+}

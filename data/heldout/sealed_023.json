@@ -1,0 +1,73 @@
+{
+  "case_id": "sealed_023",
+  "order": {
+    "order_no": "PO-5023",
+    "supplier": "Northgate Supplies",
+    "lines": [
+      {
+        "sku": "CLN-5L",
+        "description": "Floor cleaner, 5 litre",
+        "qty": 11,
+        "unit_price_pence": 833
+      },
+      {
+        "sku": "GLV-L",
+        "description": "Work gloves, large",
+        "qty": 4,
+        "unit_price_pence": 8842
+      },
+      {
+        "sku": "INK-BK",
+        "description": "Black ink cartridge",
+        "qty": 9,
+        "unit_price_pence": 631
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "CLN-5L",
+      "qty_received": 11
+    },
+    {
+      "sku": "GLV-L",
+      "qty_received": 4
+    },
+    {
+      "sku": "INK-BK",
+      "qty_received": 9
+    }
+  ],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Northgate Supplies",
+    "invoice_no": "INV-7023",
+    "order_no": "PO-5023",
+    "lines": [
+      {
+        "sku": "CLN-5L",
+        "description": "Floor cleaner, 5 litre",
+        "qty": 11,
+        "unit_price_pence": 733,
+        "line_total_pence": 8063
+      },
+      {
+        "sku": "GLV-L",
+        "description": "Work gloves, large",
+        "qty": 4,
+        "unit_price_pence": 8842,
+        "line_total_pence": 35368
+      },
+      {
+        "sku": "INK-BK",
+        "description": "Black ink cartridge",
+        "qty": 9,
+        "unit_price_pence": 631,
+        "line_total_pence": 5679
+      }
+    ],
+    "net_pence": 49110,
+    "vat_pence": 9822,
+    "total_pence": 58932
+  }
+}

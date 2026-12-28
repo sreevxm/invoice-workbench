@@ -1,0 +1,38 @@
+{
+  "supplier": "Mossley Packaging",
+  "invoice_no": "INV-1043",
+  "order_no": "PO-2002",
+  "lines": [
+    {
+      "sku": "FLD-A4",
+      "description": "Folder, A4",
+      "qty": "12",
+      "unit_price": "£61.56",
+      "line_total": "£738.72"
+    },
+    {
+      "sku": "CLN-5L",
+      "description": "Floor cleaner, 5 litre",
+      "qty": "11",
+      "unit_price": "£71.17",
+      "line_total": "£782.87"
+    },
+    {
+      "sku": "BOX-M",
+      "description": "Medium carton, pack",
+      "qty": "5",
+      "unit_price": "£67.33",
+      "line_total": "£336.65"
+    },
+    {
+      "sku": "PAP-A4",
+      "description": "A4 paper, box",
+      "qty": "12",
+      "unit_price": "£83.66",
+      "line_total": "£1,003.92"
+    }
+  ],
+  "net": "£2,862.16",
+  "vat": "£572.43",
+  "total": "£3,434.59"
+}

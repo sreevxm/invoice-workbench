@@ -1,0 +1,105 @@
+{
+  "case_id": "sealed_004",
+  "order": {
+    "order_no": "PO-5004",
+    "supplier": "Larkhill Catering",
+    "lines": [
+      {
+        "sku": "INK-BK",
+        "description": "Black ink cartridge",
+        "qty": 9,
+        "unit_price_pence": 1240
+      },
+      {
+        "sku": "CUP-12",
+        "description": "Paper cups, sleeve",
+        "qty": 9,
+        "unit_price_pence": 7856
+      },
+      {
+        "sku": "CHR-01",
+        "description": "Desk chair",
+        "qty": 7,
+        "unit_price_pence": 5106
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "INK-BK",
+      "qty_received": 9
+    },
+    {
+      "sku": "CUP-12",
+      "qty_received": 9
+    },
+    {
+      "sku": "CHR-01",
+      "qty_received": 7
+    }
+  ],
+  "earlier_invoices": [
+    {
+      "supplier": "Larkhill Catering",
+      "invoice_no": "INV-7004",
+      "order_no": "PO-5004",
+      "lines": [
+        {
+          "sku": "INK-BK",
+          "description": "Black ink cartridge",
+          "qty": 9,
+          "unit_price_pence": 1240,
+          "line_total_pence": 11160
+        },
+        {
+          "sku": "CUP-12",
+          "description": "Paper cups, sleeve",
+          "qty": 9,
+          "unit_price_pence": 7856,
+          "line_total_pence": 70704
+        },
+        {
+          "sku": "CHR-01",
+          "description": "Desk chair",
+          "qty": 7,
+          "unit_price_pence": 5106,
+          "line_total_pence": 35742
+        }
+      ],
+      "net_pence": 117606,
+      "vat_pence": 23521,
+      "total_pence": 141127
+    }
+  ],
+  "invoice": {
+    "supplier": "Larkhill Catering",
+    "invoice_no": "INV-7004",
+    "order_no": "PO-5004",
+    "lines": [
+      {
+        "sku": "INK-BK",
+        "description": "Black ink cartridge",
+        "qty": 9,
+        "unit_price_pence": 1240,
+        "line_total_pence": 11160
+      },
+      {
+        "sku": "CUP-12",
+        "description": "Paper cups, sleeve",
+        "qty": 9,
+        "unit_price_pence": 7856,
+        "line_total_pence": 70704
+      },
+      {
+        "sku": "CHR-01",
+        "description": "Desk chair",
+        "qty": 7,
+        "unit_price_pence": 5106,
+        "line_total_pence": 35742
+      }
+    ],
+    "net_pence": 117606,
+    "vat_pence": 23521,
+    "total_pence": 141127
+  }
+}

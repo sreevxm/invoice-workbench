@@ -1,0 +1,38 @@
+{
+  "supplier": "Mossley Packaging",
+  "invoice_no": "INV-1047",
+  "order_no": "PO-2006",
+  "lines": [
+    {
+      "sku": "CUP-12",
+      "description": "Paper cups, sleeve",
+      "qty": "11",
+      "unit_price": "£67.85",
+      "line_total": "£746.35"
+    },
+    {
+      "sku": "BIN-30",
+      "description": "Waste bin, 30 litre",
+      "qty": "10",
+      "unit_price": "£35.18",
+      "line_total": "£351.80"
+    },
+    {
+      "sku": "FLD-A4",
+      "description": "Folder, A4",
+      "qty": "8",
+      "unit_price": "£46.07",
+      "line_total": "£368.56"
+    },
+    {
+      "sku": "PAP-A4",
+      "description": "A4 paper, box",
+      "qty": "3",
+      "unit_price": "£15.00",
+      "line_total": "£45.00"
+    }
+  ],
+  "net": "£1,511.71",
+  "vat": "£302.34",
+  "total": "£1,814.05"
+}

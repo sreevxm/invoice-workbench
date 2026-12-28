@@ -1,0 +1,90 @@
+{
+  "case_id": "sealed_031",
+  "order": {
+    "order_no": "PO-5031",
+    "supplier": "Larkhill Catering",
+    "lines": [
+      {
+        "sku": "CUP-12",
+        "description": "Paper cups, sleeve",
+        "qty": 8,
+        "unit_price_pence": 2708
+      },
+      {
+        "sku": "GLV-L",
+        "description": "Work gloves, large",
+        "qty": 12,
+        "unit_price_pence": 711
+      },
+      {
+        "sku": "INK-BK",
+        "description": "Black ink cartridge",
+        "qty": 6,
+        "unit_price_pence": 5783
+      },
+      {
+        "sku": "CLN-5L",
+        "description": "Floor cleaner, 5 litre",
+        "qty": 4,
+        "unit_price_pence": 7016
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "CUP-12",
+      "qty_received": 10
+    },
+    {
+      "sku": "GLV-L",
+      "qty_received": 12
+    },
+    {
+      "sku": "INK-BK",
+      "qty_received": 6
+    },
+    {
+      "sku": "CLN-5L",
+      "qty_received": 4
+    }
+  ],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Larkhill Catering",
+    "invoice_no": "INV-7031",
+    "order_no": "PO-5031",
+    "lines": [
+      {
+        "sku": "CUP-12",
+        "description": "Paper cups, sleeve",
+        "qty": 10,
+        "unit_price_pence": 2708,
+        "line_total_pence": 27080
+      },
+      {
+        "sku": "GLV-L",
+        "description": "Work gloves, large",
+        "qty": 12,
+        "unit_price_pence": 711,
+        "line_total_pence": 8532
+      },
+      {
+        "sku": "INK-BK",
+        "description": "Black ink cartridge",
+        "qty": 6,
+        "unit_price_pence": 5783,
+        "line_total_pence": 34698
+      },
+      {
+        "sku": "CLN-5L",
+        "description": "Floor cleaner, 5 litre",
+        "qty": 4,
+        "unit_price_pence": 7016,
+        "line_total_pence": 28064
+      }
+    ],
+    "net_pence": 98374,
+    "vat_pence": 19675,
+    "total_pence": 118049
+  }
+}

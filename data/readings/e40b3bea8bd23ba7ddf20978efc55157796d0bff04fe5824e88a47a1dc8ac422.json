@@ -1,0 +1,24 @@
+{
+  "supplier": "Harbour Paper Co",
+  "invoice_no": "INV-3001",
+  "order_no": "PO-3001",
+  "lines": [
+    {
+      "sku": "PAP-A4",
+      "description": "A4 paper, box",
+      "qty": "10",
+      "unit_price": "£21.50",
+      "line_total": "£215.00"
+    },
+    {
+      "sku": "FLD-A4",
+      "description": "Folder, A4",
+      "qty": "25",
+      "unit_price": "£1.80",
+      "line_total": "£45.00"
+    }
+  ],
+  "net": "£260.00",
+  "vat": "£52.00",
+  "total": "£312.00"
+}

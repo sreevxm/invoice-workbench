@@ -1,0 +1,81 @@
+{
+  "case_id": "sealed_030",
+  "order": {
+    "order_no": "PO-5030",
+    "supplier": "Northgate Supplies",
+    "lines": [
+      {
+        "sku": "LMP-02",
+        "description": "Desk lamp",
+        "qty": 7,
+        "unit_price_pence": 5040
+      },
+      {
+        "sku": "BIN-30",
+        "description": "Waste bin, 30 litre",
+        "qty": 4,
+        "unit_price_pence": 5415
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "LMP-02",
+      "qty_received": 7
+    },
+    {
+      "sku": "BIN-30",
+      "qty_received": 4
+    }
+  ],
+  "earlier_invoices": [
+    {
+      "supplier": "Northgate Supplies",
+      "invoice_no": "INV-7030",
+      "order_no": "PO-5030",
+      "lines": [
+        {
+          "sku": "LMP-02",
+          "description": "Desk lamp",
+          "qty": 7,
+          "unit_price_pence": 5040,
+          "line_total_pence": 35280
+        },
+        {
+          "sku": "BIN-30",
+          "description": "Waste bin, 30 litre",
+          "qty": 4,
+          "unit_price_pence": 5415,
+          "line_total_pence": 21660
+        }
+      ],
+      "net_pence": 56940,
+      "vat_pence": 11388,
+      "total_pence": 68328
+    }
+  ],
+  "invoice": {
+    "supplier": "Northgate Supplies",
+    "invoice_no": "INV-7030",
+    "order_no": "PO-5030",
+    "lines": [
+      {
+        "sku": "LMP-02",
+        "description": "Desk lamp",
+        "qty": 7,
+        "unit_price_pence": 5040,
+        "line_total_pence": 35280
+      },
+      {
+        "sku": "BIN-30",
+        "description": "Waste bin, 30 litre",
+        "qty": 4,
+        "unit_price_pence": 5415,
+        "line_total_pence": 21660
+      }
+    ],
+    "net_pence": 56940,
+    "vat_pence": 11388,
+    "total_pence": 68328
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "case_id": "sealed_033",
+  "order": {
+    "order_no": "PO-5033",
+    "supplier": "Fenwick Tools",
+    "lines": [
+      {
+        "sku": "CLN-5L",
+        "description": "Floor cleaner, 5 litre",
+        "qty": 8,
+        "unit_price_pence": 8190
+      },
+      {
+        "sku": "BIN-30",
+        "description": "Waste bin, 30 litre",
+        "qty": 4,
+        "unit_price_pence": 16380
+      },
+      {
+        "sku": "INK-BK",
+        "description": "Black ink cartridge",
+        "qty": 7,
+        "unit_price_pence": 1319
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "CLN-5L",
+      "qty_received": 8
+    },
+    {
+      "sku": "BIN-30",
+      "qty_received": 4
+    },
+    {
+      "sku": "INK-BK",
+      "qty_received": 7
+    }
+  ],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Fenwick Tools",
+    "invoice_no": "INV-7033",
+    "order_no": "PO-5033",
+    "lines": [
+      {
+        "sku": "CLN-5L",
+        "description": "Floor cleaner, 5 litre",
+        "qty": 6,
+        "unit_price_pence": 8190,
+        "line_total_pence": 49140
+      },
+      {
+        "sku": "BIN-30",
+        "description": "Waste bin, 30 litre",
+        "qty": 5,
+        "unit_price_pence": 16380,
+        "line_total_pence": 81900
+      },
+      {
+        "sku": "INK-BK",
+        "description": "Black ink cartridge",
+        "qty": 7,
+        "unit_price_pence": 1319,
+        "line_total_pence": 9233
+      }
+    ],
+    "net_pence": 140273,
+    "vat_pence": 28055,
+    "total_pence": 168328
+  }
+}

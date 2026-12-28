@@ -1,0 +1,31 @@
+{
+  "supplier": "Larkhill Catering",
+  "invoice_no": "INV-1059",
+  "order_no": "PO-2018",
+  "lines": [
+    {
+      "sku": "GLV-L",
+      "description": "Work gloves, large",
+      "qty": "4",
+      "unit_price": "£64.78",
+      "line_total": "£259.12"
+    },
+    {
+      "sku": "CUP-12",
+      "description": "Paper cups, sleeve",
+      "qty": "8",
+      "unit_price": "£32.67",
+      "line_total": "£261.36"
+    },
+    {
+      "sku": "FLD-A4",
+      "description": "Folder, A4",
+      "qty": "9",
+      "unit_price": "£30.62",
+      "line_total": "£275.58"
+    }
+  ],
+  "net": "£796.06",
+  "vat": "£159.21",
+  "total": "£955.27"
+}

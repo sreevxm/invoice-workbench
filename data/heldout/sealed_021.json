@@ -1,0 +1,90 @@
+{
+  "case_id": "sealed_021",
+  "order": {
+    "order_no": "PO-5021",
+    "supplier": "Harbour Paper Co",
+    "lines": [
+      {
+        "sku": "CHR-01",
+        "description": "Desk chair",
+        "qty": 7,
+        "unit_price_pence": 6310
+      },
+      {
+        "sku": "CLN-5L",
+        "description": "Floor cleaner, 5 litre",
+        "qty": 12,
+        "unit_price_pence": 7386
+      },
+      {
+        "sku": "TAP-48",
+        "description": "Packing tape, 48mm",
+        "qty": 6,
+        "unit_price_pence": 7372
+      },
+      {
+        "sku": "BOX-M",
+        "description": "Medium carton, pack",
+        "qty": 5,
+        "unit_price_pence": 950
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "CHR-01",
+      "qty_received": 7
+    },
+    {
+      "sku": "CLN-5L",
+      "qty_received": 12
+    },
+    {
+      "sku": "TAP-48",
+      "qty_received": 6
+    },
+    {
+      "sku": "BOX-M",
+      "qty_received": 5
+    }
+  ],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Harbour Paper Co",
+    "invoice_no": "INV-7021",
+    "order_no": "PO-5021",
+    "lines": [
+      {
+        "sku": "CHR-01",
+        "description": "Desk chair",
+        "qty": 7,
+        "unit_price_pence": 6310,
+        "line_total_pence": 44170
+      },
+      {
+        "sku": "CLN-5L",
+        "description": "Floor cleaner, 5 litre",
+        "qty": 12,
+        "unit_price_pence": 7386,
+        "line_total_pence": 88632
+      },
+      {
+        "sku": "TAP-48",
+        "description": "Packing tape, 48mm",
+        "qty": 6,
+        "unit_price_pence": 7372,
+        "line_total_pence": 44232
+      },
+      {
+        "sku": "BOX-M",
+        "description": "Medium carton, pack",
+        "qty": 5,
+        "unit_price_pence": 950,
+        "line_total_pence": 4750
+      }
+    ],
+    "net_pence": 181784,
+    "vat_pence": 36357,
+    "total_pence": 218141
+  }
+}

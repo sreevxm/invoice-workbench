@@ -1,0 +1,8 @@
+{
+  "case_id": "sealed_005",
+  "fault": "unknown_item",
+  "expected_status": "NEEDS_REVIEW",
+  "expected_codes": [
+    "UNKNOWN_ITEM"
+  ]
+}
