@@ -1,0 +1,113 @@
+/* The same look as the app: one blue ink, three paper colours, red only for a problem. */
+:root {
+  --ink: #1E2A5E; --line: #1E2A5E33; --panel: #A9CCF3; --red: #B3261E;
+  --white: #FFFFFF; --yellow: #F7E9A0; --pink: #F3C9CF;
+  --sans: Vazirmatn, system-ui, sans-serif; --mono: 'Fira Code', ui-monospace, monospace;
+  --serif: 'Instrument Serif', Georgia, serif; --ease: cubic-bezier(.16, 1, .3, 1);
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: auto; }
+body { margin: 0 auto; max-width: 1400px; padding: 0 clamp(16px, 3vw, 40px); background: var(--white); color: var(--ink);
+  font: 400 18px/1.55 var(--sans); overflow-x: clip; }
+img { display: block; max-width: 100%; height: auto; border: 1px solid var(--line); }
+a { color: inherit; text-underline-offset: .2em; }
+a:hover { background: var(--ink); color: var(--white); }
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; }
+.skip { position: absolute; left: -999px; } .skip:focus { left: 16px; top: 8px; background: var(--white); padding: 8px; z-index: 9; }
+p { margin: 0 0 1em; max-width: 36em; }
+
+.bar { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; padding: 18px 0; }
+.bar i { font: italic 22px/1 var(--serif); }
+section { padding: clamp(56px, 8vw, 120px) 0 0; }
+.opening { padding-top: 12px; }
+h1, h2 { font-weight: 400; letter-spacing: -.035em; margin: 0; text-wrap: balance; }
+h1 { font-size: clamp(44px, 9.2vw, 136px); line-height: .92; margin-bottom: clamp(24px, 3vw, 44px); }
+h1 span, h1 i { display: block; }
+h1 i, h2 i { font-family: var(--serif); font-size: 1.1em; letter-spacing: -.025em; }
+h2 { font-size: clamp(38px, 5.4vw, 76px); line-height: 1; margin-bottom: clamp(24px, 3vw, 44px); }
+h3 { font: italic 40px/1 var(--serif); margin: 0 0 12px; }
+.split { display: grid; grid-template-columns: 1fr 1fr; gap: 0 40px; }
+.split > div, .split > ul { padding-top: .6rem; }
+.wide { font-size: clamp(20px, 2vw, 26px); line-height: 1.4; max-width: 38em; }
+
+/* The three tickets. Rows are shared, so items line up across all of them. */
+.panel { background: var(--panel); padding: clamp(18px, 4vw, 56px); overflow: clip; }
+.sheets { display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: repeat(5, auto); gap: 0 clamp(10px, 1.4vw, 20px); }
+.sheet { display: grid; grid-row: 1 / -1; grid-template-rows: subgrid; border-radius: 18px; padding: 24px 24px 0; font: 500 clamp(14px, 1.35vw, 18px)/1.4 var(--mono); }
+.invoice { background: var(--white); } .order { background: var(--yellow); } .delivery { background: var(--pink); }
+.sheet h2 { font: italic clamp(40px, 5vw, 72px)/1 var(--serif); letter-spacing: -.02em; margin: 0; }
+.number { font: 400 16px/1.4 var(--sans); margin: 4px 0 28px; }
+.line { padding: 10px 0; } .line b { display: block; font: 400 15px/1.4 var(--sans); }
+.problem { display: inline-block; background: var(--white); border: 3px solid var(--red); padding: 8px 14px; margin-left: -8px; }
+.problem strong { display: block; font-size: 13px; font-weight: 600; text-transform: uppercase; color: var(--red); }
+.stub { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 12px; margin: 20px -24px 0; padding: 20px 24px 24px;
+  border-top: 4px dashed var(--panel); text-transform: uppercase; }
+.barcode { flex: 1 0 100%; height: 52px; margin-top: 10px; background: repeating-linear-gradient(90deg,
+  var(--ink) 0 2px, transparent 2px 5px, var(--ink) 5px 9px, transparent 9px 11px, var(--ink) 11px 12px, transparent 12px 16px,
+  var(--ink) 16px 19px, transparent 19px 21px, var(--ink) 21px 26px, transparent 26px 29px, var(--ink) 29px 30px, transparent 30px 33px); }
+
+.lede { font-size: clamp(24px, 3vw, 40px); line-height: 1.18; letter-spacing: -.02em; max-width: 26em; margin: clamp(28px, 4vw, 56px) 0 24px; }
+.links { display: flex; flex-wrap: wrap; gap: 12px; list-style: none; margin: 0; padding: 0; font: 500 15px/1 var(--mono); text-transform: uppercase; }
+.links li { border: 1px solid var(--ink); padding: 14px 16px; }
+
+.rules { list-style: none; margin: 0 0 40px; padding: 0; }
+.rules li { display: grid; grid-template-columns: 1fr 1fr; gap: 0 40px; align-items: baseline; border-top: 1px solid var(--line); padding: 20px 0; }
+.rules b { font: italic clamp(36px, 5vw, 68px)/1 var(--serif); letter-spacing: -.02em; }
+
+.steps { list-style: none; counter-reset: step; margin: 0; padding: 0; }
+.steps li { counter-increment: step; display: grid; grid-template-columns: 3.2rem minmax(0, 1fr) minmax(0, 2fr); gap: 16px 24px; align-items: start; border-top: 1px solid var(--line); padding: 28px 0; }
+.steps li::before { content: counter(step, decimal-leading-zero) "."; font: 500 16px/40px var(--mono); }
+.steps p { margin: 0; }
+
+.versions { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; }
+figure { margin: 0; } figcaption { padding-top: 14px; max-width: 32em; } figcaption b, .limits b { font-weight: 500; }
+.failure { display: grid; grid-template-columns: 3fr 2fr; gap: 40px; align-items: start; }
+
+.receipt { overflow-x: auto; background: var(--panel); padding: clamp(14px, 2.4vw, 32px); margin-top: 28px; }
+table { width: 100%; min-width: 900px; border-collapse: collapse; background: var(--white); font: 500 15px/1.4 var(--mono); }
+th, td { text-align: left; vertical-align: top; padding: 18px 16px; font-weight: 500; border-top: 3px dashed var(--panel); }
+thead th { border: 0; font-size: 14px; } tbody th { font: italic 30px/1 var(--serif); }
+tbody th small { display: block; font: 400 15px/1.35 var(--sans); margin-top: 8px; }
+tbody tr:last-child { background: var(--yellow); }
+.facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 40px; margin: 28px 0 0; }
+.facts dd { margin: 6px 0 0; font: 500 16px/1.4 var(--mono); }
+.facts div { border-top: 1px solid var(--line); padding-top: 14px; }
+.limits { margin: 0; padding-left: 1.1em; } .limits li { margin-bottom: .7em; max-width: 36em; }
+footer { margin-top: clamp(64px, 9vw, 130px); padding-bottom: 40px; font-size: 16px; }
+footer .barcode { height: 80px; margin-bottom: 24px; } footer p { margin-bottom: .4em; max-width: none; }
+
+@media (max-width: 760px) {
+  body { font-size: 17px; }
+  .split, .versions, .failure, .facts, .rules li { grid-template-columns: 1fr; gap: 16px; }
+  .sheets { display: block; } .sheet { display: block; margin-bottom: 14px; font-size: 17px; } .sheet:last-child { margin: 0; }
+  .number { margin-bottom: 14px; }
+  .steps li { grid-template-columns: 2.6rem minmax(0, 1fr); } .steps img { grid-column: 1 / -1; }
+}
+
+/* Movement. The page is complete without it, so "reduce motion" simply skips this. */
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes rise { from { opacity: 0; transform: translateY(40px); } }
+  @keyframes from-left { from { opacity: 0; transform: translate(-90px, 50px) rotate(-5deg); } }
+  @keyframes from-below { from { opacity: 0; transform: translateY(130px); } }
+  @keyframes from-right { from { opacity: 0; transform: translate(90px, 50px) rotate(5deg); } }
+  @keyframes land { 0% { opacity: 0; transform: scale(1.4); } 70% { opacity: 1; transform: scale(.97); } }
+  @keyframes print { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
+  @keyframes feed { from { clip-path: inset(0 0 100% 0); } to { clip-path: inset(0); } }
+  h1 span { animation: rise .8s var(--ease) both; } h1 i { animation: rise .8s .12s var(--ease) both; }
+  .sheet.invoice { animation: from-left .9s .3s var(--ease) both; }
+  .sheet.order { animation: from-below .9s .4s var(--ease) both; }
+  .sheet.delivery { animation: from-right .9s .5s var(--ease) both; }
+  .problem { animation: land .4s 1.3s ease-out both; }
+  .sheet .barcode { animation: print .8s 1s ease-out both; }
+  a { transition: background .2s, color .2s; }
+  .rules b, .steps h3 { transition: transform .35s var(--ease); }
+  .rules li:hover b, .steps li:hover h3 { transform: translateX(12px); }
+
+  @supports (animation-timeline: view()) {
+    section:not(.opening) > h2, .rules li, .steps li, figure, .failure > *, .split > div, .split > ul, .wide {
+      animation: rise linear both; animation-timeline: view(); animation-range: entry 0% entry 80%; }
+    .receipt table { animation: feed linear both; animation-timeline: view(block); animation-range: entry 0% entry 100%; }
+    footer .barcode { animation: print linear both; animation-timeline: view(); animation-range: entry 0% entry 100%; }
+  }
+}
+@media print { *, *::before { animation: none !important; } }
