@@ -59,3 +59,9 @@ def test_page_is_short_and_every_picture_exists_and_is_described():
     assert len(Images.found) == 7
     for image in Images.found:
         assert (config.ROOT / "case-study" / image["src"]).exists() and len(image["alt"]) > 20
+
+
+def test_a_tie_with_ai_only_is_said_plainly():
+    assert "tied" not in build_page.build({}) and "tied" not in build_page.build(RESULTS)
+    methods = {**RESULTS["sealed"]["methods"], "ai_only": method(1, None)}
+    assert "tied" in build_page.build({"sealed": {**RESULTS["sealed"], "methods": methods}})

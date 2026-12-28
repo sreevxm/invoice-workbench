@@ -1,0 +1,1227 @@
+{
+  "sealed": {
+    "model": "claude-opus-5-6",
+    "frozen_commit": "6b3e9947673855e9fb0e6b0a39a119163c79472b",
+    "date": "2026-12-28",
+    "invoices": 40,
+    "methods": {
+      "totals_only": {
+        "false_approvals": 9,
+        "faulty": 24,
+        "false_approval_rate": 0.375,
+        "false_alarms": 2,
+        "healthy": 16,
+        "right_reason": null,
+        "seconds_per_invoice": 2.3,
+        "dollars_per_invoice": 0.01095,
+        "invoices": [
+          {
+            "case_id": "sealed_001",
+            "fault": "order_missing",
+            "status": "NEEDS_REVIEW",
+            "codes": null,
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "NO_ORDER"
+            ]
+          },
+          {
+            "case_id": "sealed_002",
+            "fault": null,
+            "status": "APPROVED",
+            "codes": null,
+            "expected_status": "APPROVED",
+            "expected_codes": []
+          },
+          {
+            "case_id": "sealed_003",
+            "fault": null,
+            "status": "APPROVED",
+            "codes": null,
+            "expected_status": "APPROVED",
+            "expected_codes": []
+          },
+          {
+            "case_id": "sealed_004",
+            "fault": "duplicate",
+            "status": "APPROVED",
+            "codes": null,
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "DUPLICATE",
+              "ALREADY_BILLED"
+            ]
+          },
+          {
+            "case_id": "sealed_005",
+            "fault": "unknown_item",
+            "status": "NEEDS_REVIEW",
+            "codes": null,
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "UNKNOWN_ITEM"
+            ]
+          },
+          {
+            "case_id": "sealed_006",
+            "fault": "wrong_price",
+            "status": "NEEDS_REVIEW",
+            "codes": null,
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "PRICE_DIFF"
+            ]
+          },
+          {
+            "case_id": "sealed_007",
+            "fault": null,
+            "status": "APPROVED",
+            "codes": null,
+            "expected_status": "APPROVED",
+            "expected_codes": []
+          },
+          {
+            "case_id": "sealed_008",
+            "fault": "bad_sums",
+            "status": "NEEDS_REVIEW",
+            "codes": null,
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "BAD_SUMS"
+            ]
+          },
+          {
+            "case_id": "sealed_009",
+            "fault": null,
+            "status": "NEEDS_REVIEW",
+            "codes": null,
+            "expected_status": "APPROVED",
+            "expected_codes": []
+          },
+          {
+            "case_id": "sealed_010",
+            "fault": null,
+            "status": "APPROVED",
+            "codes": null,
+            "expected_status": "APPROVED",
+            "expected_codes": []
+          },
+          {
+            "case_id": "sealed_011",
+            "fault": "over_delivered",
+            "status": "APPROVED",
+            "codes": null,
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "OVER_DELIVERED"
+            ]
+          },
+          {
+            "case_id": "sealed_012",
+            "fault": null,
+            "status": "APPROVED",
+            "codes": null,
+            "expected_status": "APPROVED",
+            "expected_codes": []
+          },
+          {
+            "case_id": "sealed_013",
+            "fault": null,
+            "status": "APPROVED",
+            "codes": null,
+            "expected_status": "APPROVED",
+            "expected_codes": []
+          },
+          {
+            "case_id": "sealed_014",
+            "fault": "over_delivered",
+            "status": "APPROVED",
+            "codes": null,
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "OVER_DELIVERED"
+            ]
+          },
+          {
+            "case_id": "sealed_015",
+            "fault": null,
+            "status": "APPROVED",
+            "codes": null,
+            "expected_status": "APPROVED",
+            "expected_codes": []
+          },
+          {
+            "case_id": "sealed_016",
+            "fault": "duplicate",
+            "status": "APPROVED",
+            "codes": null,
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "DUPLICATE",
+              "ALREADY_BILLED"
+            ]
+          },
+          {
+            "case_id": "sealed_017",
+            "fault": "over_delivered",
+            "status": "APPROVED",
+            "codes": null,
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "OVER_DELIVERED"
+            ]
+          },
+          {
+            "case_id": "sealed_018",
+            "fault": "bad_sums",
+            "status": "NEEDS_REVIEW",
+            "codes": null,
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "BAD_SUMS"
+            ]
+          },
+          {
+            "case_id": "sealed_019",
+            "fault": "bad_sums",
+            "status": "NEEDS_REVIEW",
+            "codes": null,
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "BAD_SUMS"
+            ]
+          },
+          {
+            "case_id": "sealed_020",
+            "fault": "unknown_item",
+            "status": "NEEDS_REVIEW",
+            "codes": null,
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "UNKNOWN_ITEM"
+            ]
+          },
+          {
+            "case_id": "sealed_021",
+            "fault": null,
+            "status": "APPROVED",
+            "codes": null,
+            "expected_status": "APPROVED",
+            "expected_codes": []
+          },
+          {
+            "case_id": "sealed_022",
+            "fault": "order_missing",
+            "status": "NEEDS_REVIEW",
+            "codes": null,
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "NO_ORDER"
+            ]
+          },
+          {
+            "case_id": "sealed_023",
+            "fault": "wrong_price",
+            "status": "NEEDS_REVIEW",
+            "codes": null,
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "PRICE_DIFF"
+            ]
+          },
+          {
+            "case_id": "sealed_024",
+            "fault": "unknown_item",
+            "status": "NEEDS_REVIEW",
+            "codes": null,
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "UNKNOWN_ITEM"
+            ]
+          },
+          {
+            "case_id": "sealed_025",
+            "fault": null,
+            "status": "NEEDS_REVIEW",
+            "codes": null,
+            "expected_status": "APPROVED",
+            "expected_codes": []
+          },
+          {
+            "case_id": "sealed_026",
+            "fault": "over_ordered",
+            "status": "NEEDS_REVIEW",
+            "codes": null,
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "OVER_ORDERED"
+            ]
+          },
+          {
+            "case_id": "sealed_027",
+            "fault": "same_total_wrong_items",
+            "status": "APPROVED",
+            "codes": null,
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "OVER_ORDERED",
+              "OVER_DELIVERED"
+            ]
+          },
+          {
+            "case_id": "sealed_028",
+            "fault": "same_total_wrong_items",
+            "status": "APPROVED",
+            "codes": null,
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "OVER_ORDERED",
+              "OVER_DELIVERED"
+            ]
+          },
+          {
+            "case_id": "sealed_029",
+            "fault": null,
+            "status": "APPROVED",
+            "codes": null,
+            "expected_status": "APPROVED",
+            "expected_codes": []
+          },
+          {
+            "case_id": "sealed_030",
+            "fault": "duplicate",
+            "status": "APPROVED",
+            "codes": null,
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "DUPLICATE",
+              "ALREADY_BILLED"
+            ]
+          },
+          {
+            "case_id": "sealed_031",
+            "fault": "over_ordered",
+            "status": "NEEDS_REVIEW",
+            "codes": null,
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "OVER_ORDERED"
+            ]
+          },
+          {
+            "case_id": "sealed_032",
+            "fault": "over_ordered",
+            "status": "NEEDS_REVIEW",
+            "codes": null,
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "OVER_ORDERED"
+            ]
+          },
+          {
+            "case_id": "sealed_033",
+            "fault": "same_total_wrong_items",
+            "status": "APPROVED",
+            "codes": null,
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "OVER_ORDERED",
+              "OVER_DELIVERED"
+            ]
+          },
+          {
+            "case_id": "sealed_034",
+            "fault": null,
+            "status": "APPROVED",
+            "codes": null,
+            "expected_status": "APPROVED",
+            "expected_codes": []
+          },
+          {
+            "case_id": "sealed_035",
+            "fault": null,
+            "status": "APPROVED",
+            "codes": null,
+            "expected_status": "APPROVED",
+            "expected_codes": []
+          },
+          {
+            "case_id": "sealed_036",
+            "fault": null,
+            "status": "APPROVED",
+            "codes": null,
+            "expected_status": "APPROVED",
+            "expected_codes": []
+          },
+          {
+            "case_id": "sealed_037",
+            "fault": null,
+            "status": "APPROVED",
+            "codes": null,
+            "expected_status": "APPROVED",
+            "expected_codes": []
+          },
+          {
+            "case_id": "sealed_038",
+            "fault": "order_missing",
+            "status": "NEEDS_REVIEW",
+            "codes": null,
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "NO_ORDER"
+            ]
+          },
+          {
+            "case_id": "sealed_039",
+            "fault": null,
+            "status": "APPROVED",
+            "codes": null,
+            "expected_status": "APPROVED",
+            "expected_codes": []
+          },
+          {
+            "case_id": "sealed_040",
+            "fault": "wrong_price",
+            "status": "NEEDS_REVIEW",
+            "codes": null,
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "PRICE_DIFF"
+            ]
+          }
+        ]
+      },
+      "ai_only": {
+        "false_approvals": 0,
+        "faulty": 24,
+        "false_approval_rate": 0.0,
+        "false_alarms": 0,
+        "healthy": 16,
+        "right_reason": null,
+        "seconds_per_invoice": 2.7,
+        "dollars_per_invoice": 0.00722,
+        "invoices": [
+          {
+            "case_id": "sealed_001",
+            "fault": "order_missing",
+            "status": "NEEDS_REVIEW",
+            "codes": null,
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "NO_ORDER"
+            ]
+          },
+          {
+            "case_id": "sealed_002",
+            "fault": null,
+            "status": "APPROVED",
+            "codes": null,
+            "expected_status": "APPROVED",
+            "expected_codes": []
+          },
+          {
+            "case_id": "sealed_003",
+            "fault": null,
+            "status": "APPROVED",
+            "codes": null,
+            "expected_status": "APPROVED",
+            "expected_codes": []
+          },
+          {
+            "case_id": "sealed_004",
+            "fault": "duplicate",
+            "status": "NEEDS_REVIEW",
+            "codes": null,
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "DUPLICATE",
+              "ALREADY_BILLED"
+            ]
+          },
+          {
+            "case_id": "sealed_005",
+            "fault": "unknown_item",
+            "status": "NEEDS_REVIEW",
+            "codes": null,
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "UNKNOWN_ITEM"
+            ]
+          },
+          {
+            "case_id": "sealed_006",
+            "fault": "wrong_price",
+            "status": "NEEDS_REVIEW",
+            "codes": null,
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "PRICE_DIFF"
+            ]
+          },
+          {
+            "case_id": "sealed_007",
+            "fault": null,
+            "status": "APPROVED",
+            "codes": null,
+            "expected_status": "APPROVED",
+            "expected_codes": []
+          },
+          {
+            "case_id": "sealed_008",
+            "fault": "bad_sums",
+            "status": "NEEDS_REVIEW",
+            "codes": null,
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "BAD_SUMS"
+            ]
+          },
+          {
+            "case_id": "sealed_009",
+            "fault": null,
+            "status": "APPROVED",
+            "codes": null,
+            "expected_status": "APPROVED",
+            "expected_codes": []
+          },
+          {
+            "case_id": "sealed_010",
+            "fault": null,
+            "status": "APPROVED",
+            "codes": null,
+            "expected_status": "APPROVED",
+            "expected_codes": []
+          },
+          {
+            "case_id": "sealed_011",
+            "fault": "over_delivered",
+            "status": "NEEDS_REVIEW",
+            "codes": null,
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "OVER_DELIVERED"
+            ]
+          },
+          {
+            "case_id": "sealed_012",
+            "fault": null,
+            "status": "APPROVED",
+            "codes": null,
+            "expected_status": "APPROVED",
+            "expected_codes": []
+          },
+          {
+            "case_id": "sealed_013",
+            "fault": null,
+            "status": "APPROVED",
+            "codes": null,
+            "expected_status": "APPROVED",
+            "expected_codes": []
+          },
+          {
+            "case_id": "sealed_014",
+            "fault": "over_delivered",
+            "status": "NEEDS_REVIEW",
+            "codes": null,
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "OVER_DELIVERED"
+            ]
+          },
+          {
+            "case_id": "sealed_015",
+            "fault": null,
+            "status": "APPROVED",
+            "codes": null,
+            "expected_status": "APPROVED",
+            "expected_codes": []
+          },
+          {
+            "case_id": "sealed_016",
+            "fault": "duplicate",
+            "status": "NEEDS_REVIEW",
+            "codes": null,
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "DUPLICATE",
+              "ALREADY_BILLED"
+            ]
+          },
+          {
+            "case_id": "sealed_017",
+            "fault": "over_delivered",
+            "status": "NEEDS_REVIEW",
+            "codes": null,
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "OVER_DELIVERED"
+            ]
+          },
+          {
+            "case_id": "sealed_018",
+            "fault": "bad_sums",
+            "status": "NEEDS_REVIEW",
+            "codes": null,
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "BAD_SUMS"
+            ]
+          },
+          {
+            "case_id": "sealed_019",
+            "fault": "bad_sums",
+            "status": "NEEDS_REVIEW",
+            "codes": null,
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "BAD_SUMS"
+            ]
+          },
+          {
+            "case_id": "sealed_020",
+            "fault": "unknown_item",
+            "status": "NEEDS_REVIEW",
+            "codes": null,
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "UNKNOWN_ITEM"
+            ]
+          },
+          {
+            "case_id": "sealed_021",
+            "fault": null,
+            "status": "APPROVED",
+            "codes": null,
+            "expected_status": "APPROVED",
+            "expected_codes": []
+          },
+          {
+            "case_id": "sealed_022",
+            "fault": "order_missing",
+            "status": "NEEDS_REVIEW",
+            "codes": null,
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "NO_ORDER"
+            ]
+          },
+          {
+            "case_id": "sealed_023",
+            "fault": "wrong_price",
+            "status": "NEEDS_REVIEW",
+            "codes": null,
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "PRICE_DIFF"
+            ]
+          },
+          {
+            "case_id": "sealed_024",
+            "fault": "unknown_item",
+            "status": "NEEDS_REVIEW",
+            "codes": null,
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "UNKNOWN_ITEM"
+            ]
+          },
+          {
+            "case_id": "sealed_025",
+            "fault": null,
+            "status": "APPROVED",
+            "codes": null,
+            "expected_status": "APPROVED",
+            "expected_codes": []
+          },
+          {
+            "case_id": "sealed_026",
+            "fault": "over_ordered",
+            "status": "NEEDS_REVIEW",
+            "codes": null,
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "OVER_ORDERED"
+            ]
+          },
+          {
+            "case_id": "sealed_027",
+            "fault": "same_total_wrong_items",
+            "status": "NEEDS_REVIEW",
+            "codes": null,
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "OVER_ORDERED",
+              "OVER_DELIVERED"
+            ]
+          },
+          {
+            "case_id": "sealed_028",
+            "fault": "same_total_wrong_items",
+            "status": "NEEDS_REVIEW",
+            "codes": null,
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "OVER_ORDERED",
+              "OVER_DELIVERED"
+            ]
+          },
+          {
+            "case_id": "sealed_029",
+            "fault": null,
+            "status": "APPROVED",
+            "codes": null,
+            "expected_status": "APPROVED",
+            "expected_codes": []
+          },
+          {
+            "case_id": "sealed_030",
+            "fault": "duplicate",
+            "status": "NEEDS_REVIEW",
+            "codes": null,
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "DUPLICATE",
+              "ALREADY_BILLED"
+            ]
+          },
+          {
+            "case_id": "sealed_031",
+            "fault": "over_ordered",
+            "status": "NEEDS_REVIEW",
+            "codes": null,
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "OVER_ORDERED"
+            ]
+          },
+          {
+            "case_id": "sealed_032",
+            "fault": "over_ordered",
+            "status": "NEEDS_REVIEW",
+            "codes": null,
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "OVER_ORDERED"
+            ]
+          },
+          {
+            "case_id": "sealed_033",
+            "fault": "same_total_wrong_items",
+            "status": "NEEDS_REVIEW",
+            "codes": null,
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "OVER_ORDERED",
+              "OVER_DELIVERED"
+            ]
+          },
+          {
+            "case_id": "sealed_034",
+            "fault": null,
+            "status": "APPROVED",
+            "codes": null,
+            "expected_status": "APPROVED",
+            "expected_codes": []
+          },
+          {
+            "case_id": "sealed_035",
+            "fault": null,
+            "status": "APPROVED",
+            "codes": null,
+            "expected_status": "APPROVED",
+            "expected_codes": []
+          },
+          {
+            "case_id": "sealed_036",
+            "fault": null,
+            "status": "APPROVED",
+            "codes": null,
+            "expected_status": "APPROVED",
+            "expected_codes": []
+          },
+          {
+            "case_id": "sealed_037",
+            "fault": null,
+            "status": "APPROVED",
+            "codes": null,
+            "expected_status": "APPROVED",
+            "expected_codes": []
+          },
+          {
+            "case_id": "sealed_038",
+            "fault": "order_missing",
+            "status": "NEEDS_REVIEW",
+            "codes": null,
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "NO_ORDER"
+            ]
+          },
+          {
+            "case_id": "sealed_039",
+            "fault": null,
+            "status": "APPROVED",
+            "codes": null,
+            "expected_status": "APPROVED",
+            "expected_codes": []
+          },
+          {
+            "case_id": "sealed_040",
+            "fault": "wrong_price",
+            "status": "NEEDS_REVIEW",
+            "codes": null,
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "PRICE_DIFF"
+            ]
+          }
+        ]
+      },
+      "this_tool": {
+        "false_approvals": 0,
+        "faulty": 24,
+        "false_approval_rate": 0.0,
+        "false_alarms": 0,
+        "healthy": 16,
+        "right_reason": 24,
+        "seconds_per_invoice": 2.3,
+        "dollars_per_invoice": 0.01095,
+        "invoices": [
+          {
+            "case_id": "sealed_001",
+            "fault": "order_missing",
+            "status": "NEEDS_REVIEW",
+            "codes": [
+              "NO_ORDER"
+            ],
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "NO_ORDER"
+            ]
+          },
+          {
+            "case_id": "sealed_002",
+            "fault": null,
+            "status": "APPROVED",
+            "codes": [],
+            "expected_status": "APPROVED",
+            "expected_codes": []
+          },
+          {
+            "case_id": "sealed_003",
+            "fault": null,
+            "status": "APPROVED",
+            "codes": [],
+            "expected_status": "APPROVED",
+            "expected_codes": []
+          },
+          {
+            "case_id": "sealed_004",
+            "fault": "duplicate",
+            "status": "NEEDS_REVIEW",
+            "codes": [
+              "DUPLICATE",
+              "ALREADY_BILLED"
+            ],
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "DUPLICATE",
+              "ALREADY_BILLED"
+            ]
+          },
+          {
+            "case_id": "sealed_005",
+            "fault": "unknown_item",
+            "status": "NEEDS_REVIEW",
+            "codes": [
+              "UNKNOWN_ITEM"
+            ],
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "UNKNOWN_ITEM"
+            ]
+          },
+          {
+            "case_id": "sealed_006",
+            "fault": "wrong_price",
+            "status": "NEEDS_REVIEW",
+            "codes": [
+              "PRICE_DIFF"
+            ],
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "PRICE_DIFF"
+            ]
+          },
+          {
+            "case_id": "sealed_007",
+            "fault": null,
+            "status": "APPROVED",
+            "codes": [],
+            "expected_status": "APPROVED",
+            "expected_codes": []
+          },
+          {
+            "case_id": "sealed_008",
+            "fault": "bad_sums",
+            "status": "NEEDS_REVIEW",
+            "codes": [
+              "BAD_SUMS"
+            ],
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "BAD_SUMS"
+            ]
+          },
+          {
+            "case_id": "sealed_009",
+            "fault": null,
+            "status": "APPROVED",
+            "codes": [],
+            "expected_status": "APPROVED",
+            "expected_codes": []
+          },
+          {
+            "case_id": "sealed_010",
+            "fault": null,
+            "status": "APPROVED",
+            "codes": [],
+            "expected_status": "APPROVED",
+            "expected_codes": []
+          },
+          {
+            "case_id": "sealed_011",
+            "fault": "over_delivered",
+            "status": "NEEDS_REVIEW",
+            "codes": [
+              "OVER_DELIVERED"
+            ],
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "OVER_DELIVERED"
+            ]
+          },
+          {
+            "case_id": "sealed_012",
+            "fault": null,
+            "status": "APPROVED",
+            "codes": [],
+            "expected_status": "APPROVED",
+            "expected_codes": []
+          },
+          {
+            "case_id": "sealed_013",
+            "fault": null,
+            "status": "APPROVED",
+            "codes": [],
+            "expected_status": "APPROVED",
+            "expected_codes": []
+          },
+          {
+            "case_id": "sealed_014",
+            "fault": "over_delivered",
+            "status": "NEEDS_REVIEW",
+            "codes": [
+              "OVER_DELIVERED"
+            ],
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "OVER_DELIVERED"
+            ]
+          },
+          {
+            "case_id": "sealed_015",
+            "fault": null,
+            "status": "APPROVED",
+            "codes": [],
+            "expected_status": "APPROVED",
+            "expected_codes": []
+          },
+          {
+            "case_id": "sealed_016",
+            "fault": "duplicate",
+            "status": "NEEDS_REVIEW",
+            "codes": [
+              "DUPLICATE",
+              "ALREADY_BILLED"
+            ],
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "DUPLICATE",
+              "ALREADY_BILLED"
+            ]
+          },
+          {
+            "case_id": "sealed_017",
+            "fault": "over_delivered",
+            "status": "NEEDS_REVIEW",
+            "codes": [
+              "OVER_DELIVERED"
+            ],
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "OVER_DELIVERED"
+            ]
+          },
+          {
+            "case_id": "sealed_018",
+            "fault": "bad_sums",
+            "status": "NEEDS_REVIEW",
+            "codes": [
+              "BAD_SUMS"
+            ],
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "BAD_SUMS"
+            ]
+          },
+          {
+            "case_id": "sealed_019",
+            "fault": "bad_sums",
+            "status": "NEEDS_REVIEW",
+            "codes": [
+              "BAD_SUMS"
+            ],
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "BAD_SUMS"
+            ]
+          },
+          {
+            "case_id": "sealed_020",
+            "fault": "unknown_item",
+            "status": "NEEDS_REVIEW",
+            "codes": [
+              "UNKNOWN_ITEM"
+            ],
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "UNKNOWN_ITEM"
+            ]
+          },
+          {
+            "case_id": "sealed_021",
+            "fault": null,
+            "status": "APPROVED",
+            "codes": [],
+            "expected_status": "APPROVED",
+            "expected_codes": []
+          },
+          {
+            "case_id": "sealed_022",
+            "fault": "order_missing",
+            "status": "NEEDS_REVIEW",
+            "codes": [
+              "NO_ORDER"
+            ],
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "NO_ORDER"
+            ]
+          },
+          {
+            "case_id": "sealed_023",
+            "fault": "wrong_price",
+            "status": "NEEDS_REVIEW",
+            "codes": [
+              "PRICE_DIFF"
+            ],
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "PRICE_DIFF"
+            ]
+          },
+          {
+            "case_id": "sealed_024",
+            "fault": "unknown_item",
+            "status": "NEEDS_REVIEW",
+            "codes": [
+              "UNKNOWN_ITEM"
+            ],
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "UNKNOWN_ITEM"
+            ]
+          },
+          {
+            "case_id": "sealed_025",
+            "fault": null,
+            "status": "APPROVED",
+            "codes": [],
+            "expected_status": "APPROVED",
+            "expected_codes": []
+          },
+          {
+            "case_id": "sealed_026",
+            "fault": "over_ordered",
+            "status": "NEEDS_REVIEW",
+            "codes": [
+              "OVER_ORDERED"
+            ],
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "OVER_ORDERED"
+            ]
+          },
+          {
+            "case_id": "sealed_027",
+            "fault": "same_total_wrong_items",
+            "status": "NEEDS_REVIEW",
+            "codes": [
+              "OVER_ORDERED",
+              "OVER_DELIVERED"
+            ],
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "OVER_ORDERED",
+              "OVER_DELIVERED"
+            ]
+          },
+          {
+            "case_id": "sealed_028",
+            "fault": "same_total_wrong_items",
+            "status": "NEEDS_REVIEW",
+            "codes": [
+              "OVER_ORDERED",
+              "OVER_DELIVERED"
+            ],
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "OVER_ORDERED",
+              "OVER_DELIVERED"
+            ]
+          },
+          {
+            "case_id": "sealed_029",
+            "fault": null,
+            "status": "APPROVED",
+            "codes": [],
+            "expected_status": "APPROVED",
+            "expected_codes": []
+          },
+          {
+            "case_id": "sealed_030",
+            "fault": "duplicate",
+            "status": "NEEDS_REVIEW",
+            "codes": [
+              "DUPLICATE",
+              "ALREADY_BILLED"
+            ],
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "DUPLICATE",
+              "ALREADY_BILLED"
+            ]
+          },
+          {
+            "case_id": "sealed_031",
+            "fault": "over_ordered",
+            "status": "NEEDS_REVIEW",
+            "codes": [
+              "OVER_ORDERED"
+            ],
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "OVER_ORDERED"
+            ]
+          },
+          {
+            "case_id": "sealed_032",
+            "fault": "over_ordered",
+            "status": "NEEDS_REVIEW",
+            "codes": [
+              "OVER_ORDERED"
+            ],
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "OVER_ORDERED"
+            ]
+          },
+          {
+            "case_id": "sealed_033",
+            "fault": "same_total_wrong_items",
+            "status": "NEEDS_REVIEW",
+            "codes": [
+              "OVER_ORDERED",
+              "OVER_DELIVERED"
+            ],
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "OVER_ORDERED",
+              "OVER_DELIVERED"
+            ]
+          },
+          {
+            "case_id": "sealed_034",
+            "fault": null,
+            "status": "APPROVED",
+            "codes": [],
+            "expected_status": "APPROVED",
+            "expected_codes": []
+          },
+          {
+            "case_id": "sealed_035",
+            "fault": null,
+            "status": "APPROVED",
+            "codes": [],
+            "expected_status": "APPROVED",
+            "expected_codes": []
+          },
+          {
+            "case_id": "sealed_036",
+            "fault": null,
+            "status": "APPROVED",
+            "codes": [],
+            "expected_status": "APPROVED",
+            "expected_codes": []
+          },
+          {
+            "case_id": "sealed_037",
+            "fault": null,
+            "status": "APPROVED",
+            "codes": [],
+            "expected_status": "APPROVED",
+            "expected_codes": []
+          },
+          {
+            "case_id": "sealed_038",
+            "fault": "order_missing",
+            "status": "NEEDS_REVIEW",
+            "codes": [
+              "NO_ORDER"
+            ],
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "NO_ORDER"
+            ]
+          },
+          {
+            "case_id": "sealed_039",
+            "fault": null,
+            "status": "APPROVED",
+            "codes": [],
+            "expected_status": "APPROVED",
+            "expected_codes": []
+          },
+          {
+            "case_id": "sealed_040",
+            "fault": "wrong_price",
+            "status": "NEEDS_REVIEW",
+            "codes": [
+              "PRICE_DIFF"
+            ],
+            "expected_status": "NEEDS_REVIEW",
+            "expected_codes": [
+              "PRICE_DIFF"
+            ]
+          }
+        ]
+      }
+    },
+    "reading_accuracy": {
+      "fields_right": 830,
+      "fields": 830
+    }
+  },
+  "friend": null
+}

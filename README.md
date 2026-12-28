@@ -7,7 +7,21 @@ problem highlighted.
 **AI reads. Code decides. A person handles doubt.**
 
 **Status:** Phase 4 of 4 (testing and case study). The AI reader
-works on the 42 practice PDFs. Sealed test results: Not measured yet.
+works on the 42 practice PDFs. The sealed test has run once.
+
+## Results
+
+Sealed test: 40 made-up invoices, run once after the rules were frozen. The numbers
+come from `evals/results.json`.
+
+| Method | Faulty invoices approved | Healthy invoices stopped |
+|---|---|---|
+| Totals only | 9 of 24 | 2 of 16 |
+| AI only | 0 of 24 | 0 of 16 |
+| This tool | 0 of 24 | 0 of 16 |
+
+The AI read 830 of 830 fields correctly. This tool and AI only tied. The invoices are clean
+and come from the same plan as the rules, so high scores are partly expected.
 
 ## Set up
 

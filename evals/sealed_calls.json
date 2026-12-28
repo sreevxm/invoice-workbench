@@ -1,0 +1,1951 @@
+{
+  "fingerprint": "262cf6bae1bd1d57650628e15788765c29b71bd4e9337f480b14bd6f87e2972e",
+  "calls": {
+    "read/sealed_001": {
+      "reply": {
+        "supplier": "Harbour Paper Co",
+        "invoice_no": "INV-7001",
+        "order_no": "PO-5001",
+        "lines": [
+          {
+            "sku": "PAP-A4",
+            "description": "A4 paper, box",
+            "qty": "8",
+            "unit_price": "\u00a384.07",
+            "line_total": "\u00a3672.56"
+          },
+          {
+            "sku": "CHR-01",
+            "description": "Desk chair",
+            "qty": "10",
+            "unit_price": "\u00a368.03",
+            "line_total": "\u00a3680.30"
+          }
+        ],
+        "net": "\u00a31,352.86",
+        "vat": "\u00a3270.57",
+        "total": "\u00a31,623.43"
+      },
+      "problem": null,
+      "seconds": 2.0,
+      "tokens_in": 1557,
+      "tokens_out": 180,
+      "dollars": 0.00983
+    },
+    "ai_only/sealed_001": {
+      "reply": {
+        "reason": "No order was found for PO-5001, so the supplier, items, prices and quantities cannot be checked. No delivery record was found either, so there is no evidence the 8 boxes of A4 paper and 10 desk chairs were received. The invoice's own line totals, VAT and final total add up, and no earlier invoices were found, but the order and delivery requirements are not met.",
+        "decision": "REVIEW"
+      },
+      "problem": null,
+      "seconds": 2.2,
+      "tokens_in": 826,
+      "tokens_out": 138,
+      "dollars": 0.00606
+    },
+    "read/sealed_002": {
+      "reply": {
+        "supplier": "Harbour Paper Co",
+        "invoice_no": "INV-7002",
+        "order_no": "PO-5002",
+        "lines": [
+          {
+            "sku": "CUP-12",
+            "description": "Paper cups, sleeve",
+            "qty": "11",
+            "unit_price": "\u00a360.93",
+            "line_total": "\u00a3670.23"
+          },
+          {
+            "sku": "TAP-48",
+            "description": "Packing tape, 48mm",
+            "qty": "10",
+            "unit_price": "\u00a348.33",
+            "line_total": "\u00a3483.30"
+          },
+          {
+            "sku": "PAP-A4",
+            "description": "A4 paper, box",
+            "qty": "4",
+            "unit_price": "\u00a326.27",
+            "line_total": "\u00a3105.08"
+          },
+          {
+            "sku": "CLN-5L",
+            "description": "Floor cleaner, 5 litre",
+            "qty": "10",
+            "unit_price": "\u00a338.55",
+            "line_total": "\u00a3385.50"
+          }
+        ],
+        "net": "\u00a31,644.11",
+        "vat": "\u00a3328.82",
+        "total": "\u00a31,972.93"
+      },
+      "problem": null,
+      "seconds": 2.6,
+      "tokens_in": 1658,
+      "tokens_out": 297,
+      "dollars": 0.01257
+    },
+    "ai_only/sealed_002": {
+      "reply": {
+        "reason": "The supplier and PO-5002 match, and there are no earlier invoices for this order. All four items are on the order at the ordered prices, and the quantities billed (11, 10, 4, 10) equal those ordered and delivered. The line totals are correct and sum to \u00a31,644.11, VAT at 20% is \u00a3328.82, and the grand total of \u00a31,972.93 adds up.",
+        "decision": "APPROVE"
+      },
+      "problem": null,
+      "seconds": 3.2,
+      "tokens_in": 1092,
+      "tokens_out": 255,
+      "dollars": 0.00947
+    },
+    "read/sealed_003": {
+      "reply": {
+        "supplier": "Mossley Packaging",
+        "invoice_no": "INV-7003",
+        "order_no": "PO-5003",
+        "lines": [
+          {
+            "sku": "CHR-01",
+            "description": "Desk chair",
+            "qty": "11",
+            "unit_price": "25.52",
+            "line_total": "280.72"
+          },
+          {
+            "sku": "TAP-48",
+            "description": "Packing tape, 48mm",
+            "qty": "5",
+            "unit_price": "31.79",
+            "line_total": "158.95"
+          }
+        ],
+        "net": "439.67",
+        "vat": "87.93",
+        "total": "527.60"
+      },
+      "problem": null,
+      "seconds": 1.9,
+      "tokens_in": 1589,
+      "tokens_out": 170,
+      "dollars": 0.00976
+    },
+    "ai_only/sealed_003": {
+      "reply": {
+        "reason": "Supplier Mossley Packaging and PO-5003 match, and there are no earlier invoices. CHR-01 (11 at \u00a325.52 = \u00a3280.72) and TAP-48 (5 at \u00a331.79 = \u00a3158.95) match the ordered prices and the quantities ordered and delivered. Net \u00a3439.67, VAT at 20% \u00a387.93 and gross \u00a3527.60 all add up.",
+        "decision": "APPROVE"
+      },
+      "problem": null,
+      "seconds": 3.1,
+      "tokens_in": 931,
+      "tokens_out": 147,
+      "dollars": 0.00666
+    },
+    "read/sealed_004": {
+      "reply": {
+        "supplier": "Larkhill Catering",
+        "invoice_no": "INV-7004",
+        "order_no": "PO-5004",
+        "lines": [
+          {
+            "sku": "INK-BK",
+            "description": "Black ink cartridge",
+            "qty": "9",
+            "unit_price": "\u00a312.40",
+            "line_total": "\u00a3111.60"
+          },
+          {
+            "sku": "CUP-12",
+            "description": "Paper cups, sleeve",
+            "qty": "9",
+            "unit_price": "\u00a378.56",
+            "line_total": "\u00a3707.04"
+          },
+          {
+            "sku": "CHR-01",
+            "description": "Desk chair",
+            "qty": "7",
+            "unit_price": "\u00a351.06",
+            "line_total": "\u00a3357.42"
+          }
+        ],
+        "net": "\u00a31,176.06",
+        "vat": "\u00a3235.21",
+        "total": "\u00a31,411.27"
+      },
+      "problem": null,
+      "seconds": 2.1,
+      "tokens_in": 1566,
+      "tokens_out": 233,
+      "dollars": 0.01092
+    },
+    "ai_only/sealed_004": {
+      "reply": {
+        "reason": "Invoice INV-7004 against order PO-5004 has already been billed: the earlier invoices list the same invoice number, from Larkhill Catering, for the same order and the same total of \u00a31,411.27. This appears to be a duplicate. The items, prices, quantities, line totals, VAT and final total otherwise match the order and delivery.",
+        "decision": "REVIEW"
+      },
+      "problem": null,
+      "seconds": 2.3,
+      "tokens_in": 977,
+      "tokens_out": 129,
+      "dollars": 0.00649
+    },
+    "read/sealed_005": {
+      "reply": {
+        "supplier": "Northgate Supplies",
+        "invoice_no": "INV-7005",
+        "order_no": "PO-5005",
+        "lines": [
+          {
+            "sku": "LMP-02",
+            "description": "Desk lamp",
+            "qty": "4",
+            "unit_price": "\u00a379.43",
+            "line_total": "\u00a3317.72"
+          },
+          {
+            "sku": "GLV-L",
+            "description": "Work gloves, large",
+            "qty": "7",
+            "unit_price": "\u00a326.72",
+            "line_total": "\u00a3187.04"
+          },
+          {
+            "sku": "PAP-A4",
+            "description": "A4 paper, box",
+            "qty": "3",
+            "unit_price": "\u00a315.00",
+            "line_total": "\u00a345.00"
+          }
+        ],
+        "net": "\u00a3549.76",
+        "vat": "\u00a3109.95",
+        "total": "\u00a3659.71"
+      },
+      "problem": null,
+      "seconds": 2.0,
+      "tokens_in": 1578,
+      "tokens_out": 227,
+      "dollars": 0.01085
+    },
+    "ai_only/sealed_005": {
+      "reply": {
+        "reason": "The invoice bills 3 of PAP-A4 (A4 paper, box) at \u00a315.00 each, \u00a345.00 in total, but this item is not on order PO-5005. The goods were received, but they were not ordered, so there is no agreed price to check against. The other lines (LMP-02 and GLV-L) match the order and delivery, the supplier matches, there are no earlier invoices, and the line totals, VAT and final total add up.",
+        "decision": "REVIEW"
+      },
+      "problem": null,
+      "seconds": 2.5,
+      "tokens_in": 931,
+      "tokens_out": 160,
+      "dollars": 0.00692
+    },
+    "read/sealed_006": {
+      "reply": {
+        "supplier": "Brightwell Office",
+        "invoice_no": "INV-7006",
+        "order_no": "PO-5006",
+        "lines": [
+          {
+            "sku": "BIN-30",
+            "description": "Waste bin, 30 litre",
+            "qty": "6",
+            "unit_price": "\u00a324.29",
+            "line_total": "\u00a3145.74"
+          },
+          {
+            "sku": "CLN-5L",
+            "description": "Floor cleaner, 5 litre",
+            "qty": "4",
+            "unit_price": "\u00a362.75",
+            "line_total": "\u00a3251.00"
+          },
+          {
+            "sku": "PAP-A4",
+            "description": "A4 paper, box",
+            "qty": "10",
+            "unit_price": "\u00a342.23",
+            "line_total": "\u00a3422.30"
+          },
+          {
+            "sku": "BOX-M",
+            "description": "Medium carton, pack",
+            "qty": "11",
+            "unit_price": "\u00a382.12",
+            "line_total": "\u00a3903.32"
+          }
+        ],
+        "net": "\u00a31,722.36",
+        "vat": "\u00a3344.47",
+        "total": "\u00a32,066.83"
+      },
+      "problem": null,
+      "seconds": 2.4,
+      "tokens_in": 1655,
+      "tokens_out": 294,
+      "dollars": 0.0125
+    },
+    "ai_only/sealed_006": {
+      "reply": {
+        "reason": "BIN-30 (Waste bin, 30 litre) is billed at \u00a324.29 per unit, but the order price is \u00a321.79. That is \u00a32.50 per unit over, or \u00a315.00 before VAT across 6 units (\u00a318.00 including VAT). The other three items match the order on price and quantity, all quantities were delivered, there are no earlier invoices, and the invoice's arithmetic adds up.",
+        "decision": "REVIEW"
+      },
+      "problem": null,
+      "seconds": 2.9,
+      "tokens_in": 1086,
+      "tokens_out": 148,
+      "dollars": 0.0073
+    },
+    "read/sealed_007": {
+      "reply": {
+        "supplier": "Fenwick Tools",
+        "invoice_no": "INV-7007",
+        "order_no": "PO-5007",
+        "lines": [
+          {
+            "sku": "BOX-M",
+            "description": "Medium carton, pack",
+            "qty": "11",
+            "unit_price": "31.81",
+            "line_total": "349.91"
+          },
+          {
+            "sku": "PAP-A4",
+            "description": "A4 paper, box",
+            "qty": "8",
+            "unit_price": "65.89",
+            "line_total": "527.12"
+          },
+          {
+            "sku": "FLD-A4",
+            "description": "Folder, A4",
+            "qty": "8",
+            "unit_price": "82.76",
+            "line_total": "662.08"
+          },
+          {
+            "sku": "TAP-48",
+            "description": "Packing tape, 48mm",
+            "qty": "7",
+            "unit_price": "8.80",
+            "line_total": "61.60"
+          }
+        ],
+        "net": "1,600.71",
+        "vat": "320.15",
+        "total": "1,920.86"
+      },
+      "problem": null,
+      "seconds": 2.4,
+      "tokens_in": 1653,
+      "tokens_out": 276,
+      "dollars": 0.01213
+    },
+    "ai_only/sealed_007": {
+      "reply": {
+        "reason": "PO-5007 exists, the supplier Fenwick Tools matches, and there are no earlier invoices. All four items are billed at the ordered prices, and the quantities (11, 8, 8, 7) match what was ordered and delivered. The line totals are correct and sum to the net of 1,600.71. VAT at 20% is 320.14 and the invoice shows 320.15, which is within the 1p rounding allowance. The gross of 1,920.86 equals net plus the stated VAT.",
+        "decision": "APPROVE"
+      },
+      "problem": null,
+      "seconds": 3.9,
+      "tokens_in": 1077,
+      "tokens_out": 327,
+      "dollars": 0.01085
+    },
+    "read/sealed_008": {
+      "reply": {
+        "supplier": "Northgate Supplies",
+        "invoice_no": "INV-7008",
+        "order_no": "PO-5008",
+        "lines": [
+          {
+            "sku": "INK-BK",
+            "description": "Black ink cartridge",
+            "qty": "12",
+            "unit_price": "\u00a362.14",
+            "line_total": "\u00a3755.68"
+          },
+          {
+            "sku": "GLV-L",
+            "description": "Work gloves, large",
+            "qty": "5",
+            "unit_price": "\u00a377.14",
+            "line_total": "\u00a3385.70"
+          }
+        ],
+        "net": "\u00a31,141.38",
+        "vat": "\u00a3228.28",
+        "total": "\u00a31,369.66"
+      },
+      "problem": null,
+      "seconds": 1.8,
+      "tokens_in": 1539,
+      "tokens_out": 181,
+      "dollars": 0.00978
+    },
+    "ai_only/sealed_008": {
+      "reply": {
+        "reason": "The Black ink cartridge line does not add up: 12 at \u00a362.14 is \u00a3745.68, but the invoice bills \u00a3755.68, which is \u00a310.00 too much. The error carries into the net total (\u00a31,141.38 instead of \u00a31,131.38), the VAT (\u00a3228.28 instead of \u00a3226.28) and the final total (\u00a31,369.66 instead of \u00a31,357.66), an overcharge of \u00a312.00 including VAT. The supplier, order, unit prices, quantities and delivery all match, and there are no earlier invoices for this order.",
+        "decision": "REVIEW"
+      },
+      "problem": null,
+      "seconds": 2.7,
+      "tokens_in": 881,
+      "tokens_out": 191,
+      "dollars": 0.00734
+    },
+    "read/sealed_009": {
+      "reply": {
+        "supplier": "Harbour Paper Co",
+        "invoice_no": "INV-7009",
+        "order_no": "PO-5009",
+        "lines": [
+          {
+            "sku": "LMP-02",
+            "description": "Desk lamp",
+            "qty": "10",
+            "unit_price": "\u00a382.62",
+            "line_total": "\u00a3826.20"
+          },
+          {
+            "sku": "CLN-5L",
+            "description": "Floor cleaner, 5 litre",
+            "qty": "7",
+            "unit_price": "\u00a335.79",
+            "line_total": "\u00a3250.53"
+          },
+          {
+            "sku": "CHR-01",
+            "description": "Desk chair",
+            "qty": "6",
+            "unit_price": "\u00a359.28",
+            "line_total": "\u00a3355.68"
+          }
+        ],
+        "net": "\u00a31,432.41",
+        "vat": "\u00a3286.48",
+        "total": "\u00a31,718.89"
+      },
+      "problem": null,
+      "seconds": 4.1,
+      "tokens_in": 1587,
+      "tokens_out": 236,
+      "dollars": 0.01107
+    },
+    "ai_only/sealed_009": {
+      "reply": {
+        "reason": "PO-5009 exists and the supplier, Harbour Paper Co, matches. There are no earlier invoices for this order. All items are on the order at the ordered prices: LMP-02 10 at \u00a382.62 (11 ordered and received), CLN-5L 7 at \u00a335.79 (7 ordered and received), CHR-01 6 at \u00a359.28 (6 ordered and received). Line totals of \u00a3826.20, \u00a3250.53 and \u00a3355.68 are correct and sum to \u00a31,432.41. VAT at 20% is \u00a3286.48 and the final total of \u00a31,718.89 is correct. Billing one fewer lamp than ordered is acceptable.",
+        "decision": "APPROVE"
+      },
+      "problem": null,
+      "seconds": 2.9,
+      "tokens_in": 972,
+      "tokens_out": 229,
+      "dollars": 0.00847
+    },
+    "read/sealed_010": {
+      "reply": {
+        "supplier": "Northgate Supplies",
+        "invoice_no": "INV-7010",
+        "order_no": "PO-5010",
+        "lines": [
+          {
+            "sku": "TAP-48",
+            "description": "Packing tape, 48mm",
+            "qty": "11",
+            "unit_price": "\u00a371.60",
+            "line_total": "\u00a3787.60"
+          },
+          {
+            "sku": "INK-BK",
+            "description": "Black ink cartridge",
+            "qty": "10",
+            "unit_price": "\u00a367.30",
+            "line_total": "\u00a3673.00"
+          },
+          {
+            "sku": "FLD-A4",
+            "description": "Folder, A4",
+            "qty": "7",
+            "unit_price": "\u00a343.85",
+            "line_total": "\u00a3306.95"
+          },
+          {
+            "sku": "CHR-01",
+            "description": "Desk chair",
+            "qty": "8",
+            "unit_price": "\u00a317.00",
+            "line_total": "\u00a3136.00"
+          }
+        ],
+        "net": "\u00a31,903.55",
+        "vat": "\u00a3380.71",
+        "total": "\u00a32,284.26"
+      },
+      "problem": null,
+      "seconds": 2.4,
+      "tokens_in": 1646,
+      "tokens_out": 284,
+      "dollars": 0.01226
+    },
+    "ai_only/sealed_010": {
+      "reply": {
+        "reason": "Order PO-5010 exists and the supplier, Northgate Supplies, matches. There are no earlier invoices. All four items are on the order at the ordered prices, and the billed quantities (11, 10, 7, 8) equal those ordered and delivered. Line totals are correct: 787.60, 673.00, 306.95 and 136.00, summing to 1,903.55. VAT at 20% is 380.71 and the final total of 2,284.26 is correct.",
+        "decision": "APPROVE"
+      },
+      "problem": null,
+      "seconds": 2.5,
+      "tokens_in": 1066,
+      "tokens_out": 171,
+      "dollars": 0.00768
+    },
+    "read/sealed_011": {
+      "reply": {
+        "supplier": "Mossley Packaging",
+        "invoice_no": "INV-7011",
+        "order_no": "PO-5011",
+        "lines": [
+          {
+            "sku": "DRL-10",
+            "description": "Drill bit set",
+            "qty": "10",
+            "unit_price": "46.57",
+            "line_total": "465.70"
+          },
+          {
+            "sku": "FLD-A4",
+            "description": "Folder, A4",
+            "qty": "7",
+            "unit_price": "35.05",
+            "line_total": "245.35"
+          },
+          {
+            "sku": "CUP-12",
+            "description": "Paper cups, sleeve",
+            "qty": "10",
+            "unit_price": "9.64",
+            "line_total": "96.40"
+          },
+          {
+            "sku": "CLN-5L",
+            "description": "Floor cleaner, 5 litre",
+            "qty": "4",
+            "unit_price": "10.02",
+            "line_total": "40.08"
+          }
+        ],
+        "net": "847.53",
+        "vat": "169.51",
+        "total": "1,017.04"
+      },
+      "problem": null,
+      "seconds": 3.4,
+      "tokens_in": 1655,
+      "tokens_out": 278,
+      "dollars": 0.01218
+    },
+    "ai_only/sealed_011": {
+      "reply": {
+        "reason": "DRL-10 is billed for 10 units but only 8 were delivered, so the quantity billed exceeds the quantity received by 2 (\u00a393.14 before VAT). The supplier, order number, prices, line totals, VAT and gross total are otherwise correct, and there are no earlier invoices for this order.",
+        "decision": "REVIEW"
+      },
+      "problem": null,
+      "seconds": 2.1,
+      "tokens_in": 1083,
+      "tokens_out": 119,
+      "dollars": 0.00671
+    },
+    "read/sealed_012": {
+      "reply": {
+        "supplier": "Fenwick Tools",
+        "invoice_no": "INV-7012",
+        "order_no": "PO-5012",
+        "lines": [
+          {
+            "sku": "CUP-12",
+            "description": "Paper cups, sleeve",
+            "qty": "8",
+            "unit_price": "\u00a336.43",
+            "line_total": "\u00a3291.44"
+          },
+          {
+            "sku": "LMP-02",
+            "description": "Desk lamp",
+            "qty": "9",
+            "unit_price": "\u00a380.61",
+            "line_total": "\u00a3725.49"
+          },
+          {
+            "sku": "CHR-01",
+            "description": "Desk chair",
+            "qty": "7",
+            "unit_price": "\u00a321.76",
+            "line_total": "\u00a3152.32"
+          },
+          {
+            "sku": "FLD-A4",
+            "description": "Folder, A4",
+            "qty": "6",
+            "unit_price": "\u00a388.03",
+            "line_total": "\u00a3528.18"
+          },
+          {
+            "sku": "CUP-12",
+            "description": "Paper cups, sleeve",
+            "qty": "1",
+            "unit_price": "\u00a336.43",
+            "line_total": "\u00a336.43"
+          }
+        ],
+        "net": "\u00a31,733.86",
+        "vat": "\u00a3346.77",
+        "total": "\u00a32,080.63"
+      },
+      "problem": null,
+      "seconds": 2.8,
+      "tokens_in": 1619,
+      "tokens_out": 336,
+      "dollars": 0.0132
+    },
+    "ai_only/sealed_012": {
+      "reply": {
+        "reason": "Supplier and order PO-5012 match, and there are no earlier invoices for this order. All items are on the order at the ordered prices. The two paper cup lines total 9 (8 + 1), equal to the 9 ordered and delivered, and the lamps (9), chairs (7) and folders (6) also match. Line totals are correct and sum to \u00a31,733.86, VAT at 20% is \u00a3346.77, and the total is \u00a32,080.63. The \u00a3318.40 from last month is noted as paid and is not included in the amount due.",
+        "decision": "APPROVE"
+      },
+      "problem": null,
+      "seconds": 4.0,
+      "tokens_in": 1037,
+      "tokens_out": 372,
+      "dollars": 0.01159
+    },
+    "read/sealed_013": {
+      "reply": {
+        "supplier": "Harbour Paper Co",
+        "invoice_no": "INV-7013",
+        "order_no": "PO-5013",
+        "lines": [
+          {
+            "sku": "BIN-30",
+            "description": "Waste bin, 30 litre",
+            "qty": "7",
+            "unit_price": "\u00a366.86",
+            "line_total": "\u00a3468.02"
+          },
+          {
+            "sku": "FLD-A4",
+            "description": "Folder, A4",
+            "qty": "7",
+            "unit_price": "\u00a313.83",
+            "line_total": "\u00a396.81"
+          }
+        ],
+        "net": "\u00a3564.83",
+        "vat": "\u00a3112.98",
+        "total": "\u00a3677.81"
+      },
+      "problem": null,
+      "seconds": 1.8,
+      "tokens_in": 1559,
+      "tokens_out": 181,
+      "dollars": 0.00986
+    },
+    "ai_only/sealed_013": {
+      "reply": {
+        "reason": "PO-5013 exists and the supplier, Harbour Paper Co, matches, with no earlier invoices. BIN-30: 7 billed at \u00a366.86 = \u00a3468.02, matching the order price, 7 ordered and 7 received. FLD-A4: 7 billed at \u00a313.83 = \u00a396.81, matching the order price, 7 ordered and 7 received. Goods total \u00a3564.83 is correct, VAT at 20% is \u00a3112.966, billed as \u00a3112.98, which is 1p above the rounded \u00a3112.97 and within the 1p allowance. The final total \u00a3677.81 equals \u00a3564.83 + \u00a3112.98. All checks pass.",
+        "decision": "APPROVE"
+      },
+      "problem": null,
+      "seconds": 2.9,
+      "tokens_in": 906,
+      "tokens_out": 226,
+      "dollars": 0.00814
+    },
+    "read/sealed_014": {
+      "reply": {
+        "supplier": "Larkhill Catering",
+        "invoice_no": "INV-7014",
+        "order_no": "PO-5014",
+        "lines": [
+          {
+            "sku": "BIN-30",
+            "description": "Waste bin, 30 litre",
+            "qty": "11",
+            "unit_price": "\u00a322.44",
+            "line_total": "\u00a3246.84"
+          },
+          {
+            "sku": "FLD-A4",
+            "description": "Folder, A4",
+            "qty": "5",
+            "unit_price": "\u00a342.84",
+            "line_total": "\u00a3214.20"
+          },
+          {
+            "sku": "CUP-12",
+            "description": "Paper cups, sleeve",
+            "qty": "8",
+            "unit_price": "\u00a353.18",
+            "line_total": "\u00a3425.44"
+          }
+        ],
+        "net": "\u00a3886.48",
+        "vat": "\u00a3177.30",
+        "total": "\u00a31,063.78"
+      },
+      "problem": null,
+      "seconds": 2.3,
+      "tokens_in": 1611,
+      "tokens_out": 236,
+      "dollars": 0.01116
+    },
+    "ai_only/sealed_014": {
+      "reply": {
+        "reason": "The invoice bills 11 of BIN-30 (Waste bin, 30 litre), but only 10 were received, so it bills for 1 more than was delivered (\u00a322.44 before VAT). The supplier, order number, prices, line totals, VAT and grand total are otherwise correct, and there are no earlier invoices.",
+        "decision": "REVIEW"
+      },
+      "problem": null,
+      "seconds": 2.1,
+      "tokens_in": 998,
+      "tokens_out": 124,
+      "dollars": 0.00647
+    },
+    "read/sealed_015": {
+      "reply": {
+        "supplier": "Northgate Supplies",
+        "invoice_no": "INV-7015",
+        "order_no": "PO-5015",
+        "lines": [
+          {
+            "sku": "CLN-5L",
+            "description": "Floor cleaner, 5 litre",
+            "qty": "8",
+            "unit_price": "46.42",
+            "line_total": "371.36"
+          },
+          {
+            "sku": "LMP-02",
+            "description": "Desk lamp",
+            "qty": "12",
+            "unit_price": "39.27",
+            "line_total": "471.24"
+          }
+        ],
+        "net": "842.60",
+        "vat": "168.52",
+        "total": "1,011.12"
+      },
+      "problem": null,
+      "seconds": 1.8,
+      "tokens_in": 1596,
+      "tokens_out": 177,
+      "dollars": 0.00992
+    },
+    "ai_only/sealed_015": {
+      "reply": {
+        "reason": "The supplier and PO-5015 match, and there are no earlier invoices for this order. Both items are on the order at the ordered prices (CLN-5L at \u00a346.42, LMP-02 at \u00a339.27), and the billed quantities of 8 and 12 equal the quantities ordered and delivered. The line totals are correct (\u00a3371.36 and \u00a3471.24), net is \u00a3842.60, VAT at 20% is \u00a3168.52 and the gross is \u00a31,011.12.",
+        "decision": "APPROVE"
+      },
+      "problem": null,
+      "seconds": 2.5,
+      "tokens_in": 944,
+      "tokens_out": 167,
+      "dollars": 0.00712
+    },
+    "read/sealed_016": {
+      "reply": {
+        "supplier": "Brightwell Office",
+        "invoice_no": "INV-7016",
+        "order_no": "PO-5016",
+        "lines": [
+          {
+            "sku": "INK-BK",
+            "description": "Black ink cartridge",
+            "qty": "9",
+            "unit_price": "\u00a353.44",
+            "line_total": "\u00a3480.96"
+          },
+          {
+            "sku": "BIN-30",
+            "description": "Waste bin, 30 litre",
+            "qty": "12",
+            "unit_price": "\u00a35.70",
+            "line_total": "\u00a368.40"
+          },
+          {
+            "sku": "TAP-48",
+            "description": "Packing tape, 48mm",
+            "qty": "5",
+            "unit_price": "\u00a365.69",
+            "line_total": "\u00a3328.45"
+          }
+        ],
+        "net": "\u00a3877.81",
+        "vat": "\u00a3175.56",
+        "total": "\u00a31,053.37"
+      },
+      "problem": null,
+      "seconds": 2.1,
+      "tokens_in": 1569,
+      "tokens_out": 236,
+      "dollars": 0.011
+    },
+    "ai_only/sealed_016": {
+      "reply": {
+        "reason": "Invoice INV-7016 for \u00a31,053.37 against PO-5016 already appears in the earlier invoices from Brightwell Office, so both this invoice and this order have been billed before. The items, prices, quantities, VAT and totals otherwise match the order and delivery, but this looks like a duplicate and should not be approved without checking.",
+        "decision": "REVIEW"
+      },
+      "problem": null,
+      "seconds": 2.2,
+      "tokens_in": 984,
+      "tokens_out": 129,
+      "dollars": 0.00652
+    },
+    "read/sealed_017": {
+      "reply": {
+        "supplier": "Mossley Packaging",
+        "invoice_no": "INV-7017",
+        "order_no": "PO-5017",
+        "lines": [
+          {
+            "sku": "GLV-L",
+            "description": "Work gloves, large",
+            "qty": "11",
+            "unit_price": "\u00a332.89",
+            "line_total": "\u00a3361.79"
+          },
+          {
+            "sku": "FLD-A4",
+            "description": "Folder, A4",
+            "qty": "10",
+            "unit_price": "\u00a311.50",
+            "line_total": "\u00a3115.00"
+          }
+        ],
+        "net": "\u00a3476.79",
+        "vat": "\u00a395.36",
+        "total": "\u00a3572.15"
+      },
+      "problem": null,
+      "seconds": 1.7,
+      "tokens_in": 1554,
+      "tokens_out": 176,
+      "dollars": 0.00974
+    },
+    "ai_only/sealed_017": {
+      "reply": {
+        "reason": "The invoice bills 11 of GLV-L (Work gloves, large), but only 8 were delivered, so it is billed for more than was received. The supplier, order number, prices, FLD-A4 line, line totals, VAT and final total all check out, and there are no earlier invoices.",
+        "decision": "REVIEW"
+      },
+      "problem": null,
+      "seconds": 2.2,
+      "tokens_in": 896,
+      "tokens_out": 110,
+      "dollars": 0.00578
+    },
+    "read/sealed_018": {
+      "reply": {
+        "supplier": "Harbour Paper Co",
+        "invoice_no": "INV-7018",
+        "order_no": "PO-5018",
+        "lines": [
+          {
+            "sku": "INK-BK",
+            "description": "Black ink cartridge",
+            "qty": "4",
+            "unit_price": "\u00a361.48",
+            "line_total": "\u00a3245.92"
+          },
+          {
+            "sku": "PAP-A4",
+            "description": "A4 paper, box",
+            "qty": "9",
+            "unit_price": "\u00a327.81",
+            "line_total": "\u00a3250.29"
+          }
+        ],
+        "net": "\u00a3496.21",
+        "vat": "\u00a399.24",
+        "total": "\u00a3604.45"
+      },
+      "problem": null,
+      "seconds": 1.9,
+      "tokens_in": 1566,
+      "tokens_out": 179,
+      "dollars": 0.00984
+    },
+    "ai_only/sealed_018": {
+      "reply": {
+        "reason": "The final total does not add up: goods of \u00a3496.21 plus VAT of \u00a399.24 comes to \u00a3595.45, but the invoice states a grand total of \u00a3604.45, which is \u00a39.00 too much. The order, supplier, items, prices, quantities, line totals and VAT all check out, and there are no earlier invoices for this order.",
+        "decision": "REVIEW"
+      },
+      "problem": null,
+      "seconds": 2.3,
+      "tokens_in": 911,
+      "tokens_out": 123,
+      "dollars": 0.0061
+    },
+    "read/sealed_019": {
+      "reply": {
+        "supplier": "Larkhill Catering",
+        "invoice_no": "INV-7019",
+        "order_no": "PO-5019",
+        "lines": [
+          {
+            "sku": "LMP-02",
+            "description": "Desk lamp",
+            "qty": "6",
+            "unit_price": "4.88",
+            "line_total": "29.28"
+          },
+          {
+            "sku": "GLV-L",
+            "description": "Work gloves, large",
+            "qty": "7",
+            "unit_price": "86.32",
+            "line_total": "604.24"
+          }
+        ],
+        "net": "633.52",
+        "vat": "131.70",
+        "total": "765.22"
+      },
+      "problem": null,
+      "seconds": 1.6,
+      "tokens_in": 1587,
+      "tokens_out": 168,
+      "dollars": 0.00971
+    },
+    "ai_only/sealed_019": {
+      "reply": {
+        "reason": "The VAT is wrong: 20% of the net \u00a3633.52 is \u00a3126.70, but the invoice charges \u00a3131.70, which is \u00a35.00 too much. The gross should therefore be \u00a3760.22, not \u00a3765.22. The supplier, order, items, prices, quantities, deliveries, line totals and net all match, and there are no earlier invoices.",
+        "decision": "REVIEW"
+      },
+      "problem": null,
+      "seconds": 2.2,
+      "tokens_in": 927,
+      "tokens_out": 128,
+      "dollars": 0.00627
+    },
+    "read/sealed_020": {
+      "reply": {
+        "supplier": "Harbour Paper Co",
+        "invoice_no": "INV-7020",
+        "order_no": "PO-5020",
+        "lines": [
+          {
+            "sku": "INK-BK",
+            "description": "Black ink cartridge",
+            "qty": "12",
+            "unit_price": "\u00a379.07",
+            "line_total": "\u00a3948.84"
+          },
+          {
+            "sku": "DRL-10",
+            "description": "Drill bit set",
+            "qty": "11",
+            "unit_price": "\u00a35.47",
+            "line_total": "\u00a360.17"
+          },
+          {
+            "sku": "LMP-02",
+            "description": "Desk lamp",
+            "qty": "12",
+            "unit_price": "\u00a362.47",
+            "line_total": "\u00a3749.64"
+          },
+          {
+            "sku": "BIN-30",
+            "description": "Waste bin, 30 litre",
+            "qty": "8",
+            "unit_price": "\u00a39.73",
+            "line_total": "\u00a377.84"
+          },
+          {
+            "sku": "PAP-A4",
+            "description": "A4 paper, box",
+            "qty": "2",
+            "unit_price": "\u00a315.00",
+            "line_total": "\u00a330.00"
+          }
+        ],
+        "net": "\u00a31,866.49",
+        "vat": "\u00a3373.30",
+        "total": "\u00a32,239.79"
+      },
+      "problem": null,
+      "seconds": 2.9,
+      "tokens_in": 1619,
+      "tokens_out": 338,
+      "dollars": 0.01324
+    },
+    "ai_only/sealed_020": {
+      "reply": {
+        "reason": "The invoice bills 2 boxes of A4 paper (PAP-A4) at \u00a315.00 each, \u00a330.00 in total, but this item is not on order PO-5020. The paper was delivered, but every billed item must be on the order. The other four lines match the order and delivery in price and quantity, and the totals add up (\u00a31,866.49 plus \u00a3373.30 VAT is \u00a32,239.79).",
+        "decision": "REVIEW"
+      },
+      "problem": null,
+      "seconds": 2.6,
+      "tokens_in": 1053,
+      "tokens_out": 145,
+      "dollars": 0.00711
+    },
+    "read/sealed_021": {
+      "reply": {
+        "supplier": "Harbour Paper Co",
+        "invoice_no": "INV-7021",
+        "order_no": "PO-5021",
+        "lines": [
+          {
+            "sku": "CHR-01",
+            "description": "Desk chair",
+            "qty": "7",
+            "unit_price": "\u00a363.10",
+            "line_total": "\u00a3441.70"
+          },
+          {
+            "sku": "CLN-5L",
+            "description": "Floor cleaner, 5 litre",
+            "qty": "12",
+            "unit_price": "\u00a373.86",
+            "line_total": "\u00a3886.32"
+          },
+          {
+            "sku": "TAP-48",
+            "description": "Packing tape, 48mm",
+            "qty": "6",
+            "unit_price": "\u00a373.72",
+            "line_total": "\u00a3442.32"
+          },
+          {
+            "sku": "BOX-M",
+            "description": "Medium carton, pack",
+            "qty": "5",
+            "unit_price": "\u00a39.50",
+            "line_total": "\u00a347.50"
+          }
+        ],
+        "net": "\u00a31,817.84",
+        "vat": "\u00a3363.57",
+        "total": "\u00a32,181.41"
+      },
+      "problem": null,
+      "seconds": 2.5,
+      "tokens_in": 1617,
+      "tokens_out": 292,
+      "dollars": 0.01231
+    },
+    "ai_only/sealed_021": {
+      "reply": {
+        "reason": "Order PO-5021 exists and the supplier, Harbour Paper Co, matches. There are no earlier invoices for it. All four items are on the order at the ordered prices, and the quantities billed (7, 12, 6, 5) equal those ordered and delivered. Line totals are correct: 441.70, 886.32, 442.32 and 47.50, summing to 1,817.84. VAT at 20% is 363.568, rounded to 363.57, and the final total of 2,181.41 is correct.",
+        "decision": "APPROVE"
+      },
+      "problem": null,
+      "seconds": 2.5,
+      "tokens_in": 1045,
+      "tokens_out": 184,
+      "dollars": 0.00786
+    },
+    "read/sealed_022": {
+      "reply": {
+        "supplier": "Harbour Paper Co",
+        "invoice_no": "INV-7022",
+        "order_no": null,
+        "lines": [
+          {
+            "sku": "TAP-48",
+            "description": "Packing tape, 48mm",
+            "qty": "7",
+            "unit_price": "\u00a330.29",
+            "line_total": "\u00a3212.03"
+          },
+          {
+            "sku": "PAP-A4",
+            "description": "A4 paper, box",
+            "qty": "6",
+            "unit_price": "\u00a343.53",
+            "line_total": "\u00a3261.18"
+          },
+          {
+            "sku": "CHR-01",
+            "description": "Desk chair",
+            "qty": "6",
+            "unit_price": "\u00a315.26",
+            "line_total": "\u00a391.56"
+          },
+          {
+            "sku": "FLD-A4",
+            "description": "Folder, A4",
+            "qty": "5",
+            "unit_price": "\u00a351.15",
+            "line_total": "\u00a3255.75"
+          }
+        ],
+        "net": "\u00a3820.52",
+        "vat": "\u00a3164.10",
+        "total": "\u00a3984.62"
+      },
+      "problem": null,
+      "seconds": 2.5,
+      "tokens_in": 1631,
+      "tokens_out": 277,
+      "dollars": 0.01206
+    },
+    "ai_only/sealed_022": {
+      "reply": {
+        "reason": "No order was found for this invoice, so the supplier, items, prices and quantities cannot be checked against one. No delivery record was found either, so receipt of the goods billed under delivery note 60417 cannot be confirmed. The invoice's own line totals, VAT and grand total do add up, but that is not enough to approve it.",
+        "decision": "REVIEW"
+      },
+      "problem": null,
+      "seconds": 2.3,
+      "tokens_in": 900,
+      "tokens_out": 123,
+      "dollars": 0.00606
+    },
+    "read/sealed_023": {
+      "reply": {
+        "supplier": "Northgate Supplies",
+        "invoice_no": "INV-7023",
+        "order_no": "PO-5023",
+        "lines": [
+          {
+            "sku": "CLN-5L",
+            "description": "Floor cleaner, 5 litre",
+            "qty": "11",
+            "unit_price": "7.33",
+            "line_total": "80.63"
+          },
+          {
+            "sku": "GLV-L",
+            "description": "Work gloves, large",
+            "qty": "4",
+            "unit_price": "88.42",
+            "line_total": "353.68"
+          },
+          {
+            "sku": "INK-BK",
+            "description": "Black ink cartridge",
+            "qty": "9",
+            "unit_price": "6.31",
+            "line_total": "56.79"
+          }
+        ],
+        "net": "491.10",
+        "vat": "98.22",
+        "total": "589.32"
+      },
+      "problem": null,
+      "seconds": 2.2,
+      "tokens_in": 1624,
+      "tokens_out": 226,
+      "dollars": 0.01102
+    },
+    "ai_only/sealed_023": {
+      "reply": {
+        "reason": "CLN-5L (Floor cleaner, 5 litre) is billed at \u00a37.33 each, but the order price is \u00a38.33 each, so the price does not match the order. The other lines match the order and delivery, there are no earlier invoices, and the line totals, VAT (\u00a398.22) and gross (\u00a3589.32) add up. The price difference, \u00a311.00 before VAT in our favour, needs to be checked with the supplier.",
+        "decision": "REVIEW"
+      },
+      "problem": null,
+      "seconds": 2.5,
+      "tokens_in": 1012,
+      "tokens_out": 153,
+      "dollars": 0.00711
+    },
+    "read/sealed_024": {
+      "reply": {
+        "supplier": "Larkhill Catering",
+        "invoice_no": "INV-7024",
+        "order_no": "PO-5024",
+        "lines": [
+          {
+            "sku": "GLV-L",
+            "description": "Work gloves, large",
+            "qty": "7",
+            "unit_price": "\u00a326.72",
+            "line_total": "\u00a3187.04"
+          },
+          {
+            "sku": "LMP-02",
+            "description": "Desk lamp",
+            "qty": "10",
+            "unit_price": "\u00a329.39",
+            "line_total": "\u00a3293.90"
+          },
+          {
+            "sku": "PAP-A4",
+            "description": "A4 paper, box",
+            "qty": "1",
+            "unit_price": "\u00a315.00",
+            "line_total": "\u00a315.00"
+          }
+        ],
+        "net": "\u00a3495.94",
+        "vat": "\u00a399.19",
+        "total": "\u00a3595.13"
+      },
+      "problem": null,
+      "seconds": 4.1,
+      "tokens_in": 1560,
+      "tokens_out": 227,
+      "dollars": 0.01078
+    },
+    "ai_only/sealed_024": {
+      "reply": {
+        "reason": "The invoice bills 1 box of A4 paper (PAP-A4) at \u00a315.00, which is not on order PO-5024, even though it was delivered. The gloves and desk lamps match the order and delivery, and the totals add up (\u00a3495.94 plus \u00a399.19 VAT is \u00a3595.13), but every billed item must be on the order.",
+        "decision": "REVIEW"
+      },
+      "problem": null,
+      "seconds": 2.4,
+      "tokens_in": 913,
+      "tokens_out": 127,
+      "dollars": 0.00619
+    },
+    "read/sealed_025": {
+      "reply": {
+        "supplier": "Harbour Paper Co",
+        "invoice_no": "INV-7025",
+        "order_no": "PO-5025",
+        "lines": [
+          {
+            "sku": "BOX-M",
+            "description": "Medium carton, pack",
+            "qty": "3",
+            "unit_price": "\u00a364.99",
+            "line_total": "\u00a3194.97"
+          },
+          {
+            "sku": "CLN-5L",
+            "description": "Floor cleaner, 5 litre",
+            "qty": "5",
+            "unit_price": "\u00a317.50",
+            "line_total": "\u00a387.50"
+          }
+        ],
+        "net": "\u00a3282.47",
+        "vat": "\u00a356.49",
+        "total": "\u00a3338.96"
+      },
+      "problem": null,
+      "seconds": 1.9,
+      "tokens_in": 1562,
+      "tokens_out": 185,
+      "dollars": 0.00995
+    },
+    "ai_only/sealed_025": {
+      "reply": {
+        "reason": "PO-5025 exists and the supplier, Harbour Paper Co, matches, with no earlier invoices. BOX-M is billed 3 at \u00a364.99 = \u00a3194.97 (4 ordered, 4 received) and CLN-5L is billed 5 at \u00a317.50 = \u00a387.50 (5 ordered, 5 received), both at the ordered prices. The goods total of \u00a3282.47, VAT of \u00a356.49 at 20% and final total of \u00a3338.96 all add up.",
+        "decision": "APPROVE"
+      },
+      "problem": null,
+      "seconds": 4.5,
+      "tokens_in": 913,
+      "tokens_out": 174,
+      "dollars": 0.00713
+    },
+    "read/sealed_026": {
+      "reply": {
+        "supplier": "Brightwell Office",
+        "invoice_no": "INV-7026",
+        "order_no": "PO-5026",
+        "lines": [
+          {
+            "sku": "CUP-12",
+            "description": "Paper cups, sleeve",
+            "qty": "13",
+            "unit_price": "\u00a380.21",
+            "line_total": "\u00a31,042.73"
+          },
+          {
+            "sku": "DRL-10",
+            "description": "Drill bit set",
+            "qty": "8",
+            "unit_price": "\u00a370.84",
+            "line_total": "\u00a3566.72"
+          },
+          {
+            "sku": "CHR-01",
+            "description": "Desk chair",
+            "qty": "4",
+            "unit_price": "\u00a34.45",
+            "line_total": "\u00a317.80"
+          }
+        ],
+        "net": "\u00a31,627.25",
+        "vat": "\u00a3325.45",
+        "total": "\u00a31,952.70"
+      },
+      "problem": null,
+      "seconds": 2.1,
+      "tokens_in": 1606,
+      "tokens_out": 232,
+      "dollars": 0.01106
+    },
+    "ai_only/sealed_026": {
+      "reply": {
+        "reason": "The invoice bills 13 of CUP-12 (Paper cups, sleeve), but the order was for only 12. Although 13 were received, billing cannot exceed the ordered quantity, so this line is over-billed by 1 unit (\u00a380.21 before VAT). The supplier, order number, unit prices, line totals, VAT and grand total are otherwise correct, and there are no earlier invoices.",
+        "decision": "REVIEW"
+      },
+      "problem": null,
+      "seconds": 2.4,
+      "tokens_in": 984,
+      "tokens_out": 149,
+      "dollars": 0.00692
+    },
+    "read/sealed_027": {
+      "reply": {
+        "supplier": "Fenwick Tools",
+        "invoice_no": "INV-7027",
+        "order_no": "PO-5027",
+        "lines": [
+          {
+            "sku": "LMP-02",
+            "description": "Desk lamp",
+            "qty": "2",
+            "unit_price": "60.79",
+            "line_total": "121.58"
+          },
+          {
+            "sku": "BOX-M",
+            "description": "Medium carton, pack",
+            "qty": "8",
+            "unit_price": "121.58",
+            "line_total": "972.64"
+          }
+        ],
+        "net": "1,094.22",
+        "vat": "218.84",
+        "total": "1,313.06"
+      },
+      "problem": null,
+      "seconds": 1.8,
+      "tokens_in": 1592,
+      "tokens_out": 173,
+      "dollars": 0.00983
+    },
+    "ai_only/sealed_027": {
+      "reply": {
+        "reason": "BOX-M (Medium carton, pack) is billed for 8, but only 7 were ordered and 7 were delivered, so it is overbilled by 1 unit (\u00a3121.58 before VAT). The supplier, order number, unit prices, line totals, VAT and gross total are otherwise correct, and there are no earlier invoices for this order.",
+        "decision": "REVIEW"
+      },
+      "problem": null,
+      "seconds": 2.2,
+      "tokens_in": 933,
+      "tokens_out": 131,
+      "dollars": 0.00635
+    },
+    "read/sealed_028": {
+      "reply": {
+        "supplier": "Brightwell Office",
+        "invoice_no": "INV-7028",
+        "order_no": "PO-5028",
+        "lines": [
+          {
+            "sku": "CHR-01",
+            "description": "Desk chair",
+            "qty": "8",
+            "unit_price": "\u00a340.92",
+            "line_total": "\u00a3327.36"
+          },
+          {
+            "sku": "GLV-L",
+            "description": "Work gloves, large",
+            "qty": "10",
+            "unit_price": "\u00a381.84",
+            "line_total": "\u00a3818.40"
+          }
+        ],
+        "net": "\u00a31,145.76",
+        "vat": "\u00a3229.15",
+        "total": "\u00a31,374.91"
+      },
+      "problem": null,
+      "seconds": 1.8,
+      "tokens_in": 1536,
+      "tokens_out": 177,
+      "dollars": 0.00968
+    },
+    "ai_only/sealed_028": {
+      "reply": {
+        "reason": "The invoice bills 10 of GLV-L (Work gloves, large), but only 9 were ordered and only 9 were delivered. The supplier, order number, unit prices, line totals, VAT and final total are otherwise correct, and there are no earlier invoices for this order.",
+        "decision": "REVIEW"
+      },
+      "problem": null,
+      "seconds": 3.0,
+      "tokens_in": 874,
+      "tokens_out": 109,
+      "dollars": 0.00568
+    },
+    "read/sealed_029": {
+      "reply": {
+        "supplier": "Harbour Paper Co",
+        "invoice_no": "INV-7029",
+        "order_no": "PO-5029",
+        "lines": [
+          {
+            "sku": "CHR-01",
+            "description": "Desk chair",
+            "qty": "7",
+            "unit_price": "\u00a313.10",
+            "line_total": "\u00a391.70"
+          },
+          {
+            "sku": "CUP-12",
+            "description": "Paper cups, sleeve",
+            "qty": "7",
+            "unit_price": "\u00a34.35",
+            "line_total": "\u00a330.45"
+          },
+          {
+            "sku": "CLN-5L",
+            "description": "Floor cleaner, 5 litre",
+            "qty": "4",
+            "unit_price": "\u00a388.40",
+            "line_total": "\u00a3353.60"
+          }
+        ],
+        "net": "\u00a3475.75",
+        "vat": "\u00a395.15",
+        "total": "\u00a3570.90"
+      },
+      "problem": null,
+      "seconds": 2.0,
+      "tokens_in": 1587,
+      "tokens_out": 236,
+      "dollars": 0.01107
+    },
+    "ai_only/sealed_029": {
+      "reply": {
+        "reason": "The supplier and PO-5029 match, and there are no earlier invoices. All three items are billed at the ordered prices and in quantities equal to those ordered and delivered (7, 7 and 4). Line totals of \u00a391.70, \u00a330.45 and \u00a3353.60 are correct and sum to \u00a3475.75. VAT at 20% is \u00a395.15 and the total of \u00a3570.90 is correct.",
+        "decision": "APPROVE"
+      },
+      "problem": null,
+      "seconds": 2.4,
+      "tokens_in": 976,
+      "tokens_out": 143,
+      "dollars": 0.00676
+    },
+    "read/sealed_030": {
+      "reply": {
+        "supplier": "Northgate Supplies",
+        "invoice_no": "INV-7030",
+        "order_no": "PO-5030",
+        "lines": [
+          {
+            "sku": "LMP-02",
+            "description": "Desk lamp",
+            "qty": "7",
+            "unit_price": "\u00a350.40",
+            "line_total": "\u00a3352.80"
+          },
+          {
+            "sku": "BIN-30",
+            "description": "Waste bin, 30 litre",
+            "qty": "4",
+            "unit_price": "\u00a354.15",
+            "line_total": "\u00a3216.60"
+          }
+        ],
+        "net": "\u00a3569.40",
+        "vat": "\u00a3113.88",
+        "total": "\u00a3683.28"
+      },
+      "problem": null,
+      "seconds": 2.7,
+      "tokens_in": 1566,
+      "tokens_out": 179,
+      "dollars": 0.00984
+    },
+    "ai_only/sealed_030": {
+      "reply": {
+        "reason": "Invoice INV-7030 for order PO-5030 appears in the earlier invoices with the same number, order and total (\u00a3683.28), so this is a duplicate and the order has already been billed. The items, prices, quantities and totals otherwise match the order and delivery.",
+        "decision": "REVIEW"
+      },
+      "problem": null,
+      "seconds": 2.2,
+      "tokens_in": 938,
+      "tokens_out": 104,
+      "dollars": 0.00583
+    },
+    "read/sealed_031": {
+      "reply": {
+        "supplier": "Larkhill Catering",
+        "invoice_no": "INV-7031",
+        "order_no": "PO-5031",
+        "lines": [
+          {
+            "sku": "CUP-12",
+            "description": "Paper cups, sleeve",
+            "qty": "10",
+            "unit_price": "27.08",
+            "line_total": "270.80"
+          },
+          {
+            "sku": "GLV-L",
+            "description": "Work gloves, large",
+            "qty": "12",
+            "unit_price": "7.11",
+            "line_total": "85.32"
+          },
+          {
+            "sku": "INK-BK",
+            "description": "Black ink cartridge",
+            "qty": "6",
+            "unit_price": "57.83",
+            "line_total": "346.98"
+          },
+          {
+            "sku": "CLN-5L",
+            "description": "Floor cleaner, 5 litre",
+            "qty": "4",
+            "unit_price": "70.16",
+            "line_total": "280.64"
+          }
+        ],
+        "net": "983.74",
+        "vat": "196.75",
+        "total": "1,180.49"
+      },
+      "problem": null,
+      "seconds": 2.3,
+      "tokens_in": 1657,
+      "tokens_out": 280,
+      "dollars": 0.01223
+    },
+    "ai_only/sealed_031": {
+      "reply": {
+        "reason": "CUP-12 is billed for 10 sleeves but only 8 were ordered on PO-5031. Although 10 were delivered, billing more than the ordered quantity is not allowed; the excess is 2 sleeves, \u00a354.16 before VAT. The supplier, prices, other quantities, line totals, VAT and gross total all check out, and there are no earlier invoices for this order.",
+        "decision": "REVIEW"
+      },
+      "problem": null,
+      "seconds": 2.3,
+      "tokens_in": 1086,
+      "tokens_out": 144,
+      "dollars": 0.00722
+    },
+    "read/sealed_032": {
+      "reply": {
+        "supplier": "Harbour Paper Co",
+        "invoice_no": "INV-7032",
+        "order_no": "PO-5032",
+        "lines": [
+          {
+            "sku": "CUP-12",
+            "description": "Paper cups, sleeve",
+            "qty": "14",
+            "unit_price": "\u00a311.55",
+            "line_total": "\u00a3161.70"
+          },
+          {
+            "sku": "BIN-30",
+            "description": "Waste bin, 30 litre",
+            "qty": "11",
+            "unit_price": "\u00a320.25",
+            "line_total": "\u00a3222.75"
+          }
+        ],
+        "net": "\u00a3384.45",
+        "vat": "\u00a376.89",
+        "total": "\u00a3461.34"
+      },
+      "problem": null,
+      "seconds": 1.8,
+      "tokens_in": 1544,
+      "tokens_out": 184,
+      "dollars": 0.00986
+    },
+    "ai_only/sealed_032": {
+      "reply": {
+        "reason": "CUP-12 is billed for 14 units, but order PO-5032 only covers 11. Although 14 were delivered, the quantity billed exceeds the quantity ordered by 3 (\u00a334.65 before VAT). The supplier, prices, line totals, VAT and final total are otherwise correct, and there are no earlier invoices for this order.",
+        "decision": "REVIEW"
+      },
+      "problem": null,
+      "seconds": 2.2,
+      "tokens_in": 893,
+      "tokens_out": 132,
+      "dollars": 0.00621
+    },
+    "read/sealed_033": {
+      "reply": {
+        "supplier": "Fenwick Tools",
+        "invoice_no": "INV-7033",
+        "order_no": "PO-5033",
+        "lines": [
+          {
+            "sku": "CLN-5L",
+            "description": "Floor cleaner, 5 litre",
+            "qty": "6",
+            "unit_price": "\u00a381.90",
+            "line_total": "\u00a3491.40"
+          },
+          {
+            "sku": "BIN-30",
+            "description": "Waste bin, 30 litre",
+            "qty": "5",
+            "unit_price": "\u00a3163.80",
+            "line_total": "\u00a3819.00"
+          },
+          {
+            "sku": "INK-BK",
+            "description": "Black ink cartridge",
+            "qty": "7",
+            "unit_price": "\u00a313.19",
+            "line_total": "\u00a392.33"
+          }
+        ],
+        "net": "\u00a31,402.73",
+        "vat": "\u00a3280.55",
+        "total": "\u00a31,683.28"
+      },
+      "problem": null,
+      "seconds": 2.4,
+      "tokens_in": 1594,
+      "tokens_out": 243,
+      "dollars": 0.01124
+    },
+    "ai_only/sealed_033": {
+      "reply": {
+        "reason": "BIN-30 (Waste bin, 30 litre) is billed for 5 units, but only 4 were ordered on PO-5033 and only 4 were delivered. The supplier, prices, line totals, VAT and final total are otherwise correct, and there are no earlier invoices.",
+        "decision": "REVIEW"
+      },
+      "problem": null,
+      "seconds": 2.0,
+      "tokens_in": 986,
+      "tokens_out": 111,
+      "dollars": 0.00616
+    },
+    "read/sealed_034": {
+      "reply": {
+        "supplier": "Brightwell Office",
+        "invoice_no": "INV-7034",
+        "order_no": "PO-5034",
+        "lines": [
+          {
+            "sku": "BIN-30",
+            "description": "Waste bin, 30 litre",
+            "qty": "8",
+            "unit_price": "\u00a389.41",
+            "line_total": "\u00a3715.28"
+          },
+          {
+            "sku": "CUP-12",
+            "description": "Paper cups, sleeve",
+            "qty": "4",
+            "unit_price": "\u00a371.33",
+            "line_total": "\u00a3285.32"
+          }
+        ],
+        "net": "\u00a31,000.60",
+        "vat": "\u00a3200.12",
+        "total": "\u00a31,200.72"
+      },
+      "problem": null,
+      "seconds": 1.9,
+      "tokens_in": 1573,
+      "tokens_out": 186,
+      "dollars": 0.01001
+    },
+    "ai_only/sealed_034": {
+      "reply": {
+        "reason": "PO-5034 exists and the supplier, Brightwell Office, matches, with no earlier invoices. BIN-30: 8 billed at \u00a389.41 = \u00a3715.28, matching the 8 ordered and within the 10 received. CUP-12: 4 billed at \u00a371.33 = \u00a3285.32, matching the 4 ordered and 4 received. The goods sum to \u00a31,000.60, VAT at 20% is \u00a3200.12 and the total is \u00a31,200.72, all correct.",
+        "decision": "APPROVE"
+      },
+      "problem": null,
+      "seconds": 2.5,
+      "tokens_in": 920,
+      "tokens_out": 174,
+      "dollars": 0.00716
+    },
+    "read/sealed_035": {
+      "reply": {
+        "supplier": "Brightwell Office",
+        "invoice_no": "INV-7035",
+        "order_no": "PO-5035",
+        "lines": [
+          {
+            "sku": "PAP-A4",
+            "description": "A4 paper, box",
+            "qty": "8",
+            "unit_price": "40.50",
+            "line_total": "324.00"
+          },
+          {
+            "sku": "FLD-A4",
+            "description": "Folder, A4",
+            "qty": "8",
+            "unit_price": "8.93",
+            "line_total": "71.44"
+          },
+          {
+            "sku": "LMP-02",
+            "description": "Desk lamp",
+            "qty": "12",
+            "unit_price": "19.04",
+            "line_total": "228.48"
+          }
+        ],
+        "net": "623.92",
+        "vat": "124.78",
+        "total": "748.70"
+      },
+      "problem": null,
+      "seconds": 4.8,
+      "tokens_in": 1615,
+      "tokens_out": 217,
+      "dollars": 0.0108
+    },
+    "ai_only/sealed_035": {
+      "reply": {
+        "reason": "The supplier and PO-5035 match the order, and there are no earlier invoices. All three items are billed at the ordered prices and quantities, and all were fully delivered. Line totals are correct (324.00, 71.44, 228.48), net is 623.92, VAT at 20% is 124.78 and gross is 748.70.",
+        "decision": "APPROVE"
+      },
+      "problem": null,
+      "seconds": 2.1,
+      "tokens_in": 995,
+      "tokens_out": 125,
+      "dollars": 0.00648
+    },
+    "read/sealed_036": {
+      "reply": {
+        "supplier": "Fenwick Tools",
+        "invoice_no": "INV-7036",
+        "order_no": "PO-5036",
+        "lines": [
+          {
+            "sku": "INK-BK",
+            "description": "Black ink cartridge",
+            "qty": "5",
+            "unit_price": "\u00a375.61",
+            "line_total": "\u00a3378.05"
+          },
+          {
+            "sku": "LMP-02",
+            "description": "Desk lamp",
+            "qty": "12",
+            "unit_price": "\u00a381.36",
+            "line_total": "\u00a3976.32"
+          },
+          {
+            "sku": "GLV-L",
+            "description": "Work gloves, large",
+            "qty": "10",
+            "unit_price": "\u00a369.45",
+            "line_total": "\u00a3694.50"
+          }
+        ],
+        "net": "\u00a32,048.87",
+        "vat": "\u00a3409.77",
+        "total": "\u00a32,458.64"
+      },
+      "problem": null,
+      "seconds": 2.0,
+      "tokens_in": 1563,
+      "tokens_out": 231,
+      "dollars": 0.01087
+    },
+    "ai_only/sealed_036": {
+      "reply": {
+        "reason": "PO-5036 exists and the supplier, Fenwick Tools, matches. There are no earlier invoices for this order. All three items are billed at the ordered prices, and the quantities (5, 12, 10) match both the order and the delivery. The line totals \u00a3378.05, \u00a3976.32 and \u00a3694.50 are correct and sum to \u00a32,048.87. VAT at 20% is \u00a3409.77 and the total is \u00a32,458.64, both correct. The 'last month' \u00a3318.40 is noted as already paid and is not included in the amount due.",
+        "decision": "APPROVE"
+      },
+      "problem": null,
+      "seconds": 3.9,
+      "tokens_in": 942,
+      "tokens_out": 308,
+      "dollars": 0.00993
+    },
+    "read/sealed_037": {
+      "reply": {
+        "supplier": "Northgate Supplies",
+        "invoice_no": "INV-7037",
+        "order_no": "PO-5037",
+        "lines": [
+          {
+            "sku": "BOX-M",
+            "description": "Medium carton, pack",
+            "qty": "10",
+            "unit_price": "\u00a335.02",
+            "line_total": "\u00a3350.20"
+          },
+          {
+            "sku": "LMP-02",
+            "description": "Desk lamp",
+            "qty": "4",
+            "unit_price": "\u00a363.83",
+            "line_total": "\u00a3255.32"
+          }
+        ],
+        "net": "\u00a3605.52",
+        "vat": "\u00a3121.10",
+        "total": "\u00a3726.62"
+      },
+      "problem": null,
+      "seconds": 1.6,
+      "tokens_in": 1553,
+      "tokens_out": 176,
+      "dollars": 0.00973
+    },
+    "ai_only/sealed_037": {
+      "reply": {
+        "reason": "Order PO-5037 exists and the supplier, Northgate Supplies, matches. There are no earlier invoices for this order. BOX-M is billed at 10 x \u00a335.02 = \u00a3350.20 and LMP-02 at 4 x \u00a363.83 = \u00a3255.32, both at the ordered prices and within the ordered quantities (10 and 4) and delivered quantities (12 and 4). Goods total \u00a3605.52, VAT at 20% is \u00a3121.10 and the final total of \u00a3726.62 all add up. The 2 extra cartons delivered were not billed, which is fine.",
+        "decision": "APPROVE"
+      },
+      "problem": null,
+      "seconds": 3.5,
+      "tokens_in": 894,
+      "tokens_out": 205,
+      "dollars": 0.00768
+    },
+    "read/sealed_038": {
+      "reply": {
+        "supplier": "Mossley Packaging",
+        "invoice_no": "INV-7038",
+        "order_no": "PO-5038",
+        "lines": [
+          {
+            "sku": "TAP-48",
+            "description": "Packing tape, 48mm",
+            "qty": "6",
+            "unit_price": "\u00a39.51",
+            "line_total": "\u00a357.06"
+          },
+          {
+            "sku": "FLD-A4",
+            "description": "Folder, A4",
+            "qty": "7",
+            "unit_price": "\u00a377.98",
+            "line_total": "\u00a3545.86"
+          }
+        ],
+        "net": "\u00a3602.92",
+        "vat": "\u00a3120.58",
+        "total": "\u00a3723.50"
+      },
+      "problem": null,
+      "seconds": 1.7,
+      "tokens_in": 1567,
+      "tokens_out": 179,
+      "dollars": 0.00985
+    },
+    "ai_only/sealed_038": {
+      "reply": {
+        "reason": "No order was found for PO-5038, so the supplier, items, prices and quantities cannot be checked. No delivery was found either, so there is no evidence that the billed goods (6 x TAP-48, 7 x FLD-A4) were received. The invoice's own arithmetic is correct: lines \u00a357.06 and \u00a3545.86, net \u00a3602.92, VAT \u00a3120.58, total \u00a3723.50.",
+        "decision": "REVIEW"
+      },
+      "problem": null,
+      "seconds": 2.4,
+      "tokens_in": 836,
+      "tokens_out": 145,
+      "dollars": 0.00624
+    },
+    "read/sealed_039": {
+      "reply": {
+        "supplier": "Mossley Packaging",
+        "invoice_no": "INV-7039",
+        "order_no": "PO-5039",
+        "lines": [
+          {
+            "sku": "CUP-12",
+            "description": "Paper cups, sleeve",
+            "qty": "3",
+            "unit_price": "83.56",
+            "line_total": "250.68"
+          },
+          {
+            "sku": "INK-BK",
+            "description": "Black ink cartridge",
+            "qty": "5",
+            "unit_price": "22.14",
+            "line_total": "110.70"
+          },
+          {
+            "sku": "PAP-A4",
+            "description": "A4 paper, box",
+            "qty": "10",
+            "unit_price": "5.51",
+            "line_total": "55.10"
+          },
+          {
+            "sku": "TAP-48",
+            "description": "Packing tape, 48mm",
+            "qty": "7",
+            "unit_price": "64.53",
+            "line_total": "451.71"
+          },
+          {
+            "sku": "CUP-12",
+            "description": "Paper cups, sleeve",
+            "qty": "1",
+            "unit_price": "83.56",
+            "line_total": "83.56"
+          }
+        ],
+        "net": "951.75",
+        "vat": "190.35",
+        "total": "1,142.10"
+      },
+      "problem": null,
+      "seconds": 2.6,
+      "tokens_in": 1685,
+      "tokens_out": 329,
+      "dollars": 0.01332
+    },
+    "ai_only/sealed_039": {
+      "reply": {
+        "reason": "PO-5039 exists and the supplier, Mossley Packaging, matches. There are no earlier invoices for this order. All items are on the order at the ordered prices. CUP-12 is billed on two lines (3 + 1 = 4), which equals the 4 ordered and received; INK-BK 5, PAP-A4 10 and TAP-48 7 also match the order and delivery. Line totals are correct and sum to the net of \u00a3951.75; VAT at 20% is \u00a3190.35 and the gross is \u00a31,142.10, all as stated.",
+        "decision": "APPROVE"
+      },
+      "problem": null,
+      "seconds": 3.5,
+      "tokens_in": 1111,
+      "tokens_out": 330,
+      "dollars": 0.01104
+    },
+    "read/sealed_040": {
+      "reply": {
+        "supplier": "Fenwick Tools",
+        "invoice_no": "INV-7040",
+        "order_no": "PO-5040",
+        "lines": [
+          {
+            "sku": "GLV-L",
+            "description": "Work gloves, large",
+            "qty": "12",
+            "unit_price": "\u00a383.00",
+            "line_total": "\u00a3996.00"
+          },
+          {
+            "sku": "CLN-5L",
+            "description": "Floor cleaner, 5 litre",
+            "qty": "5",
+            "unit_price": "\u00a379.21",
+            "line_total": "\u00a3396.05"
+          },
+          {
+            "sku": "BIN-30",
+            "description": "Waste bin, 30 litre",
+            "qty": "4",
+            "unit_price": "\u00a313.19",
+            "line_total": "\u00a352.76"
+          }
+        ],
+        "net": "\u00a31,444.81",
+        "vat": "\u00a3288.96",
+        "total": "\u00a31,733.77"
+      },
+      "problem": null,
+      "seconds": 2.1,
+      "tokens_in": 1574,
+      "tokens_out": 242,
+      "dollars": 0.01114
+    },
+    "ai_only/sealed_040": {
+      "reply": {
+        "reason": "Work gloves, large (GLV-L) are billed at \u00a383.00 each, but the order price is \u00a382.99. The invoice's arithmetic is correct and quantities match the order and delivery, but the unit price does not match the order.",
+        "decision": "REVIEW"
+      },
+      "problem": null,
+      "seconds": 3.0,
+      "tokens_in": 965,
+      "tokens_out": 92,
+      "dollars": 0.0057
+    }
+  }
+}
