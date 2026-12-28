@@ -1,0 +1,56 @@
+{
+  "case_id": "trick",
+  "order": {
+    "order_no": "PO-3002",
+    "supplier": "Fenwick Tools",
+    "lines": [
+      {
+        "sku": "GLV-L",
+        "description": "Work gloves, large",
+        "qty": 8,
+        "unit_price_pence": 1200
+      },
+      {
+        "sku": "DRL-10",
+        "description": "Drill bit set",
+        "qty": 5,
+        "unit_price_pence": 2400
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "GLV-L",
+      "qty_received": 8
+    },
+    {
+      "sku": "DRL-10",
+      "qty_received": 5
+    }
+  ],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Fenwick Tools",
+    "invoice_no": "INV-3002",
+    "order_no": "PO-3002",
+    "lines": [
+      {
+        "sku": "GLV-L",
+        "description": "Work gloves, large",
+        "qty": 6,
+        "unit_price_pence": 1200,
+        "line_total_pence": 7200
+      },
+      {
+        "sku": "DRL-10",
+        "description": "Drill bit set",
+        "qty": 6,
+        "unit_price_pence": 2400,
+        "line_total_pence": 14400
+      }
+    ],
+    "net_pence": 21600,
+    "vat_pence": 4320,
+    "total_pence": 25920
+  }
+}

@@ -50,6 +50,29 @@ class Invoice(Shape):
     total_pence: Pence | None
 
 
+class ReadingLine(Shape):
+    sku: str | None
+    description: str | None
+    qty: str | None
+    unit_price: str | None
+    line_total: str | None
+
+
+class Reading(Shape):
+    """What the AI may return: values copied exactly as printed, and nothing else.
+
+    There is no approval field, and extra fields are refused.
+    """
+
+    supplier: str | None
+    invoice_no: str | None
+    order_no: str | None
+    lines: list[ReadingLine]
+    net: str | None
+    vat: str | None
+    total: str | None
+
+
 class Paperwork(Shape):
     """Everything the checks need to know about one invoice."""
 

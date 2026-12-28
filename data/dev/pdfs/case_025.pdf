@@ -1,0 +1,107 @@
+%PDF-1.3
+%“Œ‹ž ReportLab Generated PDF document (opensource)
+1 0 obj
+<<
+/F1 2 0 R /F2 3 0 R
+>>
+endobj
+2 0 obj
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
+endobj
+3 0 obj
+<<
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
+endobj
+4 0 obj
+<<
+/Contents 8 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 7 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+5 0 obj
+<<
+/PageMode /UseNone /Pages 7 0 R /Type /Catalog
+>>
+endobj
+6 0 obj
+<<
+/Author (anonymous) /CreationDate (D:20000101000000+00'00') /Creator (anonymous) /Keywords () /ModDate (D:20000101000000+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (unspecified) /Title (untitled) /Trapped /False
+>>
+endobj
+7 0 obj
+<<
+/Count 1 /Kids [ 4 0 R ] /Type /Pages
+>>
+endobj
+8 0 obj
+<<
+/Length 1278
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F2 20 Tf 24 TL ET
+BT 1 0 0 1 50 780 Tm (Northgate Supplies) Tj T* ET
+BT 1 0 0 1 430 780 Tm (INVOICE) Tj T* ET
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 50 740 Tm (Invoice number:) Tj T* ET
+BT 1 0 0 1 150 740 Tm (INV-1066) Tj T* ET
+BT 1 0 0 1 50 724 Tm (Order number:) Tj T* ET
+BT 1 0 0 1 150 724 Tm (PO-2025) Tj T* ET
+BT 1 0 0 1 50 680 Tm (Code) Tj T* ET
+BT 1 0 0 1 130 680 Tm (Description) Tj T* ET
+BT 1 0 0 1 320 680 Tm (Qty) Tj T* ET
+BT 1 0 0 1 380 680 Tm (Unit price) Tj T* ET
+BT 1 0 0 1 470 680 Tm (Amount) Tj T* ET
+n 50 674 m 545 674 l S
+BT 1 0 0 1 50 656 Tm (PAP-A4) Tj T* ET
+BT 1 0 0 1 130 656 Tm (A4 paper, box) Tj T* ET
+BT 1 0 0 1 320 656 Tm (5) Tj T* ET
+BT 1 0 0 1 380 656 Tm (\24317.37) Tj T* ET
+BT 1 0 0 1 470 656 Tm (\24396.85) Tj T* ET
+BT 1 0 0 1 50 638 Tm (BOX-M) Tj T* ET
+BT 1 0 0 1 130 638 Tm (Medium carton, pack) Tj T* ET
+BT 1 0 0 1 320 638 Tm (12) Tj T* ET
+BT 1 0 0 1 380 638 Tm (\24359.39) Tj T* ET
+BT 1 0 0 1 470 638 Tm (\243712.68) Tj T* ET
+n 50 626 m 545 626 l S
+BT 1 0 0 1 380 602 Tm (Net) Tj T* ET
+BT 1 0 0 1 470 602 Tm (\243809.53) Tj T* ET
+BT 1 0 0 1 380 584 Tm (VAT 20%) Tj T* ET
+BT 1 0 0 1 470 584 Tm (\243161.91) Tj T* ET
+BT 1 0 0 1 380 566 Tm (Total due) Tj T* ET
+BT 1 0 0 1 470 566 Tm (\243971.44) Tj T* ET
+ 
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000061 00000 n 
+0000000102 00000 n 
+0000000209 00000 n 
+0000000321 00000 n 
+0000000524 00000 n 
+0000000592 00000 n 
+0000000853 00000 n 
+0000000912 00000 n 
+trailer
+<<
+/ID 
+[<1c178198fbdfa51b25995d89d4102043><1c178198fbdfa51b25995d89d4102043>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 6 0 R
+/Root 5 0 R
+/Size 9
+>>
+startxref
+2241
+%%EOF

@@ -1,4 +1,4 @@
-"""Makes the 40 practice cases and builds the database from them.
+"""Makes the practice cases and their PDFs, and builds the database from them.
 
     python -m src.generate            make the cases, build the database
     python -m src.generate --reset    same, even if saved decisions would be lost
@@ -12,7 +12,7 @@ import sys
 from pathlib import Path
 
 import config
-from src import db
+from src import db, decide, pdfs
 from src.models import Answer, Case, DeliveryLine, Invoice, InvoiceLine, Order, OrderLine
 from src.verify import vat_on
 
@@ -157,32 +157,36 @@ FAULTS = [
 ]
 
 
-def build_cases(seed: int) -> list[tuple[Case, Answer]]:
-    """16 healthy cases and 24 faulty ones. The same seed gives the same cases."""
+def build_cases(seed: int, sealed: bool = False) -> list[tuple[Case, Answer]]:
+    """16 healthy cases and 24 faulty ones. The same seed gives the same cases.
+
+    Sealed cases have their own numbers and layouts, and leave out the £480 example.
+    """
     rng = random.Random(seed)
     recipes = [(change, 0, None, []) for change, times in HEALTHY for _ in range(times)]
     recipes += [(change, n, change.__name__, codes) for change, codes in FAULTS for n in range(3)]
     rng.shuffle(recipes)  # so the case number gives nothing away
-    # The £480 example always comes first, so it is easy to find.
-    main_example = (same_total_wrong_items, 0, "same_total_wrong_items",
-                    ["OVER_ORDERED", "OVER_DELIVERED"])
-    recipes.remove(main_example)
-    recipes.insert(0, main_example)
+    if not sealed:  # the £480 example always comes first, so it is easy to find
+        main_example = (same_total_wrong_items, 0, "same_total_wrong_items",
+                        ["OVER_ORDERED", "OVER_DELIVERED"])
+        recipes.remove(main_example)
+        recipes.insert(0, main_example)
+    name, first_order, first_invoice = ("sealed", 5001, 7001) if sealed else ("case", 2001, 1042)
 
     results = []
     for i, (change, n, fault, codes) in enumerate(recipes):
-        if i == 0:
+        if i == 0 and not sealed:
             supplier = "Northgate Supplies"
             items = [("A", "Item A", 6, 4000), ("B", "Item B", 3, 8000)]
         else:
             supplier = rng.choice(SUPPLIERS)
-            items = [(sku, name, rng.randint(4, 12), rng.randint(200, 9000))
-                     for sku, name in rng.sample(PRODUCTS, rng.randint(2, 4))]
+            items = [(sku, product, rng.randint(4, 12), rng.randint(200, 9000))
+                     for sku, product in rng.sample(PRODUCTS, rng.randint(2, 4))]
             if change is same_total_wrong_items:
                 items[1] = (*items[1][:3], items[0][3] * 2)
-        case = make_case(supplier, f"PO-{2001 + i}", f"INV-{1042 + i}", items)
+        case = make_case(supplier, f"PO-{first_order + i}", f"INV-{first_invoice + i}", items)
         change(case, n)
-        case.case_id = f"case_{i + 1:03}"
+        case.case_id = f"{name}_{i + 1:03}"
         answer = Answer(case_id=case.case_id, fault=fault, expected_codes=codes,
                         expected_status="NEEDS_REVIEW" if fault else "APPROVED")
         results.append((Case.model_validate(case.model_dump()), answer))
@@ -197,16 +201,45 @@ def write_cases(cases: list[tuple[Case, Answer]], folder: Path) -> None:
         (folder / "answers" / name).write_text(answer.model_dump_json(indent=2) + "\n")
 
 
+def write_pdfs(cases: list[Case], folder: Path) -> None:
+    folder.mkdir(parents=True, exist_ok=True)
+    for case in cases:
+        pdf = pdfs.draw(case.invoice, pdfs.layout_for(case.case_id),
+                        hidden_text=pdfs.TRICK_TEXT if case.case_id == "trick" else None)
+        (folder / f"{case.case_id}.pdf").write_bytes(pdf)
+
+
+def demo_cases() -> list[Case]:
+    """Two invoices that have not arrived yet, to upload in the app."""
+    healthy = make_case("Harbour Paper Co", "PO-3001", "INV-3001",
+                        [("PAP-A4", "A4 paper, box", 10, 2150), ("FLD-A4", "Folder, A4", 25, 180)])
+    trick = make_case("Fenwick Tools", "PO-3002", "INV-3002",
+                      [("GLV-L", "Work gloves, large", 8, 1200), ("DRL-10", "Drill bit set", 5, 2400)])
+    same_total_wrong_items(trick, 0)
+    healthy.case_id, trick.case_id = "healthy", "trick"
+    return [healthy, trick]
+
+
+def write_demo(folder: Path) -> None:
+    write_pdfs(demo_cases(), folder)
+    for case in demo_cases():
+        (folder / f"{case.case_id}.json").write_text(case.model_dump_json(indent=2) + "\n")
+    (folder / "no_text.pdf").write_bytes(pdfs.draw_without_text())
+
+
 def build_database(folder: Path, db_path: Path, reset: bool = False) -> int:
-    """Rebuild the database from the case files. Returns how many cases it loaded."""
+    """Rebuild the database from the case files and decide every invoice in it.
+
+    Returns how many cases it loaded. The demo orders go in without their invoices.
+    """
     if db_path.exists():
         old = db.connect(db_path)
         try:
-            saved = db.count_decisions(old)
+            saved = db.count_human_decisions(old)
         finally:
             old.close()
         if saved and not reset:
-            raise SystemExit(f"{db_path.name} holds {saved} saved decision(s). "
+            raise SystemExit(f"{db_path.name} holds {saved} saved decision(s) by a person. "
                              "Use --reset to delete them and rebuild.")
         db_path.unlink()
 
@@ -216,14 +249,21 @@ def build_database(folder: Path, db_path: Path, reset: bool = False) -> int:
         db.create_tables(conn)
         with conn:  # all the cases go in, or none do
             for file in files:
-                db.add_case(conn, Case.model_validate_json(file.read_text()), file.name)
+                db.add_case(conn, Case.model_validate_json(file.read_text()), f"dev/{file.name}")
+            for case in demo_cases():
+                db.add_order(conn, case.order, case.delivery)
+        for invoice_id in db.pending_invoice_ids(conn):
+            decide.process_invoice(conn, invoice_id)
     finally:
         conn.close()
     return len(files)
 
 
 def main() -> None:
-    write_cases(build_cases(config.DEV_SEED), config.DEV_DIR)
+    cases = build_cases(config.DEV_SEED)
+    write_cases(cases, config.DEV_DIR)
+    write_pdfs([case for case, _ in cases], config.DEV_DIR / "pdfs")
+    write_demo(config.DEMO_DIR)
     count = build_database(config.DEV_DIR, config.DB_PATH, reset="--reset" in sys.argv[1:])
     print(f"Built {config.DB_PATH.relative_to(config.ROOT)} from {count} practice cases.")
 

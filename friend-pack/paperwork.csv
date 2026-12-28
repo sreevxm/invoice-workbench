@@ -1,0 +1,3 @@
+invoice_file,order_no,supplier,item_code,item_name,ordered_qty,price_each,received_qty
+example.pdf,PO-2001,Northgate Supplies,A,Item A,6,40.00,6
+example.pdf,PO-2001,Northgate Supplies,B,Item B,3,80.00,3

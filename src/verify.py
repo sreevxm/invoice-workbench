@@ -1,10 +1,33 @@
-"""Checks the invoice on its own: is everything there, and do the sums add up?
+"""Checks the invoice on its own: did we read it correctly, and do the sums add up?"""
 
-Phase 3 adds a check that every value really appears in the PDF.
-"""
+import re
 
 import config
-from src.models import Issue, Paperwork
+from src.models import Issue, Paperwork, Reading
+
+
+def value_in_text(value: str, pdf_text: str) -> bool:
+    """Is this whole value printed in the PDF? "4" is not found in "14", "4.50" or "X-4"."""
+    value = " ".join(value.split())
+    pdf_text = " ".join(pdf_text.split())
+    if not value:
+        return False
+    before = r"(?<![\w-])(?<!\d[.,])"  # not straight after a letter, digit, hyphen, or "1,"
+    after = r"(?![\w-])(?![.,]\d)"     # not straight before a letter, digit, hyphen, or ".5"
+    return re.search(before + re.escape(value) + after, pdf_text) is not None
+
+
+def check_against_text(reading: Reading, pdf_text: str) -> list[Issue]:
+    """UNREADABLE: the AI returned a value that is not printed in the PDF.
+
+    This shows the value is somewhere on the page, not that it is in the right
+    place. If the AI swaps two quantities, the sums check has to catch it.
+    """
+    values = [(None, name, value) for name, value in reading if name != "lines"]
+    values += [(line.sku, name, value) for line in reading.lines for name, value in line]
+    return [Issue(code="UNREADABLE", sku=sku, expected=name, actual=value)
+            for sku, name, value in values
+            if value is not None and not value_in_text(value, pdf_text)]
 
 
 def line_total(qty: int, unit_price_pence: int) -> int:

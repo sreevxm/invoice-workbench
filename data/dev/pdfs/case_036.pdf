@@ -1,0 +1,132 @@
+%PDF-1.3
+%“Œ‹ž ReportLab Generated PDF document (opensource)
+1 0 obj
+<<
+/F1 2 0 R /F2 3 0 R
+>>
+endobj
+2 0 obj
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
+endobj
+3 0 obj
+<<
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
+endobj
+4 0 obj
+<<
+/Contents 8 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 7 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+5 0 obj
+<<
+/PageMode /UseNone /Pages 7 0 R /Type /Catalog
+>>
+endobj
+6 0 obj
+<<
+/Author (anonymous) /CreationDate (D:20000101000000+00'00') /Creator (anonymous) /Keywords () /ModDate (D:20000101000000+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (unspecified) /Title (untitled) /Trapped /False
+>>
+endobj
+7 0 obj
+<<
+/Count 1 /Kids [ 4 0 R ] /Type /Pages
+>>
+endobj
+8 0 obj
+<<
+/Length 2252
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F1 9 Tf 10.8 TL ET
+BT 1 0 0 1 360 800 Tm (All amounts in pounds sterling \(GBP\)) Tj T* ET
+BT 1 0 0 1 50 780 Tm (Supplier) Tj T* ET
+BT 1 0 0 1 200 780 Tm (Document no.) Tj T* ET
+BT 1 0 0 1 340 780 Tm (Customer order) Tj T* ET
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 50 764 Tm (Harbour Paper Co) Tj T* ET
+BT 1 0 0 1 200 764 Tm (INV-1077) Tj T* ET
+BT 1 0 0 1 340 764 Tm (PO-2036) Tj T* ET
+BT /F1 9 Tf 10.8 TL ET
+BT 1 0 0 1 50 720 Tm (Medium carton, pack) Tj T* ET
+BT 1 0 0 1 300 720 Tm (Product code) Tj T* ET
+BT 1 0 0 1 400 720 Tm (BOX-M) Tj T* ET
+BT 1 0 0 1 50 707 Tm (Units) Tj T* ET
+BT 1 0 0 1 90 707 Tm (9) Tj T* ET
+BT 1 0 0 1 150 707 Tm (Rate) Tj T* ET
+BT 1 0 0 1 190 707 Tm (77.24) Tj T* ET
+BT 1 0 0 1 300 707 Tm (Value) Tj T* ET
+BT 1 0 0 1 400 707 Tm (695.16) Tj T* ET
+n 50 700 m 545 700 l S
+BT 1 0 0 1 50 682 Tm (Packing tape, 48mm) Tj T* ET
+BT 1 0 0 1 300 682 Tm (Product code) Tj T* ET
+BT 1 0 0 1 400 682 Tm (TAP-48) Tj T* ET
+BT 1 0 0 1 50 669 Tm (Units) Tj T* ET
+BT 1 0 0 1 90 669 Tm (11) Tj T* ET
+BT 1 0 0 1 150 669 Tm (Rate) Tj T* ET
+BT 1 0 0 1 190 669 Tm (79.67) Tj T* ET
+BT 1 0 0 1 300 669 Tm (Value) Tj T* ET
+BT 1 0 0 1 400 669 Tm (876.37) Tj T* ET
+n 50 662 m 545 662 l S
+BT 1 0 0 1 50 644 Tm (Desk lamp) Tj T* ET
+BT 1 0 0 1 300 644 Tm (Product code) Tj T* ET
+BT 1 0 0 1 400 644 Tm (LMP-02) Tj T* ET
+BT 1 0 0 1 50 631 Tm (Units) Tj T* ET
+BT 1 0 0 1 90 631 Tm (8) Tj T* ET
+BT 1 0 0 1 150 631 Tm (Rate) Tj T* ET
+BT 1 0 0 1 190 631 Tm (32.78) Tj T* ET
+BT 1 0 0 1 300 631 Tm (Value) Tj T* ET
+BT 1 0 0 1 400 631 Tm (262.24) Tj T* ET
+n 50 624 m 545 624 l S
+BT 1 0 0 1 50 606 Tm (Waste bin, 30 litre) Tj T* ET
+BT 1 0 0 1 300 606 Tm (Product code) Tj T* ET
+BT 1 0 0 1 400 606 Tm (BIN-30) Tj T* ET
+BT 1 0 0 1 50 593 Tm (Units) Tj T* ET
+BT 1 0 0 1 90 593 Tm (6) Tj T* ET
+BT 1 0 0 1 150 593 Tm (Rate) Tj T* ET
+BT 1 0 0 1 190 593 Tm (69.26) Tj T* ET
+BT 1 0 0 1 300 593 Tm (Value) Tj T* ET
+BT 1 0 0 1 400 593 Tm (415.56) Tj T* ET
+n 50 586 m 545 586 l S
+BT 1 0 0 1 300 568 Tm (Subtotal) Tj T* ET
+BT 1 0 0 1 400 568 Tm (2,249.33) Tj T* ET
+BT 1 0 0 1 300 553 Tm (Value added tax) Tj T* ET
+BT 1 0 0 1 400 553 Tm (449.87) Tj T* ET
+BT 1 0 0 1 300 538 Tm (Balance) Tj T* ET
+BT 1 0 0 1 400 538 Tm (2,699.20) Tj T* ET
+ 
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000061 00000 n 
+0000000102 00000 n 
+0000000209 00000 n 
+0000000321 00000 n 
+0000000524 00000 n 
+0000000592 00000 n 
+0000000853 00000 n 
+0000000912 00000 n 
+trailer
+<<
+/ID 
+[<1c178198fbdfa51b25995d89d4102043><1c178198fbdfa51b25995d89d4102043>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 6 0 R
+/Root 5 0 R
+/Size 9
+>>
+startxref
+3215
+%%EOF

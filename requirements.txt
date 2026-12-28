@@ -1,2 +1,7 @@
+anthropic==2.25.0
 pydantic==2.14.4
+pypdf==7.4.2
 pytest==9.2.0
+reportlab==5.2.0
+streamlit[pdf]==1.69.0
+streamlit-pdf==2.1.0

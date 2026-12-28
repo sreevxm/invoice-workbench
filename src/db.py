@@ -79,8 +79,8 @@ def add_case(conn: sqlite3.Connection, case: Case, source_file: str) -> int:
     return add_invoice(conn, case.invoice, source_file)
 
 
-def count_decisions(conn: sqlite3.Connection) -> int:
-    return conn.execute("SELECT COUNT(*) FROM decisions").fetchone()[0]
+def count_human_decisions(conn: sqlite3.Connection) -> int:
+    return conn.execute("SELECT COUNT(*) FROM decisions WHERE decided_by <> 'system'").fetchone()[0]
 
 
 def find_duplicate_invoices(conn: sqlite3.Connection) -> list[tuple]:
@@ -154,3 +154,32 @@ def get_issue_codes(conn: sqlite3.Connection, invoice_id: int) -> list[str]:
     rows = conn.execute("SELECT code FROM issues WHERE invoice_id = ? GROUP BY code ORDER BY MIN(id)",
                         (invoice_id,))
     return [row["code"] for row in rows]
+
+
+def get_review_queue(conn: sqlite3.Connection) -> list[sqlite3.Row]:
+    """Invoices waiting for a person, highest value first. Unknown amounts come last."""
+    return conn.execute(
+        "SELECT i.id, i.invoice_no, i.net_pence, i.total_pence, s.name AS supplier FROM invoices i"
+        " LEFT JOIN suppliers s ON s.id = i.supplier_id WHERE i.status = 'NEEDS_REVIEW'"
+        " ORDER BY COALESCE(i.total_pence, i.net_pence) DESC, i.id").fetchall()
+
+
+def get_issues(conn: sqlite3.Connection, invoice_id: int) -> list[Issue]:
+    rows = conn.execute("SELECT code, sku, expected, actual FROM issues WHERE invoice_id = ? ORDER BY id",
+                        (invoice_id,))
+    return [Issue(**row) for row in rows]
+
+
+def get_source_file(conn: sqlite3.Connection, invoice_id: int) -> str:
+    return conn.execute("SELECT source_file FROM invoices WHERE id = ?", (invoice_id,)).fetchone()["source_file"]
+
+
+def save_human_decision(conn: sqlite3.Connection, invoice_id: int, outcome: str, note: str) -> bool:
+    """Returns False, and saves nothing, if the invoice is no longer waiting for a person."""
+    with conn:
+        changed = conn.execute("UPDATE invoices SET status = ? WHERE id = ? AND status = 'NEEDS_REVIEW'",
+                               (outcome, invoice_id)).rowcount
+        if changed:
+            conn.execute("INSERT INTO decisions (invoice_id, decided_by, outcome, note) VALUES (?, ?, ?, ?)",
+                         (invoice_id, "reviewer", outcome, note or None))
+    return bool(changed)

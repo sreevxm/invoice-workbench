@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The total was right. The invoice was wrong. | Invoice Reconciliation Workbench</title>
+<meta name="description" content="A tool that checks supplier invoices against what was ordered and delivered. AI reads, code decides, a person handles doubt.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Instrument+Serif:ital@1&family=Vazirmatn:wght@400;500&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the case study</a>
+<header class="bar"><span>Invoice Reconciliation Workbench</span><i>Case study by Sree</i></header>
+
+<main id="main">
+<section class="opening">
+  <h1><span>The total was right.</span> <i>The invoice was wrong.</i></h1>
+  <div class="panel">
+    <div class="sheets">
+      <article class="sheet invoice">
+        <h2>Invoice</h2><p class="number">What they billed</p>
+        <div class="line"><b>Item A</b><span>4 × £40.00</span></div>
+        <div class="line"><div class="problem"><strong>Check this</strong><b>Item B</b><span>4 × £80.00</span></div></div>
+        <div class="stub"><span>Before VAT</span><span>£480.00</span><div class="barcode" aria-hidden="true"></div></div>
+      </article>
+      <article class="sheet order">
+        <h2>Order</h2><p class="number">What we ordered</p>
+        <div class="line"><b>Item A</b><span>6 × £40.00</span></div>
+        <div class="line"><div class="problem"><strong>Check this</strong><b>Item B</b><span>3 × £80.00</span></div></div>
+        <div class="stub"><span>Before VAT</span><span>£480.00</span><div class="barcode" aria-hidden="true"></div></div>
+      </article>
+      <article class="sheet delivery">
+        <h2>Delivery</h2><p class="number">What arrived</p>
+        <div class="line"><b>Item A</b><span>6 received</span></div>
+        <div class="line"><div class="problem"><strong>Check this</strong><b>Item B</b><span>3 received</span></div></div>
+        <div class="stub"><span>Items received</span><span>9</span><div class="barcode" aria-hidden="true"></div></div>
+      </article>
+    </div>
+  </div>
+  <p class="lede">This tool checks a supplier's invoice against what was ordered and what arrived. It approves clear matches, and shows a person exactly what is wrong with the rest.</p>
+  <ul class="links"><li>Demo video: coming soon</li><li>Code: coming soon</li></ul>
+</section>
+
+<section class="split">
+  <h2>The <i>problem</i></h2>
+  <div>
+    <p>An accounts payable clerk checks supplier bills before they are paid. A quick check is to compare the totals.</p>
+    <p>Here, both totals are £480. But the company is being billed for a fourth item B that it never ordered or received. Matching totals would let that through. Matching every line catches it.</p>
+  </div>
+</section>
+
+<section class="split">
+  <h2>My <i>role</i></h2>
+  <div>
+    <p>I set the plan and the scope, and made the decisions: which problem to solve, that AI must never approve an invoice, and when each stage was ready to move on. I rejected the first design of the review screen and chose the direction for the final one.</p>
+  </div>
+</section>
+
+<section class="decision">
+  <h2>The main <i>decision</i></h2>
+  <ol class="rules">
+    <li><b>AI reads.</b> It copies the values from a messy PDF, exactly as printed.</li>
+    <li><b>Code decides.</b> Fixed rules compare the numbers, so the same values always get the same answer.</li>
+    <li><b>A person handles doubt.</b> Anything unclear, or any check that crashes, goes to a person.</li>
+  </ol>
+  <p class="wide">It is not an AI agent, on purpose. Paying a bill needs a reason you can point to. The AI has no tools and no way to say “approved”, so a hidden instruction in a PDF has nothing to switch on.</p>
+</section>
+
+<section>
+  <h2>Follow <i>one invoice</i></h2>
+  <ol class="steps">
+    <li><div><h3>Read</h3><p>The invoice arrives as a PDF. AI copies out the supplier, numbers, lines and totals. This practice example came from a data file, so it skipped the AI.</p></div>
+      <img src="images/step-pdf.jpg" width="720" height="353" loading="lazy" alt="Invoice INV-1042 from Northgate Supplies, for 4 of item A at £40 and 4 of item B at £80. Net £480, VAT £96, total due £576."></li>
+    <li><div><h3>Verify</h3><p>Code checks that every value really appears in the PDF, and that the sums add up. Here they do: £480 plus £96 VAT is £576.</p></div></li>
+    <li><div><h3>Match</h3><p>Code compares the invoice, order and delivery, line by line. Item B does not match.</p></div>
+      <img src="images/step-match.jpg" width="1054" height="100" loading="lazy" alt="Item B in the app, boxed in red: 4 billed, 3 ordered, 3 received."></li>
+    <li><div><h3>Decide</h3><p>Every check must pass for approval. One failed, so it joins the review list with the reason in plain words.</p></div>
+      <img src="images/step-list.jpg" width="1080" height="144" loading="lazy" alt="The review list entry for INV-1042: Item B, billed for 4, but only 3 were ordered and delivered."></li>
+    <li><div><h3>Review</h3><p>A person approves or rejects it. Approving despite a problem needs a note.</p></div>
+      <img src="images/step-review.jpg" width="1080" height="308" loading="lazy" alt="The decision form, with a note box, Reject and Approve anyway buttons, and a message asking for a note before approving."></li>
+    <li><div><h3>Log</h3><p>Every decision is saved. The database refuses to change or delete one.</p></div></li>
+  </ol>
+</section>
+
+<section>
+  <h2>Designing the <i>review screen</i></h2>
+  <div class="versions">
+    <figure><img src="images/screen-first.jpg" width="1211" height="828" loading="lazy" alt="The first review screen: a plain grey page with a small table and the problem in small text.">
+      <figcaption><b>First version.</b> It worked, but the reason was small, everything had the same weight, and it looked like any other form.</figcaption></figure>
+    <figure><img src="images/screen-final.jpg" width="1130" height="930" loading="lazy" alt="The final review screen: the problem in large text above three coloured tickets, with item B boxed in red.">
+      <figcaption><b>Final version.</b> I kept the three colours and the red box. The reason now comes first, in large text. Each document looks like its own ticket, with its totals below a tear line.</figcaption></figure>
+  </div>
+</section>
+
+<section class="results">
+  <h2>The <i>results</i></h2>
+  <p class="wide">The test uses 40 invoices the tool has never seen: 24 with a fault and 16 healthy. The rules are frozen first, and it runs once. It has not run yet.</p>
+  <div class="receipt" tabindex="0" role="region" aria-label="Results table">
+    <table>
+      <thead><tr><th scope="col">Method</th><th scope="col">Faulty invoices approved</th><th scope="col">Healthy invoices stopped</th><th scope="col">Right reason given</th><th scope="col">Time each</th><th scope="col">Cost each</th></tr></thead>
+      <tbody>
+<tr><th scope="row">Totals only<small>Approve if the totals match</small></th><td>Not measured yet</td><td>Not measured yet</td><td>Not measured yet</td><td>Not measured yet</td><td>Not measured yet</td></tr>
+<tr><th scope="row">AI only<small>AI sees all three documents and decides</small></th><td>Not measured yet</td><td>Not measured yet</td><td>Not measured yet</td><td>Not measured yet</td><td>Not measured yet</td></tr>
+<tr><th scope="row">This tool<small>AI reads, code decides</small></th><td>Not measured yet</td><td>Not measured yet</td><td>Not measured yet</td><td>Not measured yet</td><td>Not measured yet</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <dl class="facts"><div><dt>Fields the AI read correctly</dt><dd>Not measured yet</dd></div><div><dt>Faulty invoices approved, from a set written by someone else</dt><dd>Not measured yet</dd></div><div><dt>Small user test of the review screen</dt><dd>Not measured yet</dd></div></dl>
+</section>
+
+<section>
+  <h2>Where it <i>failed</i></h2>
+  <div class="failure">
+    <img src="images/failure-pdf.jpg" width="1080" height="450" loading="lazy" alt="The PDF squeezed beside the decision form, with the price and amount columns cut off.">
+    <div>
+      <p>I wanted reviewers to see the original PDF beside their decision. In the app, the column was too narrow and cut off the prices: the very thing they need to check.</p>
+      <p>The automatic tests still passed, because they only checked that the PDF was there. Looking at the real screen found it. The PDF now sits below the decision, at full width.</p>
+    </div>
+  </div>
+</section>
+
+<section class="split">
+  <h2>Limits and <i>next steps</i></h2>
+  <ul class="limits">
+    <li>All the data is made up, and the test sets are small.</li>
+    <li>The rules and the test invoices come from the same plan, so good scores are partly expected. Invoices written by someone else are the fairer test.</li>
+    <li>It cannot read scans or handwriting.</li>
+    <li>It handles pounds, one VAT rate, and one invoice per order.</li>
+    <li>Next: scanned invoices, and orders billed in several parts.</li>
+  </ul>
+</section>
+</main>
+
+<footer>
+  <div class="barcode" aria-hidden="true"></div>
+  <p><a href="https://sreevxm.com">sreevxm.com</a></p>
+  <p>All companies and invoices are fictional. Visual style inspired by <a href="https://neutomni.com/">Neutomni</a>.</p>
+</footer>
+</body>
+</html>

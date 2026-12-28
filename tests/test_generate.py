@@ -62,8 +62,10 @@ def test_database_holds_every_case(cases, tmp_path):
     assert build_database(tmp_path, path) == 40
     conn = db.connect(path)
     # 40 invoices under test, plus the 3 earlier copies in the duplicate cases.
+    assert db.pending_invoice_ids(conn) == [] and len(db.get_review_queue(conn)) == 24
     assert conn.execute("SELECT COUNT(*) FROM invoices").fetchone()[0] == 43
-    assert conn.execute("SELECT COUNT(*) FROM orders").fetchone()[0] == 37
+    # 37 orders from the cases, plus 2 for the demo PDFs.
+    assert conn.execute("SELECT COUNT(*) FROM orders").fetchone()[0] == 39
     conn.close()
 
 

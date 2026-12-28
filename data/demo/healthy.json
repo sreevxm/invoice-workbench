@@ -1,0 +1,56 @@
+{
+  "case_id": "healthy",
+  "order": {
+    "order_no": "PO-3001",
+    "supplier": "Harbour Paper Co",
+    "lines": [
+      {
+        "sku": "PAP-A4",
+        "description": "A4 paper, box",
+        "qty": 10,
+        "unit_price_pence": 2150
+      },
+      {
+        "sku": "FLD-A4",
+        "description": "Folder, A4",
+        "qty": 25,
+        "unit_price_pence": 180
+      }
+    ]
+  },
+  "delivery": [
+    {
+      "sku": "PAP-A4",
+      "qty_received": 10
+    },
+    {
+      "sku": "FLD-A4",
+      "qty_received": 25
+    }
+  ],
+  "earlier_invoices": [],
+  "invoice": {
+    "supplier": "Harbour Paper Co",
+    "invoice_no": "INV-3001",
+    "order_no": "PO-3001",
+    "lines": [
+      {
+        "sku": "PAP-A4",
+        "description": "A4 paper, box",
+        "qty": 10,
+        "unit_price_pence": 2150,
+        "line_total_pence": 21500
+      },
+      {
+        "sku": "FLD-A4",
+        "description": "Folder, A4",
+        "qty": 25,
+        "unit_price_pence": 180,
+        "line_total_pence": 4500
+      }
+    ],
+    "net_pence": 26000,
+    "vat_pence": 5200,
+    "total_pence": 31200
+  }
+}
