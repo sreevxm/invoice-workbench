@@ -7,17 +7,15 @@ Each result is a dict. The two parts that matter most here are:
 
 
 def false_approval_rate(results: list[dict]) -> float | None:
-    """SREE WRITES THIS. Of the faulty invoices, what share was approved?
+    """Of the faulty invoices, what share was approved? 0 is perfect, 1 is the worst.
 
-    Return a number from 0 to 1: faulty invoices approved, divided by all faulty invoices.
-    - Healthy invoices do not count, on the top or the bottom.
-    - If there are no faulty invoices, return None. Nothing was measured, and 0 would
-      look like a perfect score.
-
-    Hint: first make a list of only the faulty results, then count the approved ones.
-    Run the tests with: .venv/bin/python -m pytest -m sree
+    None means there were no faulty invoices, so nothing was measured.
     """
-    raise NotImplementedError("Sree writes false_approval_rate in evals/measure.py")
+    faulty = [r for r in results if r["fault"] is not None]
+    if not faulty:
+        return None
+    approved = [r for r in faulty if r["status"] == "APPROVED"]
+    return len(approved) / len(faulty)
 
 
 def measure(results: list[dict]) -> dict:

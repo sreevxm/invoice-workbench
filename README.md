@@ -110,10 +110,7 @@ result comes from `evals/results.json`, or says "Not measured yet".
 ## Run the tests
 
 ```bash
-.venv/bin/python -m pytest -m "not sree"
-.venv/bin/python -m pytest -m sree
+.venv/bin/python -m pytest
 ```
-
-The second group tests `false_approval_rate`, and fails until it is written.
 
 All companies and invoices are fictional.
