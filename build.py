@@ -58,6 +58,17 @@ def facts(sealed: dict | None, friend: dict | None) -> str:
     return "".join(f"<div><dt>{escape(name)}</dt><dd>{escape(value)}</dd></div>" for name, value in items)
 
 
+def verdict(sealed: dict | None) -> str:
+    """Say it plainly when the simpler AI-only method did just as well."""
+    if sealed is None:
+        return ""
+    tool, ai = sealed["methods"]["this_tool"], sealed["methods"]["ai_only"]
+    if any(tool[count] != ai[count] for count in ("false_approvals", "false_alarms")):
+        return ""
+    return ('<p class="wide">This tool and AI only tied, so I cannot claim that mine is more accurate. I would still '
+            "choose it, because its decisions come from fixed rules that a person can read and test.</p>")
+
+
 def link(url: str | None, text: str, missing: str) -> str:
     return f'<li><a href="{escape(url)}">{text}</a></li>' if url else f"<li>{missing}</li>"
 
@@ -71,6 +82,7 @@ def build(results: dict) -> str:
         "results_status": f"It ran on {escape(sealed['date'])}, using {escape(sealed['model'])}." if sealed
                           else "It has not run yet.",
         "results_rows": rows(sealed),
+        "results_verdict": verdict(sealed),
         "results_facts": facts(sealed, friend),
         "footer_code": f'<a href="{escape(CODE_URL)}">Code</a> ' if CODE_URL else "",
     }.items():

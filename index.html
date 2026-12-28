@@ -96,18 +96,19 @@
 
 <section class="results">
   <h2>The <i>results</i></h2>
-  <p class="wide">The test uses 40 invoices the tool has never seen: 24 with a fault and 16 healthy. The rules are frozen first, and it runs once. It has not run yet.</p>
+  <p class="wide">The test uses 40 invoices the tool has never seen: 24 with a fault and 16 healthy. The rules are frozen first, and it runs once. It ran on 2026-12-28, using claude-opus-5-6.</p>
   <div class="receipt" tabindex="0" role="region" aria-label="Results table">
     <table>
       <thead><tr><th scope="col">Method</th><th scope="col">Faulty invoices approved</th><th scope="col">Healthy invoices stopped</th><th scope="col">Right reason given</th><th scope="col">Time each</th><th scope="col">Cost each</th></tr></thead>
       <tbody>
-<tr><th scope="row">Totals only<small>Approve if the totals match</small></th><td>Not measured yet</td><td>Not measured yet</td><td>Not measured yet</td><td>Not measured yet</td><td>Not measured yet</td></tr>
-<tr><th scope="row">AI only<small>AI sees all three documents and decides</small></th><td>Not measured yet</td><td>Not measured yet</td><td>Not measured yet</td><td>Not measured yet</td><td>Not measured yet</td></tr>
-<tr><th scope="row">This tool<small>AI reads, code decides</small></th><td>Not measured yet</td><td>Not measured yet</td><td>Not measured yet</td><td>Not measured yet</td><td>Not measured yet</td></tr>
+<tr><th scope="row">Totals only<small>Approve if the totals match</small></th><td>9 of 24</td><td>2 of 16</td><td>Not recorded</td><td>2.3 seconds</td><td>$0.011</td></tr>
+<tr><th scope="row">AI only<small>AI sees all three documents and decides</small></th><td>0 of 24</td><td>0 of 16</td><td>Not recorded</td><td>2.7 seconds</td><td>$0.007</td></tr>
+<tr><th scope="row">This tool<small>AI reads, code decides</small></th><td>0 of 24</td><td>0 of 16</td><td>24 of 24</td><td>2.3 seconds</td><td>$0.011</td></tr>
       </tbody>
     </table>
   </div>
-  <dl class="facts"><div><dt>Fields the AI read correctly</dt><dd>Not measured yet</dd></div><div><dt>Faulty invoices approved, from a set written by someone else</dt><dd>Not measured yet</dd></div><div><dt>Small user test of the review screen</dt><dd>Not measured yet</dd></div></dl>
+  <p class="wide">This tool and AI only tied, so I cannot claim that mine is more accurate. I would still choose it, because its decisions come from fixed rules that a person can read and test.</p>
+  <dl class="facts"><div><dt>Fields the AI read correctly</dt><dd>830 of 830</dd></div><div><dt>Faulty invoices approved, from a set written by someone else</dt><dd>Not measured yet</dd></div><div><dt>Small user test of the review screen</dt><dd>Not measured yet</dd></div></dl>
 </section>
 
 <section>

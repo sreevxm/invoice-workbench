@@ -69,6 +69,7 @@ th, td { text-align: left; vertical-align: top; padding: 18px 16px; font-weight:
 thead th { border: 0; font-size: 14px; } tbody th { font: italic 30px/1 var(--serif); }
 tbody th small { display: block; font: 400 15px/1.35 var(--sans); margin-top: 8px; }
 tbody tr:last-child { background: var(--yellow); }
+.receipt + .wide { margin-top: 28px; }
 .facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 40px; margin: 28px 0 0; }
 .facts dd { margin: 6px 0 0; font: 500 16px/1.4 var(--mono); }
 .facts div { border-top: 1px solid var(--line); padding-top: 14px; }
